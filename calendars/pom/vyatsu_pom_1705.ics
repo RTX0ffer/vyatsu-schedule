@@ -8,10 +8,76 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морилова Л.В.\nМесто: корп. 17\, ауд. 268
+DTEND:20261207T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 17\, ауд. 268
+DTSTART:20261207T142000Z
+STATUS:CONFIRMED
+SUMMARY:Современные материалы технологической сферы (Практическое занятие)
+UID:04a9e1fede47e53f91d06d681dbe023b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 407
+DTEND:20261214T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 2\, ауд. 407
+DTSTART:20261214T155500Z
+STATUS:CONFIRMED
+SUMMARY:Управление педагогическим проектом (Практическое занятие)
+UID:e2084ce7ff1fd77aeb00b835237f010a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Симонова Г.И.\nМесто: корп. 15\, ауд. 430
+DTEND:20261209T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 15\, ауд. 430
+DTSTART:20261209T142000Z
+STATUS:CONFIRMED
+SUMMARY:Методология педагогических исследований (Практическое занятие)
+UID:450c5799b7382b235e82acac93c5aeb4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тютюнник С.И.\nМесто: корп. 1\, ауд. 236
+DTEND:20261217T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261217T155500Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык в профессиональной деятельности (Практическое занятие)
+UID:f41ec260396321be6878a0175541fce5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Морилова Л.В.\nМесто: корп. 17\, ауд. 268
+DTEND:20261215T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 17\, ауд. 268
+DTSTART:20261215T142000Z
+STATUS:CONFIRMED
+SUMMARY:Современные материалы технологической сферы (Лекция)
+UID:5d1cf8e704d1c70e472e79c5803bc459@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морилова Л.В.\nМесто: корп. 17\, ауд. 268
+DTEND:20261215T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 17\, ауд. 268
+DTSTART:20261215T155500Z
+STATUS:CONFIRMED
+SUMMARY:Современные материалы технологической сферы (Практическое занятие)
+UID:5a0d603360b14cd87509a596dd5bf202@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Некрасова Г.Н.\nМесто: корп. 17\, ауд. 351
 DTEND:20261106T172500Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 17\, ауд. 351
 DTSTART:20261106T155500Z
 STATUS:CONFIRMED
@@ -19,21 +85,21 @@ SUMMARY:Инновационное содержание\, средства и м
 UID:862c013c379bdaee8e29df287b44686b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Некрасова Г.Н.\nМесто: корп. 17\, ауд. 351
-DTEND:20261106T155000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 17\, ауд. 351
-DTSTART:20261106T142000Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морилова Л.В.\nМесто: корп. 17\, ауд. 268
+DTEND:20261207T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 17\, ауд. 268
+DTSTART:20261207T155500Z
 STATUS:CONFIRMED
-SUMMARY:Инновационное содержание\, средства и методы технологического образования (Практическое занятие)
-UID:aef23ecf85cd6a1b2b355df30af4fff2@vyatsu.schedule
+SUMMARY:Современные материалы технологической сферы (Практическое занятие)
+UID:92010841025e62d9f634c58d25ea5dfb@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тютюнник С.И.\nМесто: корп. 1\, ауд. 236
 DTEND:20261105T155000Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 1\, ауд. 236
 DTSTART:20261105T142000Z
 STATUS:CONFIRMED
@@ -41,10 +107,142 @@ SUMMARY:Иностранный язык в профессиональной де
 UID:ea68ea4881ea08a9a738c8246e2be986@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 219
+DTEND:20261208T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 219
+DTSTART:20261208T155500Z
+STATUS:CONFIRMED
+SUMMARY:Менеджмент в образовании (Практическое занятие)
+UID:94a517b93e997f446249157bccdf7146@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Некрасова Г.Н.\nМесто: корп. 17\, ауд. 351
+DTEND:20261211T141500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 17\, ауд. 351
+DTSTART:20261211T124500Z
+STATUS:CONFIRMED
+SUMMARY:Инновационное содержание\, средства и методы технологического образования (Лекция)
+UID:3cc6aa33a46c16275b486cc2d29603dd@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тютюнник С.И.\nМесто: корп. 1\, ауд. 236
+DTEND:20261217T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261217T142000Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык в профессиональной деятельности (Практическое занятие)
+UID:39622f5f98a81e2758479927fedd4112@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Некрасова Г.Н.\nМесто: корп. 17\, ауд. 351
+DTEND:20261106T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 17\, ауд. 351
+DTSTART:20261106T142000Z
+STATUS:CONFIRMED
+SUMMARY:Инновационное содержание\, средства и методы технологического образования (Практическое занятие)
+UID:aef23ecf85cd6a1b2b355df30af4fff2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Симонова Г.И.\nМесто: корп. 15\, ауд. 430
+DTEND:20261209T141500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 15\, ауд. 430
+DTSTART:20261209T124500Z
+STATUS:CONFIRMED
+SUMMARY:Методология педагогических исследований (Лекция)
+UID:3fbd7b2e74702a43a775e3b80becc654@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Некрасова Г.Н.\nМесто: корп. 17\, ауд. 351
+DTEND:20261211T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 17\, ауд. 351
+DTSTART:20261211T155500Z
+STATUS:CONFIRMED
+SUMMARY:Инновационное содержание\, средства и методы технологического образования (Лекция)
+UID:62d11d2bb68ab28f3fbd16b46698a638@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Симонова Г.И.\nМесто: корп. 15\, ауд. 430
+DTEND:20261209T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 15\, ауд. 430
+DTSTART:20261209T155500Z
+STATUS:CONFIRMED
+SUMMARY:Методология педагогических исследований (Практическое занятие)
+UID:69af55b2dfdf9d90e58b5c68e1359034@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Некрасова Г.Н.\nМесто: корп. 17\, ауд. 351
+DTEND:20261211T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 17\, ауд. 351
+DTSTART:20261211T142000Z
+STATUS:CONFIRMED
+SUMMARY:Инновационное содержание\, средства и методы технологического образования (Лекция)
+UID:4c7c33cd5af12dd860c21a5a29e9fb0d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 211
+DTEND:20261210T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 211
+DTSTART:20261210T155500Z
+STATUS:CONFIRMED
+SUMMARY:Менеджмент в образовании (Практическое занятие)
+UID:9cb3e739fa448840f63dbbed213e53c4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 211
+DTEND:20261210T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 211
+DTSTART:20261210T142000Z
+STATUS:CONFIRMED
+SUMMARY:Менеджмент в образовании (Практическое занятие)
+UID:38ebd65d2f1e0089598863f3c7fca29a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 407
+DTEND:20261214T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 2\, ауд. 407
+DTSTART:20261214T142000Z
+STATUS:CONFIRMED
+SUMMARY:Управление педагогическим проектом (Лекция)
+UID:b7e7e6e9926e0e3a2c8c932e73daee72@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 219
+DTEND:20261208T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 219
+DTSTART:20261208T142000Z
+STATUS:CONFIRMED
+SUMMARY:Управление педагогическим проектом (Практическое занятие)
+UID:a3eff399ff45ceea9d9f0da6c90041c6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тютюнник С.И.\nМесто: корп. 1\, ауд. 236
 DTEND:20261105T172500Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 1\, ауд. 236
 DTSTART:20261105T155500Z
 STATUS:CONFIRMED

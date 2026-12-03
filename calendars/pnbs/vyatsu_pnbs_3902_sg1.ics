@@ -8,32 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Абатуров А.И.\nМесто: корп. 13\, ауд. 402
-DTEND:20261128T123000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 402
-DTSTART:20261128T110000Z
-STATUS:CONFIRMED
-SUMMARY:Уголовно-исполнительное право (Практическое занятие)
-UID:4a3136318e5c12e20452cb7480bc96de@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 147
-DTEND:20261106T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 14\, ауд. 147
-DTSTART:20261106T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:3ba5fe0b29c3767b9b73876b41c8032e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 610
 DTEND:20261105T123000Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 610
 DTSTART:20261105T110000Z
 STATUS:CONFIRMED
@@ -41,21 +19,10 @@ SUMMARY:Криминология (Практическое занятие)
 UID:9a4493ab77dcf4ef6d2fadca23cddac5@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 110
-DTEND:20261201T123000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 110
-DTSTART:20261201T110000Z
-STATUS:CONFIRMED
-SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Лекция)
-UID:e43a007fa1d934d7a90a36fae6ac89fa@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 610
 DTEND:20261203T101500Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 610
 DTSTART:20261203T084500Z
 STATUS:CONFIRMED
@@ -63,76 +30,10 @@ SUMMARY:Земельное право (Практическое занятие)
 UID:e778f503ef90ee8b9ac6149e048c8b82@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 111
-DTEND:20261116T123000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 111
-DTSTART:20261116T110000Z
-STATUS:CONFIRMED
-SUMMARY:Земельное право (Лекция)
-UID:2a8f94ce40f420efaa2557e8b754e75a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 610
-DTEND:20261119T123000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 610
-DTSTART:20261119T110000Z
-STATUS:CONFIRMED
-SUMMARY:Криминология (Практическое занятие)
-UID:8083d76c198912272278aafc340dfee6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 513
-DTEND:20261124T123000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 513
-DTSTART:20261124T110000Z
-STATUS:CONFIRMED
-SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Практическое занятие)
-UID:f4c3cece94d8724bb2f3615f74bff334@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 103а
-DTEND:20261120T065000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 103а
-DTSTART:20261120T052000Z
-STATUS:CONFIRMED
-SUMMARY:Риторика (Практическое занятие)
-UID:277b7a30c4badcf4eb54d24608036a05@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Коротаева О.А.\nМесто: корп. 13\, ауд. 110
-DTEND:20261130T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 110
-DTSTART:20261130T084500Z
-STATUS:CONFIRMED
-SUMMARY:Налоговое право (Лекция)
-UID:c1121d8cc9aeba0b340a68b6376b17ee@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Абатуров А.И.\nМесто: корп. 13\, ауд. 402
-DTEND:20261114T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 402
-DTSTART:20261114T084500Z
-STATUS:CONFIRMED
-SUMMARY:Уголовно-исполнительное право (Практическое занятие)
-UID:eb40d0eeebf0f5bf646a676df4098f72@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 110
 DTEND:20261201T141500Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 110
 DTSTART:20261201T124500Z
 STATUS:CONFIRMED
@@ -140,87 +41,43 @@ SUMMARY:Гражданское процессуальное право (Граж
 UID:6c3d4546021722a2b8118a5d66a28d8a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 103а
-DTEND:20261127T065000Z
-LAST-MODIFIED:20261202T164343Z
+DTEND:20261120T065000Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 103а
-DTSTART:20261127T052000Z
+DTSTART:20261120T052000Z
 STATUS:CONFIRMED
 SUMMARY:Риторика (Практическое занятие)
-UID:73646d0b416d934ec3c72889c4d37fd9@vyatsu.schedule
+UID:277b7a30c4badcf4eb54d24608036a05@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Стрельникова И.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
-DTEND:20261120T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 14\, ауд. 106
-DTSTART:20261120T084500Z
-STATUS:CONFIRMED
-SUMMARY:Адаптивная физическая культура (Практическое занятие)
-UID:1be80ea4085ec5735fd886fede1901da@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Симахина Н.В.\nМесто: корп. 13\, ауд. 110
-DTEND:20261124T155000Z
-LAST-MODIFIED:20261202T164343Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Коротаева О.А.\nМесто: корп. 13\, ауд. 110
+DTEND:20261130T101500Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 110
-DTSTART:20261124T142000Z
+DTSTART:20261130T084500Z
 STATUS:CONFIRMED
-SUMMARY:Международное частное право (Лекция)
-UID:67c2c9c9a952638059c27b1b22bb579d@vyatsu.schedule
+SUMMARY:Налоговое право (Лекция)
+UID:c1121d8cc9aeba0b340a68b6376b17ee@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 513
-DTEND:20261110T141500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 513
-DTSTART:20261110T124500Z
-STATUS:CONFIRMED
-SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Практическое занятие)
-UID:ea116c9e58a873bcae7ebdc8f116d716@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 408
-DTEND:20261125T123000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 408
-DTSTART:20261125T110000Z
-STATUS:CONFIRMED
-SUMMARY:Криминология (Практическое занятие)
-UID:77a4e22157d8798a72969aed72777f69@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 110
-DTEND:20261103T141500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 110
-DTSTART:20261103T124500Z
-STATUS:CONFIRMED
-SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Лекция)
-UID:57d3aee0b820bf6054585e0e8d29e00c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Абатуров А.И.\nМесто: корп. 13\, ауд. 402
-DTEND:20261128T101500Z
-LAST-MODIFIED:20261202T164343Z
+DTEND:20261114T101500Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 402
-DTSTART:20261128T084500Z
+DTSTART:20261114T084500Z
 STATUS:CONFIRMED
 SUMMARY:Уголовно-исполнительное право (Практическое занятие)
-UID:659e660a00db9c112c96320be9601a95@vyatsu.schedule
+UID:eb40d0eeebf0f5bf646a676df4098f72@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 610
 DTEND:20261119T101500Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 610
 DTSTART:20261119T084500Z
 STATUS:CONFIRMED
@@ -228,87 +85,32 @@ SUMMARY:Земельное право (Практическое занятие)
 UID:23b31a1b5a202cc07cee89ecac651077@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 103а
-DTEND:20261113T065000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 103а
-DTSTART:20261113T052000Z
-STATUS:CONFIRMED
-SUMMARY:Риторика (Практическое занятие)
-UID:9180a3557ae76995cc1bc840800b6f55@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 147
-DTEND:20261204T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 14\, ауд. 147
-DTSTART:20261204T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:36bea37d8587ae27017f975d27fd62bb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 610
-DTEND:20261203T123000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 610
-DTSTART:20261203T110000Z
-STATUS:CONFIRMED
-SUMMARY:Криминология (Практическое занятие)
-UID:988b5cfb46ee7be1f498f30631a53bd6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 108
-DTEND:20261113T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 14\, ауд. 108
-DTSTART:20261113T084500Z
-STATUS:CONFIRMED
-SUMMARY:Волейбол (Практическое занятие)
-UID:c455c3505b7eba25a5ca628793c4906a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шешуков А.Ю.\nМесто: корп. 13\, ауд. 103а
-DTEND:20261126T101500Z
-LAST-MODIFIED:20261202T164343Z
+DTEND:20261210T101500Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 103а
-DTSTART:20261126T084500Z
+DTSTART:20261210T084500Z
 STATUS:CONFIRMED
 SUMMARY:Международное частное право (Практическое занятие)
-UID:3870f122513dd85a842093493a3575d6@vyatsu.schedule
+UID:8c5687a4474771f36715fd55eca4c6dd@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 110
-DTEND:20261103T123000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 110
-DTSTART:20261103T110000Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 147
+DTEND:20261218T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 147
+DTSTART:20261218T084500Z
 STATUS:CONFIRMED
-SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Лекция)
-UID:8cdaf089a9fd1ef591d0dbef4d4630f4@vyatsu.schedule
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:6b3c70fb17dd82b447563b538777a236@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 610
-DTEND:20261119T083000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 610
-DTSTART:20261119T070000Z
-STATUS:CONFIRMED
-SUMMARY:Земельное право (Практическое занятие)
-UID:b6d4301bc6b8b78fd3209c6756338499@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мартьянова С.А.\nМесто: корп. 13\, ауд. 610
 DTEND:20261118T083000Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 610
 DTSTART:20261118T070000Z
 STATUS:CONFIRMED
@@ -316,21 +118,10 @@ SUMMARY:Уголовно-процессуальное право (уголовн
 UID:ceb79a55c13376682a7b73f4b036c60c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Коротаева О.А.\nМесто: корп. 13\, ауд. 609
-DTEND:20261112T083000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 609
-DTSTART:20261112T070000Z
-STATUS:CONFIRMED
-SUMMARY:Налоговое право (Практическое занятие)
-UID:3a205d09e03008f14ad42569fd815e05@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 610
 DTEND:20261105T083000Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 610
 DTSTART:20261105T070000Z
 STATUS:CONFIRMED
@@ -338,98 +129,31 @@ SUMMARY:Земельное право (Практическое занятие)
 UID:359921b6afc7d3e3a110b51a530d502e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мосечкин И.Н.\nМесто: корп. 13\, ауд. 408
-DTEND:20261112T123000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 408
-DTSTART:20261112T110000Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Мартьянова С.А.
+DTEND:20261216T065000Z
+LAST-MODIFIED:20261203T210203Z
+DTSTART:20261216T052000Z
 STATUS:CONFIRMED
-SUMMARY:Виктимология (Практическое занятие)
-UID:0cf89733eb72972cbad9bb0f46d485de@vyatsu.schedule
+SUMMARY:Уголовно-процессуальное право (уголовный процесс) (Лекция)
+UID:32c56b9ca8753cb6b79dd7ab660b1603@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 110
-DTEND:20261117T123000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 110
-DTSTART:20261117T110000Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 108
+DTEND:20261218T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 108
+DTSTART:20261218T084500Z
 STATUS:CONFIRMED
-SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Лекция)
-UID:a6e4723a98742ad8aaaf2c9c3c42e1f8@vyatsu.schedule
+SUMMARY:Волейбол (Практическое занятие)
+UID:8bb1d0afe824f6a9a55c25d83e138d35@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Стрельникова И.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
-DTEND:20261204T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 14\, ауд. 106
-DTSTART:20261204T084500Z
-STATUS:CONFIRMED
-SUMMARY:Адаптивная физическая культура (Практическое занятие)
-UID:dd3f6b4fb9e655e308ce7f44014de1ed@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мартьянова С.А.\nМесто: корп. 13\, ауд. 610
-DTEND:20261118T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 610
-DTSTART:20261118T084500Z
-STATUS:CONFIRMED
-SUMMARY:Уголовно-процессуальное право (уголовный процесс) (Практическое занятие)
-UID:002dd51c2b93d11c982ff020ef1d1714@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Абатуров А.И.\nМесто: корп. 13\, ауд. 110
-DTEND:20261103T155000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 110
-DTSTART:20261103T142000Z
-STATUS:CONFIRMED
-SUMMARY:Уголовно-исполнительное право (Лекция)
-UID:64ea5e60905e5705e1c85f59ee4d471e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шешуков А.Ю.\nМесто: корп. 13\, ауд. 402
-DTEND:20261120T083000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 402
-DTSTART:20261120T070000Z
-STATUS:CONFIRMED
-SUMMARY:Международное частное право (Практическое занятие)
-UID:839234e617e4b8e9bbf223c045557178@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Коротаева О.А.\nМесто: корп. 13\, ауд. 609
-DTEND:20261126T083000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 609
-DTSTART:20261126T070000Z
-STATUS:CONFIRMED
-SUMMARY:Налоговое право (Практическое занятие)
-UID:73e864eb78efac814a6e772cc906a376@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 513
-DTEND:20261110T123000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 513
-DTSTART:20261110T110000Z
-STATUS:CONFIRMED
-SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Практическое занятие)
-UID:bb424f79899115501e33139fe2bff343@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Абатуров А.И.\nМесто: корп. 13\, ауд. 402
 DTEND:20261114T123000Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 402
 DTSTART:20261114T110000Z
 STATUS:CONFIRMED
@@ -437,76 +161,10 @@ SUMMARY:Уголовно-исполнительное право (Практич
 UID:2d4855e1a0e061ea3e6adefafa2b981c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 610
-DTEND:20261105T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 610
-DTSTART:20261105T084500Z
-STATUS:CONFIRMED
-SUMMARY:Земельное право (Практическое занятие)
-UID:b66452fc4b050f938865c937c03e003d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 404
-DTEND:20261117T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 404
-DTSTART:20261117T084500Z
-STATUS:CONFIRMED
-SUMMARY:Криминология (Практическое занятие)
-UID:97327cb0df70359d4e3cec2fb770a1f2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 513
-DTEND:20261124T141500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 513
-DTSTART:20261124T124500Z
-STATUS:CONFIRMED
-SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Практическое занятие)
-UID:5b0e3c1d0cd4e3516c4b7ce6030b8e6c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шешуков А.Ю.\nМесто: корп. 13\, ауд. 402
-DTEND:20261204T083000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 402
-DTSTART:20261204T070000Z
-STATUS:CONFIRMED
-SUMMARY:Международное частное право (Практическое занятие)
-UID:744ea7835fbecc6106cddda5b793aec0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 108
-DTEND:20261106T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 14\, ауд. 108
-DTSTART:20261106T084500Z
-STATUS:CONFIRMED
-SUMMARY:Волейбол (Практическое занятие)
-UID:4db607f94abb30874ca22d6611635712@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 408
-DTEND:20261111T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 408
-DTSTART:20261111T084500Z
-STATUS:CONFIRMED
-SUMMARY:Криминология (Лекция)
-UID:a9d38abaa4ab3c67f143503571b89b5a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 105
 DTEND:20261125T083000Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 105
 DTSTART:20261125T070000Z
 STATUS:CONFIRMED
@@ -514,109 +172,10 @@ SUMMARY:Криминология (Практическое занятие)
 UID:17729ff3cc8d4b6e3409c91d149ce4e4@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 147
-DTEND:20261127T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 14\, ауд. 147
-DTSTART:20261127T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:d45ef146c432e298f42f362dc12335fb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мартьянова С.А.\nМесто: корп. 13\, ауд. 610
-DTEND:20261202T083000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 610
-DTSTART:20261202T070000Z
-STATUS:CONFIRMED
-SUMMARY:Уголовно-процессуальное право (уголовный процесс) (Практическое занятие)
-UID:588e7a50c4d622040c3dd28a6c8fd3b3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 110
-DTEND:20261117T141500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 110
-DTSTART:20261117T124500Z
-STATUS:CONFIRMED
-SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Лекция)
-UID:27f2cf2fb7be00467bfb89681ac4f1f4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мартьянова С.А.\nМесто: корп. 13\, ауд. 610
-DTEND:20261202T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 610
-DTSTART:20261202T084500Z
-STATUS:CONFIRMED
-SUMMARY:Уголовно-процессуальное право (уголовный процесс) (Практическое занятие)
-UID:d74cdea0d9e29799fa6a0fa8ce71d2d6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Стрельникова И.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
-DTEND:20261127T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 14\, ауд. 106
-DTSTART:20261127T084500Z
-STATUS:CONFIRMED
-SUMMARY:Адаптивная физическая культура (Практическое занятие)
-UID:e336c001de92a076275eaa0ea167ef83@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 103а
-DTEND:20261106T065000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 103а
-DTSTART:20261106T052000Z
-STATUS:CONFIRMED
-SUMMARY:Риторика (Практическое занятие)
-UID:a2c9a2fea9bec272a337265d9de2b32a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 108
-DTEND:20261204T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 14\, ауд. 108
-DTSTART:20261204T084500Z
-STATUS:CONFIRMED
-SUMMARY:Волейбол (Практическое занятие)
-UID:e2a2eab51679a480ca9eaae786c5c2ff@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Коротаева О.А.\nМесто: корп. 13\, ауд. 103а
-DTEND:20261116T083000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 103а
-DTSTART:20261116T070000Z
-STATUS:CONFIRMED
-SUMMARY:Налоговое право (Практическое занятие)
-UID:04d3da5f0bf39235b18c2dfd8c6d64df@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 108
-DTEND:20261120T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 14\, ауд. 108
-DTSTART:20261120T084500Z
-STATUS:CONFIRMED
-SUMMARY:Волейбол (Практическое занятие)
-UID:14b4bb5da6925bd197d8091c70b43875@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Коротаева О.А.\nМесто: корп. 13\, ауд. 110
 DTEND:20261116T101500Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 110
 DTSTART:20261116T084500Z
 STATUS:CONFIRMED
@@ -624,10 +183,21 @@ SUMMARY:Налоговое право (Лекция)
 UID:2b188bd321de3416fcbe661c9830ab44@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 408
+DTEND:20261208T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 408
+DTSTART:20261208T110000Z
+STATUS:CONFIRMED
+SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Практическое занятие)
+UID:89e8c3f2310c098151cffba2e345da0e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Коротаева О.А.\nМесто: корп. 13\, ауд. 103а
 DTEND:20261130T083000Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 103а
 DTSTART:20261130T070000Z
 STATUS:CONFIRMED
@@ -635,10 +205,10 @@ SUMMARY:Налоговое право (Практическое занятие)
 UID:ef92e7e05af6d74181a5d15274306040@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 408
 DTEND:20261125T101500Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 408
 DTSTART:20261125T084500Z
 STATUS:CONFIRMED
@@ -646,54 +216,21 @@ SUMMARY:Криминология (Лекция)
 UID:ffdb13b53d1caa107649e37f149903cc@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 103а
-DTEND:20261204T065000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 103а
-DTSTART:20261204T052000Z
-STATUS:CONFIRMED
-SUMMARY:Риторика (Практическое занятие)
-UID:b920072ad58570114cc2375b307018c3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Абатуров А.И.\nМесто: корп. 13\, ауд. 110
-DTEND:20261117T155000Z
-LAST-MODIFIED:20261202T164343Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Коротаева О.А.\nМесто: корп. 13\, ауд. 110
+DTEND:20261214T101500Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 110
-DTSTART:20261117T142000Z
+DTSTART:20261214T084500Z
 STATUS:CONFIRMED
-SUMMARY:Уголовно-исполнительное право (Лекция)
-UID:51f75f0f5b8a978fd9fc39c0451d2a4e@vyatsu.schedule
+SUMMARY:Налоговое право (Лекция)
+UID:a163ea8d8f84b154dc649a60499b88f3@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 108
-DTEND:20261127T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 14\, ауд. 108
-DTSTART:20261127T084500Z
-STATUS:CONFIRMED
-SUMMARY:Волейбол (Практическое занятие)
-UID:f39ab157ad76e54b92645bc2994e1583@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 147
-DTEND:20261113T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 14\, ауд. 147
-DTSTART:20261113T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:aa3c8c392ee84b510a0877c66e71b694@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 105
 DTEND:20261113T083000Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 105
 DTSTART:20261113T070000Z
 STATUS:CONFIRMED
@@ -701,75 +238,20 @@ SUMMARY:Риторика (Лекция)
 UID:ed430ae504ddd9aaee3f9e766627efbe@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 147
-DTEND:20261120T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 14\, ауд. 147
-DTSTART:20261120T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:a48b53f0942010b71e23d209c0bdf764@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 105
-DTEND:20261127T083000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 105
-DTSTART:20261127T070000Z
-STATUS:CONFIRMED
-SUMMARY:Риторика (Лекция)
-UID:7e9b899ed666df8ec2a202907b9b5b64@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шешуков А.Ю.\nМесто: корп. 13\, ауд. 103а
-DTEND:20261112T101500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 103а
-DTSTART:20261112T084500Z
-STATUS:CONFIRMED
-SUMMARY:Международное частное право (Практическое занятие)
-UID:961e524ea12b016484a02aabcc860ab7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Мартьянова С.А.
 DTEND:20261118T065000Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 DTSTART:20261118T052000Z
 STATUS:CONFIRMED
 SUMMARY:Уголовно-процессуальное право (уголовный процесс) (Лекция)
 UID:f95c0879e2409deafb992d1de928101f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мосечкин И.Н.\nМесто: корп. 13\, ауд. 408
-DTEND:20261126T123000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 408
-DTSTART:20261126T110000Z
-STATUS:CONFIRMED
-SUMMARY:Виктимология (Практическое занятие)
-UID:5bf34259e810be96f04c1768201097e1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 111
-DTEND:20261130T123000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 111
-DTSTART:20261130T110000Z
-STATUS:CONFIRMED
-SUMMARY:Земельное право (Лекция)
-UID:007cc3e50d94cc33398d842ac260e3a1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Симахина Н.В.\nМесто: корп. 13\, ауд. 110
 DTEND:20261110T155000Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 110
 DTSTART:20261110T142000Z
 STATUS:CONFIRMED
@@ -777,10 +259,10 @@ SUMMARY:Международное частное право (Лекция)
 UID:8358c18b6cb0fc2a7dbbcf944646d1d0@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 610
 DTEND:20261203T083000Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 13\, ауд. 610
 DTSTART:20261203T070000Z
 STATUS:CONFIRMED
@@ -788,31 +270,328 @@ SUMMARY:Земельное право (Практическое занятие)
 UID:2d4d0baa099158d0ce3c10a99f2d1273@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шешуков А.Ю.\nМесто: корп. 13\, ауд. 402
-DTEND:20261106T083000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 13\, ауд. 402
-DTSTART:20261106T070000Z
-STATUS:CONFIRMED
-SUMMARY:Международное частное право (Практическое занятие)
-UID:94f33ba08981286aa11ca7bc8b2ce84d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Мартьянова С.А.
 DTEND:20261202T065000Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 DTSTART:20261202T052000Z
 STATUS:CONFIRMED
 SUMMARY:Уголовно-процессуальное право (уголовный процесс) (Лекция)
 UID:9db7aac0f9a3c75773dfdc2a85bdf07e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шешуков А.Ю.\nМесто: корп. 13\, ауд. 402
+DTEND:20261218T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 402
+DTSTART:20261218T070000Z
+STATUS:CONFIRMED
+SUMMARY:Международное частное право (Практическое занятие)
+UID:0e8fcd8dbbc66c93ad3bc528135aafa3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребнев И.А.\nМесто: корп. 16\, ауд. 112
+DTEND:20261208T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 16\, ауд. 112
+DTSTART:20261208T155500Z
+STATUS:CONFIRMED
+SUMMARY:Земельное право (Практическое занятие)
+UID:9f3dacb4cd18a9262a4ba5f10f7591e4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 408
+DTEND:20261209T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 408
+DTSTART:20261209T084500Z
+STATUS:CONFIRMED
+SUMMARY:Криминология (Лекция)
+UID:362d399985099f065d17b98cda8b378a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 610
+DTEND:20261119T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 610
+DTSTART:20261119T110000Z
+STATUS:CONFIRMED
+SUMMARY:Криминология (Практическое занятие)
+UID:8083d76c198912272278aafc340dfee6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 513
+DTEND:20261124T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 513
+DTSTART:20261124T110000Z
+STATUS:CONFIRMED
+SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Практическое занятие)
+UID:f4c3cece94d8724bb2f3615f74bff334@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Коротаева О.А.\nМесто: корп. 13\, ауд. 609
+DTEND:20261210T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 609
+DTSTART:20261210T070000Z
+STATUS:CONFIRMED
+SUMMARY:Налоговое право (Практическое занятие)
+UID:75eef0833f97a355e48d21d6d5ab292b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 103а
+DTEND:20261127T065000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 103а
+DTSTART:20261127T052000Z
+STATUS:CONFIRMED
+SUMMARY:Риторика (Практическое занятие)
+UID:73646d0b416d934ec3c72889c4d37fd9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 513
+DTEND:20261110T141500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 513
+DTSTART:20261110T124500Z
+STATUS:CONFIRMED
+SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Практическое занятие)
+UID:ea116c9e58a873bcae7ebdc8f116d716@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 147
+DTEND:20261204T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 147
+DTSTART:20261204T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:36bea37d8587ae27017f975d27fd62bb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 610
+DTEND:20261217T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 610
+DTSTART:20261217T110000Z
+STATUS:CONFIRMED
+SUMMARY:Криминология (Практическое занятие)
+UID:5f1fbed1eea407f779d00b86c0e1cb08@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Коротаева О.А.\nМесто: корп. 13\, ауд. 103а
+DTEND:20261214T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 103а
+DTSTART:20261214T070000Z
+STATUS:CONFIRMED
+SUMMARY:Налоговое право (Практическое занятие)
+UID:1436b8675ba661f00f11e3849fa63398@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шешуков А.Ю.\nМесто: корп. 13\, ауд. 103а
+DTEND:20261126T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 103а
+DTSTART:20261126T084500Z
+STATUS:CONFIRMED
+SUMMARY:Международное частное право (Практическое занятие)
+UID:3870f122513dd85a842093493a3575d6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 610
+DTEND:20261119T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 610
+DTSTART:20261119T070000Z
+STATUS:CONFIRMED
+SUMMARY:Земельное право (Практическое занятие)
+UID:b6d4301bc6b8b78fd3209c6756338499@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Стрельникова И.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
+DTEND:20261218T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 106
+DTSTART:20261218T084500Z
+STATUS:CONFIRMED
+SUMMARY:Адаптивная физическая культура (Практическое занятие)
+UID:515c8a36c90453e95433bee66b349735@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мосечкин И.Н.\nМесто: корп. 13\, ауд. 408
+DTEND:20261210T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 408
+DTSTART:20261210T110000Z
+STATUS:CONFIRMED
+SUMMARY:Виктимология (Практическое занятие)
+UID:8c049c9a3a272ea067605c1113355436@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Стрельникова И.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
+DTEND:20261204T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 106
+DTSTART:20261204T084500Z
+STATUS:CONFIRMED
+SUMMARY:Адаптивная физическая культура (Практическое занятие)
+UID:dd3f6b4fb9e655e308ce7f44014de1ed@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 110
+DTEND:20261117T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 110
+DTSTART:20261117T110000Z
+STATUS:CONFIRMED
+SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Лекция)
+UID:a6e4723a98742ad8aaaf2c9c3c42e1f8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мартьянова С.А.\nМесто: корп. 13\, ауд. 610
+DTEND:20261118T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 610
+DTSTART:20261118T084500Z
+STATUS:CONFIRMED
+SUMMARY:Уголовно-процессуальное право (уголовный процесс) (Практическое занятие)
+UID:002dd51c2b93d11c982ff020ef1d1714@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 110
+DTEND:20261215T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 110
+DTSTART:20261215T110000Z
+STATUS:CONFIRMED
+SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Лекция)
+UID:5cd89c5a5b8974548939e5791af649d6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 110
+DTEND:20261215T141500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 110
+DTSTART:20261215T124500Z
+STATUS:CONFIRMED
+SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Лекция)
+UID:521bb5a8812b17301e9a549364da7b70@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 408
+DTEND:20261111T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 408
+DTSTART:20261111T084500Z
+STATUS:CONFIRMED
+SUMMARY:Криминология (Лекция)
+UID:a9d38abaa4ab3c67f143503571b89b5a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 147
+DTEND:20261127T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 147
+DTSTART:20261127T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:d45ef146c432e298f42f362dc12335fb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мартьянова С.А.\nМесто: корп. 13\, ауд. 610
+DTEND:20261202T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 610
+DTSTART:20261202T070000Z
+STATUS:CONFIRMED
+SUMMARY:Уголовно-процессуальное право (уголовный процесс) (Практическое занятие)
+UID:588e7a50c4d622040c3dd28a6c8fd3b3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мартьянова С.А.\nМесто: корп. 13\, ауд. 610
+DTEND:20261202T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 610
+DTSTART:20261202T084500Z
+STATUS:CONFIRMED
+SUMMARY:Уголовно-процессуальное право (уголовный процесс) (Практическое занятие)
+UID:d74cdea0d9e29799fa6a0fa8ce71d2d6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 103а
+DTEND:20261106T065000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 103а
+DTSTART:20261106T052000Z
+STATUS:CONFIRMED
+SUMMARY:Риторика (Практическое занятие)
+UID:a2c9a2fea9bec272a337265d9de2b32a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 610
+DTEND:20261217T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 610
+DTSTART:20261217T084500Z
+STATUS:CONFIRMED
+SUMMARY:Земельное право (Практическое занятие)
+UID:f34c582ef5e8d99b476e7fc8cd91890d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 108
+DTEND:20261127T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 108
+DTSTART:20261127T084500Z
+STATUS:CONFIRMED
+SUMMARY:Волейбол (Практическое занятие)
+UID:f39ab157ad76e54b92645bc2994e1583@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 108
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 108
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Волейбол (Практическое занятие)
+UID:f5918369a4a18c7d96b9c534edefca09@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Стрельникова И.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
 DTEND:20261113T101500Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 14\, ауд. 106
 DTSTART:20261113T084500Z
 STATUS:CONFIRMED
@@ -820,14 +599,542 @@ SUMMARY:Адаптивная физическая культура (Практи
 UID:3c7ef20c81fb296d11fbe1dadada050c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Стрельникова И.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
 DTEND:20261106T101500Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 14\, ауд. 106
 DTSTART:20261106T084500Z
 STATUS:CONFIRMED
 SUMMARY:Адаптивная физическая культура (Практическое занятие)
 UID:c3b9c67be62ed3dca3daa619dae49230@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Абатуров А.И.\nМесто: корп. 13\, ауд. 402
+DTEND:20261128T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 402
+DTSTART:20261128T110000Z
+STATUS:CONFIRMED
+SUMMARY:Уголовно-исполнительное право (Практическое занятие)
+UID:4a3136318e5c12e20452cb7480bc96de@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 103а
+DTEND:20261218T065000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 103а
+DTSTART:20261218T052000Z
+STATUS:CONFIRMED
+SUMMARY:Риторика (Практическое занятие)
+UID:e97383a68a0fb1a59015db7993e00e1a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мартьянова С.А.\nМесто: корп. 13\, ауд. 610
+DTEND:20261216T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 610
+DTSTART:20261216T070000Z
+STATUS:CONFIRMED
+SUMMARY:Уголовно-процессуальное право (уголовный процесс) (Практическое занятие)
+UID:472ea265064528f67a6041a91723ad1f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 111
+DTEND:20261214T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 111
+DTSTART:20261214T110000Z
+STATUS:CONFIRMED
+SUMMARY:Земельное право (Лекция)
+UID:cd7875ccce9f79811f23e8802a11238b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Стрельникова И.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
+DTEND:20261120T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 106
+DTSTART:20261120T084500Z
+STATUS:CONFIRMED
+SUMMARY:Адаптивная физическая культура (Практическое занятие)
+UID:1be80ea4085ec5735fd886fede1901da@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Абатуров А.И.\nМесто: корп. 13\, ауд. 402
+DTEND:20261128T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 402
+DTSTART:20261128T084500Z
+STATUS:CONFIRMED
+SUMMARY:Уголовно-исполнительное право (Практическое занятие)
+UID:659e660a00db9c112c96320be9601a95@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 103а
+DTEND:20261113T065000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 103а
+DTSTART:20261113T052000Z
+STATUS:CONFIRMED
+SUMMARY:Риторика (Практическое занятие)
+UID:9180a3557ae76995cc1bc840800b6f55@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 108
+DTEND:20261113T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 108
+DTSTART:20261113T084500Z
+STATUS:CONFIRMED
+SUMMARY:Волейбол (Практическое занятие)
+UID:c455c3505b7eba25a5ca628793c4906a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мосечкин И.Н.\nМесто: корп. 13\, ауд. 408
+DTEND:20261112T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 408
+DTSTART:20261112T110000Z
+STATUS:CONFIRMED
+SUMMARY:Виктимология (Практическое занятие)
+UID:0cf89733eb72972cbad9bb0f46d485de@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шешуков А.Ю.\nМесто: корп. 13\, ауд. 402
+DTEND:20261120T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 402
+DTSTART:20261120T070000Z
+STATUS:CONFIRMED
+SUMMARY:Международное частное право (Практическое занятие)
+UID:839234e617e4b8e9bbf223c045557178@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мартьянова С.А.\nМесто: корп. 13\, ауд. 610
+DTEND:20261216T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 610
+DTSTART:20261216T084500Z
+STATUS:CONFIRMED
+SUMMARY:Уголовно-процессуальное право (уголовный процесс) (Практическое занятие)
+UID:5e7476ea81f6571702a1d40b86e05c05@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 404
+DTEND:20261117T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 404
+DTSTART:20261117T084500Z
+STATUS:CONFIRMED
+SUMMARY:Криминология (Практическое занятие)
+UID:97327cb0df70359d4e3cec2fb770a1f2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 610
+DTEND:20261105T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 610
+DTSTART:20261105T084500Z
+STATUS:CONFIRMED
+SUMMARY:Земельное право (Практическое занятие)
+UID:b66452fc4b050f938865c937c03e003d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 513
+DTEND:20261124T141500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 513
+DTSTART:20261124T124500Z
+STATUS:CONFIRMED
+SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Практическое занятие)
+UID:5b0e3c1d0cd4e3516c4b7ce6030b8e6c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шешуков А.Ю.\nМесто: корп. 13\, ауд. 402
+DTEND:20261204T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 402
+DTSTART:20261204T070000Z
+STATUS:CONFIRMED
+SUMMARY:Международное частное право (Практическое занятие)
+UID:744ea7835fbecc6106cddda5b793aec0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Абатуров А.И.\nМесто: корп. 13\, ауд. 402
+DTEND:20261212T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 402
+DTSTART:20261212T110000Z
+STATUS:CONFIRMED
+SUMMARY:Уголовно-исполнительное право (Практическое занятие)
+UID:e1846886b8010500c8c75d30ec57b43b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 108
+DTEND:20261106T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 108
+DTSTART:20261106T084500Z
+STATUS:CONFIRMED
+SUMMARY:Волейбол (Практическое занятие)
+UID:4db607f94abb30874ca22d6611635712@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 147
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 147
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:02d206dd92e977d2c7ef37999158445a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Абатуров А.И.\nМесто: корп. 13\, ауд. 110
+DTEND:20261117T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 110
+DTSTART:20261117T142000Z
+STATUS:CONFIRMED
+SUMMARY:Уголовно-исполнительное право (Лекция)
+UID:51f75f0f5b8a978fd9fc39c0451d2a4e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 105
+DTEND:20261211T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 105
+DTSTART:20261211T070000Z
+STATUS:CONFIRMED
+SUMMARY:Риторика (Лекция)
+UID:117b399d2710bc1bf35896f4a9843bcb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 111
+DTEND:20261130T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 111
+DTSTART:20261130T110000Z
+STATUS:CONFIRMED
+SUMMARY:Земельное право (Лекция)
+UID:007cc3e50d94cc33398d842ac260e3a1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Стрельникова И.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 106
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Адаптивная физическая культура (Практическое занятие)
+UID:a7e0dc381a55c087ae01a7831ab615f1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 147
+DTEND:20261106T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 147
+DTSTART:20261106T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:3ba5fe0b29c3767b9b73876b41c8032e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 110
+DTEND:20261201T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 110
+DTSTART:20261201T110000Z
+STATUS:CONFIRMED
+SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Лекция)
+UID:e43a007fa1d934d7a90a36fae6ac89fa@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 111
+DTEND:20261116T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 111
+DTSTART:20261116T110000Z
+STATUS:CONFIRMED
+SUMMARY:Земельное право (Лекция)
+UID:2a8f94ce40f420efaa2557e8b754e75a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Симахина Н.В.\nМесто: корп. 13\, ауд. 110
+DTEND:20261124T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 110
+DTSTART:20261124T142000Z
+STATUS:CONFIRMED
+SUMMARY:Международное частное право (Лекция)
+UID:67c2c9c9a952638059c27b1b22bb579d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 408
+DTEND:20261125T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 408
+DTSTART:20261125T110000Z
+STATUS:CONFIRMED
+SUMMARY:Криминология (Практическое занятие)
+UID:77a4e22157d8798a72969aed72777f69@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Морозова М.А.\nМесто: корп. 13\, ауд. 610
+DTEND:20261203T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 610
+DTSTART:20261203T110000Z
+STATUS:CONFIRMED
+SUMMARY:Криминология (Практическое занятие)
+UID:988b5cfb46ee7be1f498f30631a53bd6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 408
+DTEND:20261208T141500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 408
+DTSTART:20261208T124500Z
+STATUS:CONFIRMED
+SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Практическое занятие)
+UID:8d6b6ab2048afcfa08e248312a07d2b4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Коротаева О.А.\nМесто: корп. 13\, ауд. 609
+DTEND:20261112T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 609
+DTSTART:20261112T070000Z
+STATUS:CONFIRMED
+SUMMARY:Налоговое право (Практическое занятие)
+UID:3a205d09e03008f14ad42569fd815e05@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребнев И.А.\nМесто: корп. 13\, ауд. 610
+DTEND:20261217T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 610
+DTSTART:20261217T070000Z
+STATUS:CONFIRMED
+SUMMARY:Земельное право (Практическое занятие)
+UID:8f33be91dccd14c2aaec07dcbf652b82@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Коротаева О.А.\nМесто: корп. 13\, ауд. 609
+DTEND:20261126T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 609
+DTSTART:20261126T070000Z
+STATUS:CONFIRMED
+SUMMARY:Налоговое право (Практическое занятие)
+UID:73e864eb78efac814a6e772cc906a376@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 513
+DTEND:20261110T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 513
+DTSTART:20261110T110000Z
+STATUS:CONFIRMED
+SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Практическое занятие)
+UID:bb424f79899115501e33139fe2bff343@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Плотников Д.А.\nМесто: корп. 13\, ауд. 110
+DTEND:20261117T141500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 110
+DTSTART:20261117T124500Z
+STATUS:CONFIRMED
+SUMMARY:Гражданское процессуальное право (Гражданский процесс) (Лекция)
+UID:27f2cf2fb7be00467bfb89681ac4f1f4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 103а
+DTEND:20261211T065000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 103а
+DTSTART:20261211T052000Z
+STATUS:CONFIRMED
+SUMMARY:Риторика (Практическое занятие)
+UID:5bc1147d9b548fe38c2401d14470724b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Стрельникова И.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
+DTEND:20261127T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 106
+DTSTART:20261127T084500Z
+STATUS:CONFIRMED
+SUMMARY:Адаптивная физическая культура (Практическое занятие)
+UID:e336c001de92a076275eaa0ea167ef83@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Абатуров А.И.\nМесто: корп. 13\, ауд. 402
+DTEND:20261212T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 402
+DTSTART:20261212T084500Z
+STATUS:CONFIRMED
+SUMMARY:Уголовно-исполнительное право (Практическое занятие)
+UID:d5d6264eaefff7a8ee2aa723947bab51@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 108
+DTEND:20261204T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 108
+DTSTART:20261204T084500Z
+STATUS:CONFIRMED
+SUMMARY:Волейбол (Практическое занятие)
+UID:e2a2eab51679a480ca9eaae786c5c2ff@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Коротаева О.А.\nМесто: корп. 13\, ауд. 103а
+DTEND:20261116T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 103а
+DTSTART:20261116T070000Z
+STATUS:CONFIRMED
+SUMMARY:Налоговое право (Практическое занятие)
+UID:04d3da5f0bf39235b18c2dfd8c6d64df@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 108
+DTEND:20261120T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 108
+DTSTART:20261120T084500Z
+STATUS:CONFIRMED
+SUMMARY:Волейбол (Практическое занятие)
+UID:14b4bb5da6925bd197d8091c70b43875@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 103а
+DTEND:20261204T065000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 103а
+DTSTART:20261204T052000Z
+STATUS:CONFIRMED
+SUMMARY:Риторика (Практическое занятие)
+UID:b920072ad58570114cc2375b307018c3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 147
+DTEND:20261113T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 147
+DTSTART:20261113T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:aa3c8c392ee84b510a0877c66e71b694@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Калинин А.А.\nМесто: корп. 13\, ауд. 105
+DTEND:20261127T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 105
+DTSTART:20261127T070000Z
+STATUS:CONFIRMED
+SUMMARY:Риторика (Лекция)
+UID:7e9b899ed666df8ec2a202907b9b5b64@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шапков Ю.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 147
+DTEND:20261120T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 147
+DTSTART:20261120T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:a48b53f0942010b71e23d209c0bdf764@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шешуков А.Ю.\nМесто: корп. 13\, ауд. 103а
+DTEND:20261112T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 103а
+DTSTART:20261112T084500Z
+STATUS:CONFIRMED
+SUMMARY:Международное частное право (Практическое занятие)
+UID:961e524ea12b016484a02aabcc860ab7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мосечкин И.Н.\nМесто: корп. 13\, ауд. 408
+DTEND:20261126T123000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 408
+DTSTART:20261126T110000Z
+STATUS:CONFIRMED
+SUMMARY:Виктимология (Практическое занятие)
+UID:5bf34259e810be96f04c1768201097e1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Симахина Н.В.\nМесто: корп. 13\, ауд. 110
+DTEND:20261208T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 110
+DTSTART:20261208T142000Z
+STATUS:CONFIRMED
+SUMMARY:Международное частное право (Лекция)
+UID:f8917b45aeab3ba344dd3bb7df63079c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шешуков А.Ю.\nМесто: корп. 13\, ауд. 402
+DTEND:20261106T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 13\, ауд. 402
+DTSTART:20261106T070000Z
+STATUS:CONFIRMED
+SUMMARY:Международное частное право (Практическое занятие)
+UID:94f33ba08981286aa11ca7bc8b2ce84d@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR

@@ -8,21 +8,21 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
-DTEND:20261105T083000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 021
-DTSTART:20261105T070000Z
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 533
+DTEND:20261217T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 1\, ауд. 533
+DTSTART:20261217T124500Z
 STATUS:CONFIRMED
-SUMMARY:Теория автоматического управления (Практическое занятие)
-UID:d39ae696d4cc0ef76ed99fe1f829b0ee@vyatsu.schedule
+SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
+UID:de2fc716560ea9cc7d6cd7ed1b2854f2@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 303
 DTEND:20261127T123000Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 8\, ауд. 303
 DTSTART:20261127T110000Z
 STATUS:CONFIRMED
@@ -30,21 +30,10 @@ SUMMARY:Практикум по электрическим машинам (Ла�
 UID:e7018aeaa458a5ffee0648c1f0d22f76@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Леготин А.Б.\nПодгруппа: 1\nМесто: корп. 8\, ауд. 303
-DTEND:20261120T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 303
-DTSTART:20261120T124500Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лабораторная работа)
-UID:1ce57e7567e533bf3b52894a14ce0518@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Леготин А.Б.\nМесто: корп. 8\, ауд. 603
 DTEND:20261123T101500Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 8\, ауд. 603
 DTSTART:20261123T084500Z
 STATUS:CONFIRMED
@@ -52,53 +41,31 @@ SUMMARY:Электрические машины (Лекция)
 UID:0d656963cc607adc75db8f6b14cf5b3c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 533
-DTEND:20261119T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 1\, ауд. 533
-DTSTART:20261119T110000Z
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лалетин В.И.\nМесто: корп. 7\, ауд. 021
+DTEND:20261215T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261215T110000Z
 STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
-UID:4fb6c75eb3f1888ebff128f8bbae4c11@vyatsu.schedule
+SUMMARY:Электроника (Лекция)
+UID:046946688d719e369891a3225781dd0f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Лалетин В.И.\nПодгруппа: 1
 DTEND:20261106T101500Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 DTSTART:20261106T084500Z
 STATUS:CONFIRMED
 SUMMARY:Электроника (Лабораторная работа)
 UID:e8e38b80c132b2f1d1be6249dba0d62c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 506
-DTEND:20261112T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 506
-DTSTART:20261112T110000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерное проектирование электрических машин (Лекция)
-UID:613edb36c449cd488493a5d3076948b4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
-DTEND:20261127T083000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 413
-DTSTART:20261127T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерное проектирование электрических машин (Лабораторная работа)
-UID:3f601d6a5fe86334ac3744d6a8e56197@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 303
 DTEND:20261113T123000Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 8\, ауд. 303
 DTSTART:20261113T110000Z
 STATUS:CONFIRMED
@@ -106,53 +73,10 @@ SUMMARY:Практикум по электрическим машинам (Ла�
 UID:4f935110b118286bd75d372fe152859c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Лалетин В.И.\nМесто: корп. 7\, ауд. 021
-DTEND:20261201T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 021
-DTSTART:20261201T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника (Лекция)
-UID:0c186a7a61d4253eff8ad04e83b6ebd2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Леготин А.Б.\nПодгруппа: 1\nМесто: корп. 8\, ауд. 303
-DTEND:20261204T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 303
-DTSTART:20261204T124500Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лабораторная работа)
-UID:40b1e10f6888ac3ac1c79f5127ed1968@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Лалетин В.И.\nПодгруппа: 1
-DTEND:20261204T083000Z
-LAST-MODIFIED:20261202T164341Z
-DTSTART:20261204T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника (Лабораторная работа)
-UID:1f3a4d9398df1e62cacd47c3246e1976@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Лалетин В.И.\nМесто: корп. 7\, ауд. 021
-DTEND:20261110T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 021
-DTSTART:20261110T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника (Лекция)
-UID:e54f4e93f59402cff0aba7dc2bcf1cff@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
 DTEND:20261113T083000Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 8\, ауд. 413
 DTSTART:20261113T070000Z
 STATUS:CONFIRMED
@@ -160,32 +84,21 @@ SUMMARY:Инженерное проектирование электрическ
 UID:e2de13b16045e8d0cc68d5ffc5351ec0@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
-DTEND:20261103T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 021
-DTSTART:20261103T124500Z
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сластихин Н.С.\nПодгруппа: 1\nМесто: корп. 7\, ауд. 008
+DTEND:20261207T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 008
+DTSTART:20261207T110000Z
 STATUS:CONFIRMED
-SUMMARY:Теория автоматического управления (Лекция)
-UID:194c8471a8dc48ec520cc13534a5f1c8@vyatsu.schedule
+SUMMARY:Теория автоматического управления (Лабораторная работа)
+UID:5d18366890635d6851f26f6d088e0c63@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Леготин А.Б.\nПодгруппа: 1\nМесто: корп. 8\, ауд. 303
-DTEND:20261204T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 303
-DTSTART:20261204T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лабораторная работа)
-UID:562d629da87b70025a3a47e316fa3a12@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 603
 DTEND:20261130T141500Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 8\, ауд. 603
 DTSTART:20261130T124500Z
 STATUS:CONFIRMED
@@ -193,54 +106,21 @@ SUMMARY:Инженерное проектирование электрическ
 UID:fc7958dac9a5b35177938ce1d60d8539@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Дегтерев Б.И.\nМесто: корп. 1\, ауд. 533
-DTEND:20261105T101500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 1\, ауд. 533
-DTSTART:20261105T084500Z
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
+DTEND:20261208T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261208T124500Z
 STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
-UID:435430c0751fdecdcd2a2cd155d03374@vyatsu.schedule
+SUMMARY:Теория автоматического управления (Лекция)
+UID:42e6e5cf841e537b4e89c16fa1aa6bb9@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сластихин Н.С.\nПодгруппа: 1\nМесто: корп. 7\, ауд. 008
-DTEND:20261123T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 008
-DTSTART:20261123T110000Z
-STATUS:CONFIRMED
-SUMMARY:Теория автоматического управления (Лабораторная работа)
-UID:a0ad15acdbc83c731c7ded44b5e3b007@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 603
-DTEND:20261116T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261116T124500Z
-STATUS:CONFIRMED
-SUMMARY:Инженерное проектирование электрических машин (Лекция)
-UID:854f6196dfcacfee9e9a392e7218eb24@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 533
-DTEND:20261105T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 1\, ауд. 533
-DTSTART:20261105T110000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
-UID:ae42e717e9c0083bcf5347df39a77b21@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Дегтерев Б.И.\nМесто: корп. 1\, ауд. 533
 DTEND:20261119T101500Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 1\, ауд. 533
 DTSTART:20261119T084500Z
 STATUS:CONFIRMED
@@ -248,21 +128,10 @@ SUMMARY:Безопасность жизнедеятельности (Практ�
 UID:99f942e00cc8915d583f8c9a825c5512@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сластихин Н.С.\nПодгруппа: 1\nМесто: корп. 7\, ауд. 008
-DTEND:20261109T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 008
-DTSTART:20261109T110000Z
-STATUS:CONFIRMED
-SUMMARY:Теория автоматического управления (Лабораторная работа)
-UID:d4e750716f6d39cea50c15d189b3fec7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 301
 DTEND:20261110T101500Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 9\, ауд. 301
 DTSTART:20261110T084500Z
 STATUS:CONFIRMED
@@ -270,21 +139,10 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:a75eaf520577ca5d6befdab0954e4e59@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Лалетин В.И.\nМесто: корп. 7\, ауд. 021
-DTEND:20261124T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 021
-DTSTART:20261124T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника (Лекция)
-UID:354fd712387ee86b1083b4d0995a97f9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Леготин А.Б.\nПодгруппа: 1\nМесто: корп. 8\, ауд. 303
 DTEND:20261120T123000Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 8\, ауд. 303
 DTSTART:20261120T110000Z
 STATUS:CONFIRMED
@@ -292,140 +150,31 @@ SUMMARY:Электрические машины (Лабораторная раб
 UID:84a174489df696fc29bd82388b9cfd5d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 507
-DTEND:20261116T083000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 507
-DTSTART:20261116T070000Z
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сластихин Н.С.\nПодгруппа: 1\nМесто: корп. 7\, ауд. 008
+DTEND:20261207T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 008
+DTSTART:20261207T124500Z
 STATUS:CONFIRMED
-SUMMARY:Практикум по электрическим машинам (Практическое занятие)
-UID:01068e053e0cda5c1e56ae0262021627@vyatsu.schedule
+SUMMARY:Теория автоматического управления (Лабораторная работа)
+UID:f4ac108938c6cc15f69b3456ea07fbaf@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Леготин А.Б.\nМесто: корп. 8\, ауд. 603
-DTEND:20261109T101500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261109T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лекция)
-UID:90312dc1fa95f7f6103204bc1d1e84ae@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Леготин А.Б.\nМесто: корп. 8\, ауд. 603
-DTEND:20261116T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261116T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лекция)
-UID:010e101d1c8e0fc55114aa0e3775f540@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Лалетин В.И.\nПодгруппа: 1
-DTEND:20261120T083000Z
-LAST-MODIFIED:20261202T164341Z
-DTSTART:20261120T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника (Лабораторная работа)
-UID:d56c5652a85c82635a5adfbb63de3986@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Лалетин В.И.\nПодгруппа: 1
 DTEND:20261120T101500Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 DTSTART:20261120T084500Z
 STATUS:CONFIRMED
 SUMMARY:Электроника (Лабораторная работа)
 UID:2f7e8b53e2f6f48a65a19562179f1f56@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 301
-DTEND:20261124T101500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 9\, ауд. 301
-DTSTART:20261124T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:6efc38d18731a92096f3da3ef6779f76@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 506
-DTEND:20261126T101500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 506
-DTSTART:20261126T084500Z
-STATUS:CONFIRMED
-SUMMARY:Инженерное проектирование электрических машин (Лекция)
-UID:18d0a179136895f8b6b069aad8936268@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харин А.Н.\nМесто: корп. 8\, ауд. 413
-DTEND:20261111T083000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 413
-DTSTART:20261111T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Практическое занятие)
-UID:e54201906f8247d49825be91f7bd5a8d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 507
-DTEND:20261130T101500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 507
-DTSTART:20261130T084500Z
-STATUS:CONFIRMED
-SUMMARY:Практикум по электрическим машинам (Практическое занятие)
-UID:282b283e243d0e360a5ab5f17c03f362@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
-DTEND:20261117T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 021
-DTSTART:20261117T124500Z
-STATUS:CONFIRMED
-SUMMARY:Теория автоматического управления (Лекция)
-UID:a0f6d993e34ce256eb413bce68997be4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 301
-DTEND:20261201T101500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 9\, ауд. 301
-DTSTART:20261201T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:1c65aa506b03c61e3b1a92fdd01e898b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сластихин Н.С.\nПодгруппа: 1\nМесто: корп. 7\, ауд. 008
-DTEND:20261109T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 008
-DTSTART:20261109T124500Z
-STATUS:CONFIRMED
-SUMMARY:Теория автоматического управления (Лабораторная работа)
-UID:6e04cc952d25f886bcf58f8b7b720ca6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 533
 DTEND:20261203T123000Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 1\, ауд. 533
 DTSTART:20261203T110000Z
 STATUS:CONFIRMED
@@ -433,98 +182,21 @@ SUMMARY:Безопасность жизнедеятельности (Лабор�
 UID:69682ac37e33def93e8f89b3fdc6e847@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 506
-DTEND:20261126T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 506
-DTSTART:20261126T110000Z
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 533
+DTEND:20261217T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 1\, ауд. 533
+DTSTART:20261217T110000Z
 STATUS:CONFIRMED
-SUMMARY:Инженерное проектирование электрических машин (Лекция)
-UID:9256d667ee711a6ce4252e9a865ab151@vyatsu.schedule
+SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
+UID:e906206461f27008cadf73d444622590@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Леготин А.Б.\nМесто: корп. 8\, ауд. 603
-DTEND:20261130T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261130T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лекция)
-UID:b5d10a219a04508584fbf33f8f7ae319@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 603
-DTEND:20261109T083000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261109T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерное проектирование электрических машин (Лекция)
-UID:d1294d55ee39fe4788d5f206865ab71c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Лалетин В.И.\nМесто: корп. 7\, ауд. 021
-DTEND:20261103T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 021
-DTSTART:20261103T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника (Лекция)
-UID:4a6b2a191e062c020ae2d9eeee7fc54f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
-DTEND:20261124T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 021
-DTSTART:20261124T124500Z
-STATUS:CONFIRMED
-SUMMARY:Теория автоматического управления (Лекция)
-UID:bdf2d1b5930c6b229372f7f66d62887c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харин А.Н.\nМесто: корп. 8\, ауд. 413
-DTEND:20261125T083000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 413
-DTSTART:20261125T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Практическое занятие)
-UID:68fd6f7680eb8b89a388b5bd5e0b833b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 301
-DTEND:20261103T101500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 9\, ауд. 301
-DTSTART:20261103T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:746f1b8d1aea8cbeea7817b3d2504d68@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 303
-DTEND:20261113T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 303
-DTSTART:20261113T124500Z
-STATUS:CONFIRMED
-SUMMARY:Практикум по электрическим машинам (Лабораторная работа)
-UID:6a0389d888942e1975022eb2b2d2a8a4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 303
 DTEND:20261127T141500Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 8\, ауд. 303
 DTSTART:20261127T124500Z
 STATUS:CONFIRMED
@@ -532,32 +204,21 @@ SUMMARY:Практикум по электрическим машинам (Ла�
 UID:7812ada8f9e67fc5a558a0a9e1b1f15a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Лалетин В.И.\nМесто: корп. 7\, ауд. 021
-DTEND:20261117T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 021
-DTSTART:20261117T110000Z
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харин А.Н.\nМесто: корп. 8\, ауд. 413
+DTEND:20261125T083000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 413
+DTSTART:20261125T070000Z
 STATUS:CONFIRMED
-SUMMARY:Электроника (Лекция)
-UID:e29f08baab0a05cc1f2d970c9f1b8a1d@vyatsu.schedule
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:68fd6f7680eb8b89a388b5bd5e0b833b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
-DTEND:20261201T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 021
-DTSTART:20261201T124500Z
-STATUS:CONFIRMED
-SUMMARY:Теория автоматического управления (Лекция)
-UID:71e2cab426f193f965c88fc4e4edeaf3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
 DTEND:20261119T083000Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 7\, ауд. 021
 DTSTART:20261119T070000Z
 STATUS:CONFIRMED
@@ -565,21 +226,21 @@ SUMMARY:Теория автоматического управления (Пра
 UID:b7967023f2e4b8ae67cd1b6c04d69b7a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Леготин А.Б.\nПодгруппа: 1\nМесто: корп. 8\, ауд. 303
-DTEND:20261106T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 303
-DTSTART:20261106T124500Z
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 301
+DTEND:20261208T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 9\, ауд. 301
+DTSTART:20261208T084500Z
 STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лабораторная работа)
-UID:5372c423c6be0ea6793ebcb103911cbd@vyatsu.schedule
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:54c590b0e95c40cfc71fdfb61456d941@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 507
 DTEND:20261130T083000Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 8\, ауд. 507
 DTSTART:20261130T070000Z
 STATUS:CONFIRMED
@@ -587,64 +248,21 @@ SUMMARY:Практикум по электрическим машинам (Пр�
 UID:bba67e1e20fb1c6dda4b209c11a9d658@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Дегтерев Б.И.\nМесто: корп. 1\, ауд. 533
-DTEND:20261203T101500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 1\, ауд. 533
-DTSTART:20261203T084500Z
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 303
+DTEND:20261211T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 303
+DTSTART:20261211T124500Z
 STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
-UID:344dff0ff1c307bf7818b82fafaa3e99@vyatsu.schedule
+SUMMARY:Практикум по электрическим машинам (Лабораторная работа)
+UID:c0a48721a6b587d2622ecebbdeef9463@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 506
-DTEND:20261126T155000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 506
-DTSTART:20261126T142000Z
-STATUS:CONFIRMED
-SUMMARY:Практикум по электрическим машинам (Практическое занятие)
-UID:61ee09ac8e45e131c9e26316443273df@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Лалетин В.И.\nПодгруппа: 1
-DTEND:20261106T083000Z
-LAST-MODIFIED:20261202T164341Z
-DTSTART:20261106T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника (Лабораторная работа)
-UID:0e7bda4c9ca82ff114292337eb03db6c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
-DTEND:20261126T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 413
-DTSTART:20261126T124500Z
-STATUS:CONFIRMED
-SUMMARY:Инженерное проектирование электрических машин (Практическое занятие)
-UID:e2305b71b725bdc6ca45399a2c609d47@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
-DTEND:20261110T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 021
-DTSTART:20261110T124500Z
-STATUS:CONFIRMED
-SUMMARY:Теория автоматического управления (Лекция)
-UID:0cd8c06067e33df85175299f03f259b7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 506
 DTEND:20261112T101500Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 8\, ауд. 506
 DTSTART:20261112T084500Z
 STATUS:CONFIRMED
@@ -652,32 +270,10 @@ SUMMARY:Инженерное проектирование электрическ
 UID:5d347c6f999cf50ee5c6a1f5e0eb4244@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
-DTEND:20261112T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 413
-DTSTART:20261112T124500Z
-STATUS:CONFIRMED
-SUMMARY:Инженерное проектирование электрических машин (Практическое занятие)
-UID:f372c2b837a4be91f559b456137420c0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Леготин А.Б.\nПодгруппа: 1\nМесто: корп. 8\, ауд. 303
-DTEND:20261106T123000Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 303
-DTSTART:20261106T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лабораторная работа)
-UID:c77d24d2016d43156818729764f36b4e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 533
 DTEND:20261119T141500Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 1\, ауд. 533
 DTSTART:20261119T124500Z
 STATUS:CONFIRMED
@@ -685,54 +281,10 @@ SUMMARY:Безопасность жизнедеятельности (Лабор�
 UID:c9ea11686d0747e1fc1afd217192fd1a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
-DTEND:20261113T101500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 413
-DTSTART:20261113T084500Z
-STATUS:CONFIRMED
-SUMMARY:Инженерное проектирование электрических машин (Лабораторная работа)
-UID:def82e340ea16e649230d40ab35c2e8f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сластихин Н.С.\nПодгруппа: 1\nМесто: корп. 7\, ауд. 008
-DTEND:20261123T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 7\, ауд. 008
-DTSTART:20261123T124500Z
-STATUS:CONFIRMED
-SUMMARY:Теория автоматического управления (Лабораторная работа)
-UID:82c2cec767119eed3ed2484e7f44b2eb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 533
-DTEND:20261105T141500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 1\, ауд. 533
-DTSTART:20261105T124500Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
-UID:334c731286bbea6d3f22aa7b15f63c71@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
-DTEND:20261127T101500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 413
-DTSTART:20261127T084500Z
-STATUS:CONFIRMED
-SUMMARY:Инженерное проектирование электрических машин (Лабораторная работа)
-UID:07025dc9ef56cdd5708f2abc34dfb568@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 020
 DTEND:20261203T083000Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 7\, ауд. 020
 DTSTART:20261203T070000Z
 STATUS:CONFIRMED
@@ -740,10 +292,21 @@ SUMMARY:Теория автоматического управления (Пра
 UID:cc049f0f780160090d7568bc0f29bad4@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
+DTEND:20261113T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 413
+DTSTART:20261113T084500Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лабораторная работа)
+UID:def82e340ea16e649230d40ab35c2e8f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 533
 DTEND:20261203T141500Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 1\, ауд. 533
 DTSTART:20261203T124500Z
 STATUS:CONFIRMED
@@ -751,21 +314,514 @@ SUMMARY:Безопасность жизнедеятельности (Лабор�
 UID:63d9233124b8c75d0ec5d2983b90437d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 507
-DTEND:20261116T101500Z
-LAST-MODIFIED:20261202T164341Z
-LOCATION:корп. 8\, ауд. 507
-DTSTART:20261116T084500Z
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лалетин В.И.\nМесто: корп. 7\, ауд. 021
+DTEND:20261201T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261201T110000Z
 STATUS:CONFIRMED
-SUMMARY:Практикум по электрическим машинам (Практическое занятие)
-UID:7e3c00b23a29c085eec4ac040f6b78cf@vyatsu.schedule
+SUMMARY:Электроника (Лекция)
+UID:0c186a7a61d4253eff8ad04e83b6ebd2@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Леготин А.Б.\nПодгруппа: 1\nМесто: корп. 8\, ауд. 303
+DTEND:20261204T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 303
+DTSTART:20261204T124500Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лабораторная работа)
+UID:40b1e10f6888ac3ac1c79f5127ed1968@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
+DTEND:20261127T083000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 413
+DTSTART:20261127T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лабораторная работа)
+UID:3f601d6a5fe86334ac3744d6a8e56197@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лалетин В.И.\nМесто: корп. 7\, ауд. 021
+DTEND:20261110T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261110T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника (Лекция)
+UID:e54f4e93f59402cff0aba7dc2bcf1cff@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Дегтерев Б.И.\nМесто: корп. 1\, ауд. 533
+DTEND:20261105T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 1\, ауд. 533
+DTSTART:20261105T084500Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
+UID:435430c0751fdecdcd2a2cd155d03374@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 603
+DTEND:20261214T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261214T124500Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лекция)
+UID:bf4ec6926dd65431d99e0d97488528ef@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 303
+DTEND:20261211T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 303
+DTSTART:20261211T110000Z
+STATUS:CONFIRMED
+SUMMARY:Практикум по электрическим машинам (Лабораторная работа)
+UID:1a6f808fdf7cc342906a980c96174552@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 507
+DTEND:20261214T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 507
+DTSTART:20261214T084500Z
+STATUS:CONFIRMED
+SUMMARY:Практикум по электрическим машинам (Практическое занятие)
+UID:c779156c35935b5f6401dee1bf654353@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
+DTEND:20261217T083000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261217T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теория автоматического управления (Практическое занятие)
+UID:97ce3f89248477af931929505591d95a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 506
+DTEND:20261126T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 506
+DTSTART:20261126T110000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лекция)
+UID:9256d667ee711a6ce4252e9a865ab151@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
+DTEND:20261201T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261201T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория автоматического управления (Лекция)
+UID:71e2cab426f193f965c88fc4e4edeaf3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лалетин В.И.\nМесто: корп. 7\, ауд. 021
+DTEND:20261117T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261117T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника (Лекция)
+UID:e29f08baab0a05cc1f2d970c9f1b8a1d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 507
+DTEND:20261214T083000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 507
+DTSTART:20261214T070000Z
+STATUS:CONFIRMED
+SUMMARY:Практикум по электрическим машинам (Практическое занятие)
+UID:be9770c2ee7465eca950ec857bf73ac7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Леготин А.Б.\nПодгруппа: 1\nМесто: корп. 8\, ауд. 303
+DTEND:20261106T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 303
+DTSTART:20261106T124500Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лабораторная работа)
+UID:5372c423c6be0ea6793ebcb103911cbd@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
+DTEND:20261126T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 413
+DTSTART:20261126T124500Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Практическое занятие)
+UID:e2305b71b725bdc6ca45399a2c609d47@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Дегтерев Б.И.\nМесто: корп. 1\, ауд. 533
+DTEND:20261217T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 1\, ауд. 533
+DTSTART:20261217T084500Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
+UID:dd3aad73ec8320c0bb6d3bca429e827c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 506
+DTEND:20261210T155000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 506
+DTSTART:20261210T142000Z
+STATUS:CONFIRMED
+SUMMARY:Практикум по электрическим машинам (Практическое занятие)
+UID:8cfe46e875f8eec2bc371874e44e21b8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Леготин А.Б.\nПодгруппа: 1\nМесто: корп. 8\, ауд. 303
+DTEND:20261120T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 303
+DTSTART:20261120T124500Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лабораторная работа)
+UID:1ce57e7567e533bf3b52894a14ce0518@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Леготин А.Б.\nПодгруппа: 1\nМесто: корп. 8\, ауд. 303
+DTEND:20261218T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 303
+DTSTART:20261218T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лабораторная работа)
+UID:85a2f8cfe317feec203b4ce2f4a120d9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Леготин А.Б.\nПодгруппа: 1\nМесто: корп. 8\, ауд. 303
+DTEND:20261204T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 303
+DTSTART:20261204T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лабораторная работа)
+UID:562d629da87b70025a3a47e316fa3a12@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харин А.Н.\nМесто: корп. 8\, ауд. 413
+DTEND:20261209T083000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 413
+DTSTART:20261209T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:ae75cc1612fdb80ee2222e3b366d3954@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 533
+DTEND:20261105T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 1\, ауд. 533
+DTSTART:20261105T110000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
+UID:ae42e717e9c0083bcf5347df39a77b21@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лалетин В.И.\nМесто: корп. 7\, ауд. 021
+DTEND:20261124T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261124T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника (Лекция)
+UID:354fd712387ee86b1083b4d0995a97f9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Леготин А.Б.\nМесто: корп. 8\, ауд. 603
+DTEND:20261214T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261214T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лекция)
+UID:a470123753b3fe332a96ac80346a6119@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 507
+DTEND:20261116T083000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 507
+DTSTART:20261116T070000Z
+STATUS:CONFIRMED
+SUMMARY:Практикум по электрическим машинам (Практическое занятие)
+UID:01068e053e0cda5c1e56ae0262021627@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Леготин А.Б.\nМесто: корп. 8\, ауд. 603
+DTEND:20261116T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261116T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лекция)
+UID:010e101d1c8e0fc55114aa0e3775f540@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Леготин А.Б.\nПодгруппа: 1\nМесто: корп. 8\, ауд. 303
+DTEND:20261218T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 303
+DTSTART:20261218T124500Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лабораторная работа)
+UID:9dd033919d0695913dff8f7115461762@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
+DTEND:20261215T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261215T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория автоматического управления (Лекция)
+UID:cd7a2aae375ecd23d28edcc49e48ab8f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 301
+DTEND:20261124T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 9\, ауд. 301
+DTSTART:20261124T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:6efc38d18731a92096f3da3ef6779f76@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харин А.Н.\nМесто: корп. 8\, ауд. 413
+DTEND:20261111T083000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 413
+DTSTART:20261111T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:e54201906f8247d49825be91f7bd5a8d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 301
+DTEND:20261201T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 9\, ауд. 301
+DTSTART:20261201T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:1c65aa506b03c61e3b1a92fdd01e898b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
+DTEND:20261117T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261117T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория автоматического управления (Лекция)
+UID:a0f6d993e34ce256eb413bce68997be4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 603
+DTEND:20261207T083000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261207T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лекция)
+UID:f90df58d8e50c43ead04682622f83097@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 603
+DTEND:20261109T083000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261109T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лекция)
+UID:d1294d55ee39fe4788d5f206865ab71c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
+DTEND:20261124T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261124T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория автоматического управления (Лекция)
+UID:bdf2d1b5930c6b229372f7f66d62887c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 303
+DTEND:20261113T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 303
+DTSTART:20261113T124500Z
+STATUS:CONFIRMED
+SUMMARY:Практикум по электрическим машинам (Лабораторная работа)
+UID:6a0389d888942e1975022eb2b2d2a8a4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Дегтерев Б.И.\nМесто: корп. 1\, ауд. 533
+DTEND:20261203T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 1\, ауд. 533
+DTSTART:20261203T084500Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
+UID:344dff0ff1c307bf7818b82fafaa3e99@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Леготин А.Б.\nМесто: корп. 8\, ауд. 603
+DTEND:20261207T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261207T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лекция)
+UID:db71a49acdc356b975727554cc331fe9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Лалетин В.И.\nПодгруппа: 1
+DTEND:20261106T083000Z
+LAST-MODIFIED:20261203T210201Z
+DTSTART:20261106T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника (Лабораторная работа)
+UID:0e7bda4c9ca82ff114292337eb03db6c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
+DTEND:20261110T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261110T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория автоматического управления (Лекция)
+UID:0cd8c06067e33df85175299f03f259b7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Лалетин В.И.\nПодгруппа: 1
+DTEND:20261204T083000Z
+LAST-MODIFIED:20261203T210201Z
+DTSTART:20261204T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника (Лабораторная работа)
+UID:1f3a4d9398df1e62cacd47c3246e1976@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сластихин Н.С.\nПодгруппа: 1\nМесто: корп. 7\, ауд. 008
+DTEND:20261123T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 008
+DTSTART:20261123T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория автоматического управления (Лабораторная работа)
+UID:82c2cec767119eed3ed2484e7f44b2eb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Леготин А.Б.\nПодгруппа: 1\nМесто: корп. 8\, ауд. 303
+DTEND:20261106T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 303
+DTSTART:20261106T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лабораторная работа)
+UID:c77d24d2016d43156818729764f36b4e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
+DTEND:20261127T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 413
+DTSTART:20261127T084500Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лабораторная работа)
+UID:07025dc9ef56cdd5708f2abc34dfb568@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 533
+DTEND:20261105T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 1\, ауд. 533
+DTSTART:20261105T124500Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
+UID:334c731286bbea6d3f22aa7b15f63c71@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 301
+DTEND:20261215T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 9\, ауд. 301
+DTSTART:20261215T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:f378805717d317a9a9408c29fb6d9dd4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 603
 DTEND:20261123T083000Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 8\, ауд. 603
 DTSTART:20261123T070000Z
 STATUS:CONFIRMED
@@ -773,10 +829,10 @@ SUMMARY:Инженерное проектирование электрическ
 UID:d6205af1a11b0284b6b4dcedcdd3f00a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 301
 DTEND:20261117T101500Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 9\, ауд. 301
 DTSTART:20261117T084500Z
 STATUS:CONFIRMED
@@ -784,10 +840,10 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:afe4874056aa3946769edbe6ce55051e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 506
 DTEND:20261112T155000Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 LOCATION:корп. 8\, ауд. 506
 DTSTART:20261112T142000Z
 STATUS:CONFIRMED
@@ -795,10 +851,240 @@ SUMMARY:Практикум по электрическим машинам (Пр�
 UID:db8a086d05772c7f53dd0e7a0dc2f48e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164341Z
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 506
+DTEND:20261210T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 506
+DTSTART:20261210T110000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лекция)
+UID:642f6df1fa2d4df457eab8442267cb92@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сластихин Н.С.\nМесто: корп. 7\, ауд. 021
+DTEND:20261105T083000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261105T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теория автоматического управления (Практическое занятие)
+UID:d39ae696d4cc0ef76ed99fe1f829b0ee@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 533
+DTEND:20261119T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 1\, ауд. 533
+DTSTART:20261119T110000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
+UID:4fb6c75eb3f1888ebff128f8bbae4c11@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 506
+DTEND:20261112T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 506
+DTSTART:20261112T110000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лекция)
+UID:613edb36c449cd488493a5d3076948b4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сластихин Н.С.\nПодгруппа: 1\nМесто: корп. 7\, ауд. 008
+DTEND:20261123T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 008
+DTSTART:20261123T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теория автоматического управления (Лабораторная работа)
+UID:a0ad15acdbc83c731c7ded44b5e3b007@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 603
+DTEND:20261116T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261116T124500Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лекция)
+UID:854f6196dfcacfee9e9a392e7218eb24@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сластихин Н.С.\nПодгруппа: 1\nМесто: корп. 7\, ауд. 008
+DTEND:20261109T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 008
+DTSTART:20261109T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теория автоматического управления (Лабораторная работа)
+UID:d4e750716f6d39cea50c15d189b3fec7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Леготин А.Б.\nМесто: корп. 8\, ауд. 603
+DTEND:20261109T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261109T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лекция)
+UID:90312dc1fa95f7f6103204bc1d1e84ae@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Лалетин В.И.\nПодгруппа: 1
+DTEND:20261120T083000Z
+LAST-MODIFIED:20261203T210201Z
+DTSTART:20261120T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника (Лабораторная работа)
+UID:d56c5652a85c82635a5adfbb63de3986@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 506
+DTEND:20261210T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 506
+DTSTART:20261210T084500Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лекция)
+UID:c19311843da7681865ab17870b8054d5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
+DTEND:20261210T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 413
+DTSTART:20261210T124500Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Практическое занятие)
+UID:4fb294c2944134f3ef2bd2ad19de4746@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 506
+DTEND:20261126T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 506
+DTSTART:20261126T084500Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лекция)
+UID:18d0a179136895f8b6b069aad8936268@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 507
+DTEND:20261130T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 507
+DTSTART:20261130T084500Z
+STATUS:CONFIRMED
+SUMMARY:Практикум по электрическим машинам (Практическое занятие)
+UID:282b283e243d0e360a5ab5f17c03f362@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 413
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лабораторная работа)
+UID:293d2b345fbea92a3b452cac3083806a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сластихин Н.С.\nПодгруппа: 1\nМесто: корп. 7\, ауд. 008
+DTEND:20261109T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 008
+DTSTART:20261109T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория автоматического управления (Лабораторная работа)
+UID:6e04cc952d25f886bcf58f8b7b720ca6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Леготин А.Б.\nМесто: корп. 8\, ауд. 603
+DTEND:20261130T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261130T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лекция)
+UID:b5d10a219a04508584fbf33f8f7ae319@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 506
+DTEND:20261126T155000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 506
+DTSTART:20261126T142000Z
+STATUS:CONFIRMED
+SUMMARY:Практикум по электрическим машинам (Практическое занятие)
+UID:61ee09ac8e45e131c9e26316443273df@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
+DTEND:20261112T141500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 413
+DTSTART:20261112T124500Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Практическое занятие)
+UID:f372c2b837a4be91f559b456137420c0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лалетин В.И.\nМесто: корп. 7\, ауд. 021
+DTEND:20261208T123000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 7\, ауд. 021
+DTSTART:20261208T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника (Лекция)
+UID:ae0b9525e2de91a5f9668d3933912166@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 413
+DTEND:20261211T083000Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 413
+DTSTART:20261211T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерное проектирование электрических машин (Лабораторная работа)
+UID:6b67d1eb523497a65224b7b9a3402f0c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шестаков А.В.\nМесто: корп. 8\, ауд. 507
+DTEND:20261116T101500Z
+LAST-MODIFIED:20261203T210201Z
+LOCATION:корп. 8\, ауд. 507
+DTSTART:20261116T084500Z
+STATUS:CONFIRMED
+SUMMARY:Практикум по электрическим машинам (Практическое занятие)
+UID:7e3c00b23a29c085eec4ac040f6b78cf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210201Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Лалетин В.И.\nПодгруппа: 1
 DTEND:20261204T101500Z
-LAST-MODIFIED:20261202T164341Z
+LAST-MODIFIED:20261203T210201Z
 DTSTART:20261204T084500Z
 STATUS:CONFIRMED
 SUMMARY:Электроника (Лабораторная работа)

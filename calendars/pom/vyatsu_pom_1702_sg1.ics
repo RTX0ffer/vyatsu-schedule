@@ -8,65 +8,76 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Морозова М.А.\nМесто: корп. 19\, ауд. 220
-DTEND:20261103T155000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 19\, ауд. 220
-DTSTART:20261103T142000Z
-STATUS:CONFIRMED
-SUMMARY:Мониторинг морфо-функционального состояния занимающихся физической культурой (Лекция)
-UID:a621b11d9d310685a7a63cd9a8739642@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тютюнник С.И.\nМесто: корп. 1\, ауд. 236
-DTEND:20261105T172500Z
-LAST-MODIFIED:20261202T164343Z
+DTEND:20261217T155000Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 1\, ауд. 236
-DTSTART:20261105T155500Z
+DTSTART:20261217T142000Z
 STATUS:CONFIRMED
 SUMMARY:Иностранный язык в профессиональной деятельности (Практическое занятие)
-UID:e285f454994e6dc7a80927ef2db7102f@vyatsu.schedule
+UID:b2cb3122f0feee0b31a3e49ee4dbaac3@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Санникова А.В.\nМесто: корп. 19\, ауд. 220
-DTEND:20261103T172500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 19\, ауд. 220
-DTSTART:20261103T155500Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 407
+DTEND:20261214T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 2\, ауд. 407
+DTSTART:20261214T155500Z
 STATUS:CONFIRMED
-SUMMARY:Мониторинг морфо-функционального состояния занимающихся физической культурой (Практическое занятие)
-UID:dd8b86d4e759e09c366129ddcd0165da@vyatsu.schedule
+SUMMARY:Управление педагогическим проектом (Практическое занятие)
+UID:62881b3164b2a13fd94ae449fd8de77c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Санникова А.В.\nМесто: корп. 19\, ауд. 259
-DTEND:20261106T141500Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 19\, ауд. 259
-DTSTART:20261106T124500Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 219
+DTEND:20261208T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 219
+DTSTART:20261208T155500Z
 STATUS:CONFIRMED
-SUMMARY:Общая теория и методика физической культуры (Лекция)
-UID:61493926faf234b36e23dc25b54e64ec@vyatsu.schedule
+SUMMARY:Менеджмент в образовании (Практическое занятие)
+UID:c4b63cb8d38ec1c55701c18b4e3bf2ac@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Санникова А.В.\nМесто: корп. 19\, ауд. 259
-DTEND:20261106T155000Z
-LAST-MODIFIED:20261202T164343Z
-LOCATION:корп. 19\, ауд. 259
-DTSTART:20261106T142000Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Симонова Г.И.\nМесто: корп. 15\, ауд. 430
+DTEND:20261209T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 15\, ауд. 430
+DTSTART:20261209T142000Z
 STATUS:CONFIRMED
-SUMMARY:Общая теория и методика физической культуры (Практическое занятие)
-UID:56ecfd72a9d527f1ed2dae2fbc8fc4d5@vyatsu.schedule
+SUMMARY:Методология педагогических исследований (Практическое занятие)
+UID:7ad4a478a08cb3d98796e7a65c0ede5c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тютюнник С.И.\nМесто: корп. 1\, ауд. 236
+DTEND:20261217T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261217T155500Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык в профессиональной деятельности (Практическое занятие)
+UID:95871d6f14d346125bfc60bee5d97526@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 211
+DTEND:20261210T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 211
+DTSTART:20261210T142000Z
+STATUS:CONFIRMED
+SUMMARY:Менеджмент в образовании (Практическое занятие)
+UID:13e0949c0d315a213deadf3cea95c2a9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Санникова А.В.\nМесто: корп. 19\, ауд. 259
 DTEND:20261106T172500Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 19\, ауд. 259
 DTSTART:20261106T155500Z
 STATUS:CONFIRMED
@@ -74,14 +85,190 @@ SUMMARY:Общая теория и методика физической кул�
 UID:14092ff57d84002bd12dc1a05e02dcd3@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164343Z
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Санникова А.В.\nМесто: корп. 19\, ауд. 220
+DTEND:20261215T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 19\, ауд. 220
+DTSTART:20261215T142000Z
+STATUS:CONFIRMED
+SUMMARY:Мониторинг морфо-функционального состояния занимающихся физической культурой (Практическое занятие)
+UID:f1bc53a3af215ae1f449299ac37d7e69@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тютюнник С.И.\nМесто: корп. 1\, ауд. 236
 DTEND:20261105T155000Z
-LAST-MODIFIED:20261202T164343Z
+LAST-MODIFIED:20261203T210203Z
 LOCATION:корп. 1\, ауд. 236
 DTSTART:20261105T142000Z
 STATUS:CONFIRMED
 SUMMARY:Иностранный язык в профессиональной деятельности (Практическое занятие)
 UID:5039771c6df263b3b90e9222465d4113@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Санникова А.В.\nМесто: корп. 19\, ауд. 220
+DTEND:20261215T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 19\, ауд. 220
+DTSTART:20261215T155500Z
+STATUS:CONFIRMED
+SUMMARY:Мониторинг морфо-функционального состояния занимающихся физической культурой (Практическое занятие)
+UID:272390deeee655f3aead7aeb89fc4403@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Симонова Г.И.\nМесто: корп. 15\, ауд. 430
+DTEND:20261209T141500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 15\, ауд. 430
+DTSTART:20261209T124500Z
+STATUS:CONFIRMED
+SUMMARY:Методология педагогических исследований (Лекция)
+UID:d0a76a9080c4eca30ad031a4a6b48ddd@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Симонова Г.И.\nМесто: корп. 15\, ауд. 430
+DTEND:20261209T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 15\, ауд. 430
+DTSTART:20261209T155500Z
+STATUS:CONFIRMED
+SUMMARY:Методология педагогических исследований (Практическое занятие)
+UID:5fd14c8c2724064c74517837e018d725@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Санникова А.В.\nМесто: корп. 19\, ауд. 259
+DTEND:20261106T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 19\, ауд. 259
+DTSTART:20261106T142000Z
+STATUS:CONFIRMED
+SUMMARY:Общая теория и методика физической культуры (Практическое занятие)
+UID:56ecfd72a9d527f1ed2dae2fbc8fc4d5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кадочникова Н.И.\nМесто: корп. 19\, ауд. 219
+DTEND:20261212T065000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 19\, ауд. 219
+DTSTART:20261212T052000Z
+STATUS:CONFIRMED
+SUMMARY:Основы здорового образа жизни и здоровьесберегающие образовательные технологии (Лекция)
+UID:5c76c2521a0e3af622a6f22f71f66e7a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кадочникова Н.И.\nМесто: корп. 19\, ауд. 219
+DTEND:20261212T083000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 19\, ауд. 219
+DTSTART:20261212T070000Z
+STATUS:CONFIRMED
+SUMMARY:Основы здорового образа жизни и здоровьесберегающие образовательные технологии (Практическое занятие)
+UID:ea345367a7972f18fa445c252dd3265a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 219
+DTEND:20261208T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 219
+DTSTART:20261208T142000Z
+STATUS:CONFIRMED
+SUMMARY:Управление педагогическим проектом (Практическое занятие)
+UID:2f8b300a21bf1c24b5573b4bcf8feea2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тютюнник С.И.\nМесто: корп. 1\, ауд. 236
+DTEND:20261105T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261105T155500Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык в профессиональной деятельности (Практическое занятие)
+UID:e285f454994e6dc7a80927ef2db7102f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 211
+DTEND:20261210T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 14\, ауд. 211
+DTSTART:20261210T155500Z
+STATUS:CONFIRMED
+SUMMARY:Менеджмент в образовании (Практическое занятие)
+UID:c16f033fbdd9c053a93fb4c26dfc3e99@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Санникова А.В.\nМесто: корп. 19\, ауд. 259
+DTEND:20261218T172500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 19\, ауд. 259
+DTSTART:20261218T155500Z
+STATUS:CONFIRMED
+SUMMARY:Общая теория и методика физической культуры (Практическое занятие)
+UID:4896e0976b245a1dda10ac8778718b77@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Санникова А.В.\nМесто: корп. 19\, ауд. 259
+DTEND:20261218T141500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 19\, ауд. 259
+DTSTART:20261218T124500Z
+STATUS:CONFIRMED
+SUMMARY:Общая теория и методика физической культуры (Практическое занятие)
+UID:6b5dbe7de361f7a81c87ee00164f8b5b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Санникова А.В.\nМесто: корп. 19\, ауд. 259
+DTEND:20261218T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 19\, ауд. 259
+DTSTART:20261218T142000Z
+STATUS:CONFIRMED
+SUMMARY:Общая теория и методика физической культуры (Практическое занятие)
+UID:4fb9613eee31160aee95a0c6b50627dd@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 407
+DTEND:20261214T155000Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 2\, ауд. 407
+DTSTART:20261214T142000Z
+STATUS:CONFIRMED
+SUMMARY:Управление педагогическим проектом (Лекция)
+UID:a097d6a7b68abeaa8287bd273d2e5946@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Санникова А.В.\nМесто: корп. 19\, ауд. 259
+DTEND:20261106T141500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 19\, ауд. 259
+DTSTART:20261106T124500Z
+STATUS:CONFIRMED
+SUMMARY:Общая теория и методика физической культуры (Лекция)
+UID:61493926faf234b36e23dc25b54e64ec@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210203Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кадочникова Н.И.\nМесто: корп. 19\, ауд. 219
+DTEND:20261212T101500Z
+LAST-MODIFIED:20261203T210203Z
+LOCATION:корп. 19\, ауд. 219
+DTSTART:20261212T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы здорового образа жизни и здоровьесберегающие образовательные технологии (Практическое занятие)
+UID:907f0f3e14accef1590e257c514c0271@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR

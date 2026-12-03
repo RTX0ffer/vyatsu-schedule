@@ -8,98 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
-DTEND:20261203T083000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 264
-DTSTART:20261203T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
-UID:4b258bae6d1eadcaa4cea1029dec2ff8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
-DTEND:20261105T083000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 264
-DTSTART:20261105T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
-UID:479c13c592f2d9514966329f9a3300a7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 264
-DTEND:20261124T141500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 264
-DTSTART:20261124T124500Z
-STATUS:CONFIRMED
-SUMMARY:Дизайн промышленных изделий (Практическое занятие)
-UID:996b87de4dd8cee3c41defc0803b4d6b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Плюснин Е.С.\nМесто: корп. 1\, ауд. 242
-DTEND:20261201T083000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261201T070000Z
-STATUS:CONFIRMED
-SUMMARY:Технология конструкционных материалов (Лекция)
-UID:f88bc3f66caeeb25006a3c578618d248@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
-DTEND:20261105T065000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 264
-DTSTART:20261105T052000Z
-STATUS:CONFIRMED
-SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
-UID:0cfa29003bca1b0756e7a7be1f34875e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 256
-DTEND:20261201T123000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 256
-DTSTART:20261201T110000Z
-STATUS:CONFIRMED
-SUMMARY:Дизайн промышленных изделий (Практическое занятие)
-UID:acb8a1e83f800d2d592fb0194a80a282@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
-DTEND:20261105T123000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 10\, ауд. 206
-DTSTART:20261105T110000Z
-STATUS:CONFIRMED
-SUMMARY:Трехмерная компьютерная графика (Лабораторная работа)
-UID:fd6422f60297515b0f8ab8fa679befc3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Плюснин Е.С.\nМесто: корп. 1\, ауд. 242
-DTEND:20261103T083000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261103T070000Z
-STATUS:CONFIRMED
-SUMMARY:Технология конструкционных материалов (Лекция)
-UID:354e7948c77d15dbf05c299527cd37a3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кушова И.А.\nМесто: корп. 1\, ауд. 311
 DTEND:20261112T123000Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 1\, ауд. 311
 DTSTART:20261112T110000Z
 STATUS:CONFIRMED
@@ -107,10 +19,10 @@ SUMMARY:Основы российского законодательства (П
 UID:4c571fa876f17576f35bab943db50938@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 534
 DTEND:20261112T141500Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 1\, ауд. 534
 DTSTART:20261112T124500Z
 STATUS:CONFIRMED
@@ -118,43 +30,10 @@ SUMMARY:История России (Лекция)
 UID:c40f0ee3252c4201c61dec07162e3845@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Останин А.О.\nМесто: корп. 1\, ауд. 404
-DTEND:20261125T083000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 404
-DTSTART:20261125T070000Z
-STATUS:CONFIRMED
-SUMMARY:Введение в проектную деятельность (Практическое занятие)
-UID:473a04593925ea389d50806aa278f802@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 207
-DTEND:20261110T101500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 2\, ауд. 207
-DTSTART:20261110T084500Z
-STATUS:CONFIRMED
-SUMMARY:Экономика (Практическое занятие)
-UID:3ad1de7da0c3533a462ad45db17f6933@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
-DTEND:20261110T083000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261110T070000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:41aacc390beabbedc30e95a186e91bdd@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Бёрдов Д.А.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 217
 DTEND:20261113T123000Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 10\, ауд. 217
 DTSTART:20261113T110000Z
 STATUS:CONFIRMED
@@ -162,32 +41,10 @@ SUMMARY:Основы производственного мастерства (Л
 UID:4abbe6580e8c10e6b804893efc89bba2@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
-DTEND:20261127T083000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 9\, ауд. 115
-DTSTART:20261127T070000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:28d32518f024d939d11f10679560619f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 256
-DTEND:20261117T141500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 256
-DTSTART:20261117T124500Z
-STATUS:CONFIRMED
-SUMMARY:Дизайн промышленных изделий (Практическое занятие)
-UID:dbab8e2fad9434dce67108686d1e76c2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сенников А.И.\nМесто: корп. 2\, ауд. 206
 DTEND:20261123T101500Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 2\, ауд. 206
 DTSTART:20261123T084500Z
 STATUS:CONFIRMED
@@ -195,65 +52,21 @@ SUMMARY:История России (Практическое занятие)
 UID:134792faa6104d1b3e14de7c38b7905b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 264
-DTEND:20261110T141500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 264
-DTSTART:20261110T124500Z
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Останин А.О.\nМесто: корп. 1\, ауд. 404
+DTEND:20261209T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 404
+DTSTART:20261209T070000Z
 STATUS:CONFIRMED
-SUMMARY:Дизайн промышленных изделий (Практическое занятие)
-UID:9880ec98fbbbe0bacaf7ebb118c99a42@vyatsu.schedule
+SUMMARY:Введение в проектную деятельность (Практическое занятие)
+UID:6e1e013493a93f938d7e8738c9e31047@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Плюснин Е.С.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 026
-DTEND:20261116T123000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 026
-DTSTART:20261116T110000Z
-STATUS:CONFIRMED
-SUMMARY:Технология конструкционных материалов (Лабораторная работа)
-UID:abce0de4075f5979fc0e6ac645bc04bf@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
-DTEND:20261119T065000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 264
-DTSTART:20261119T052000Z
-STATUS:CONFIRMED
-SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
-UID:f709dc3eec4cb5762b02284c44d88b66@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 256
-DTEND:20261103T123000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 256
-DTSTART:20261103T110000Z
-STATUS:CONFIRMED
-SUMMARY:Дизайн промышленных изделий (Практическое занятие)
-UID:3574fb9d71f86d0838643399aedbf497@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
-DTEND:20261204T083000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 9\, ауд. 115
-DTSTART:20261204T070000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:087888c04658fca311dda310ded156c1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
 DTEND:20261109T141500Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 10\, ауд. 206
 DTSTART:20261109T124500Z
 STATUS:CONFIRMED
@@ -261,10 +74,10 @@ SUMMARY:Трехмерная компьютерная графика (Лабор
 UID:44b3b050ae0de18042d476bbad567daf@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
 DTEND:20261119T123000Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 10\, ауд. 206
 DTSTART:20261119T110000Z
 STATUS:CONFIRMED
@@ -272,98 +85,32 @@ SUMMARY:Трехмерная компьютерная графика (Лабор
 UID:1d482a0a6ba61b0d029eae148e35d38e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Бёрдов Д.А.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 217
-DTEND:20261125T141500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 10\, ауд. 217
-DTSTART:20261125T124500Z
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
+DTEND:20261211T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261211T070000Z
 STATUS:CONFIRMED
-SUMMARY:Основы производственного мастерства (Лабораторная работа)
-UID:5b440f3001e8c99ee555a67e2293adfa@vyatsu.schedule
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:f96eab938a9787b06d37752c39db027d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
-DTEND:20261203T141500Z
-LAST-MODIFIED:20261202T164340Z
+DTEND:20261217T123000Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 10\, ауд. 206
-DTSTART:20261203T124500Z
+DTSTART:20261217T110000Z
 STATUS:CONFIRMED
 SUMMARY:Трехмерная компьютерная графика (Лабораторная работа)
-UID:a0acdd3f32f1340ba65b3a4ac5b4f80f@vyatsu.schedule
+UID:8a0b9e2a69436abd534e7b419606a6b6@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Плюснин Е.С.\nМесто: корп. 1\, ауд. 242
-DTEND:20261117T083000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261117T070000Z
-STATUS:CONFIRMED
-SUMMARY:Технология конструкционных материалов (Лекция)
-UID:9d5904718a782946d20ee2faef2d788e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 256
-DTEND:20261201T141500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 256
-DTSTART:20261201T124500Z
-STATUS:CONFIRMED
-SUMMARY:Дизайн промышленных изделий (Практическое занятие)
-UID:5d45d332421afc8863e4429372a6f8f3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
-DTEND:20261203T065000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 264
-DTSTART:20261203T052000Z
-STATUS:CONFIRMED
-SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
-UID:79bfc4a804bc0669063d05573773360d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 206
-DTEND:20261123T083000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 2\, ауд. 206
-DTSTART:20261123T070000Z
-STATUS:CONFIRMED
-SUMMARY:Экономика (Практическое занятие)
-UID:45d12c08b25430450e9d36a2d283f38a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 256
-DTEND:20261103T141500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 256
-DTSTART:20261103T124500Z
-STATUS:CONFIRMED
-SUMMARY:Дизайн промышленных изделий (Практическое занятие)
-UID:ce9c333be1060f883b05a3603304f809@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сенников А.И.\nМесто: корп. 2\, ауд. 206
-DTEND:20261109T101500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 2\, ауд. 206
-DTSTART:20261109T084500Z
-STATUS:CONFIRMED
-SUMMARY:История России (Практическое занятие)
-UID:42e9597ee774de1cef9be3074d548996@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
 DTEND:20261105T141500Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 10\, ауд. 206
 DTSTART:20261105T124500Z
 STATUS:CONFIRMED
@@ -371,21 +118,10 @@ SUMMARY:Трехмерная компьютерная графика (Лабор
 UID:723a86bd09e0e36b3a006449d08c493c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
-DTEND:20261117T065000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261117T052000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:2466657e40c3deb51b8858060b1a6821@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
 DTEND:20261120T083000Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 9\, ауд. 115
 DTSTART:20261120T070000Z
 STATUS:CONFIRMED
@@ -393,21 +129,10 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:2b8fc12d48312451396569cb34cf890d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Останин А.О.\nМесто: корп. 1\, ауд. 404
-DTEND:20261125T101500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 404
-DTSTART:20261125T084500Z
-STATUS:CONFIRMED
-SUMMARY:Введение в проектную деятельность (Практическое занятие)
-UID:36665f43f75dbd240d4576f8e12f4704@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кушова И.А.\nМесто: корп. 1\, ауд. 311
 DTEND:20261126T123000Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 1\, ауд. 311
 DTSTART:20261126T110000Z
 STATUS:CONFIRMED
@@ -415,54 +140,21 @@ SUMMARY:Основы российского законодательства (П
 UID:7822c34f44a860330867d17afee55e91@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
-DTEND:20261123T141500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 10\, ауд. 206
-DTSTART:20261123T124500Z
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 264
+DTEND:20261208T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261208T110000Z
 STATUS:CONFIRMED
-SUMMARY:Трехмерная компьютерная графика (Лабораторная работа)
-UID:eb4334d2b99536cfeab74999696d6ad3@vyatsu.schedule
+SUMMARY:Дизайн промышленных изделий (Практическое занятие)
+UID:b6a041ecf9410ea706b3398aee6f0c69@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
-DTEND:20261124T083000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261124T070000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:e9ee5f2410c68a0dcb9ecac9d10adb46@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
-DTEND:20261201T065000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261201T052000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:d457076f3240ccffad13a879da9957f0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
-DTEND:20261109T123000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 10\, ауд. 206
-DTSTART:20261109T110000Z
-STATUS:CONFIRMED
-SUMMARY:Трехмерная компьютерная графика (Лабораторная работа)
-UID:b97021fd0209283af7ee271aae0933ca@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Останин А.О.\nМесто: корп. 1\, ауд. 404
 DTEND:20261111T083000Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 1\, ауд. 404
 DTSTART:20261111T070000Z
 STATUS:CONFIRMED
@@ -470,98 +162,21 @@ SUMMARY:Введение в проектную деятельность (Пра�
 UID:b4c0ac4264e9f0cf6196d364987c9684@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
-DTEND:20261113T083000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 9\, ауд. 115
-DTSTART:20261113T070000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:d992c79f366c821b06e3e5b61ed55446@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 264
-DTEND:20261124T123000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 264
-DTSTART:20261124T110000Z
-STATUS:CONFIRMED
-SUMMARY:Дизайн промышленных изделий (Практическое занятие)
-UID:4749684ed3a1b312e2d534a5d2624ffb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 264
-DTEND:20261110T123000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 264
-DTSTART:20261110T110000Z
-STATUS:CONFIRMED
-SUMMARY:Дизайн промышленных изделий (Практическое занятие)
-UID:0646091b29e264026a7a67f266703869@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Плюснин Е.С.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 026
-DTEND:20261130T123000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 026
-DTSTART:20261130T110000Z
-STATUS:CONFIRMED
-SUMMARY:Технология конструкционных материалов (Лабораторная работа)
-UID:96ec2767d41664a95ba592e41f484976@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Останин А.О.\nМесто: корп. 1\, ауд. 404
-DTEND:20261111T101500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 404
-DTSTART:20261111T084500Z
-STATUS:CONFIRMED
-SUMMARY:Введение в проектную деятельность (Практическое занятие)
-UID:c60544535078e5e41cd8d65f315a7375@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
-DTEND:20261103T065000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261103T052000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:31bd6b6efa144498fa2f448352ff6eb7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Бёрдов Д.А.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 217
-DTEND:20261113T141500Z
-LAST-MODIFIED:20261202T164340Z
+DTEND:20261211T141500Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 10\, ауд. 217
-DTSTART:20261113T124500Z
+DTSTART:20261211T124500Z
 STATUS:CONFIRMED
 SUMMARY:Основы производственного мастерства (Лабораторная работа)
-UID:c71e9bd7d6b9ada295d15e3eac742e23@vyatsu.schedule
+UID:22985bebc4b1a1b1879bef29a14b09da@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
-DTEND:20261119T083000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 21\, ауд. 264
-DTSTART:20261119T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
-UID:8c5aca23526b9abd80ba55442930d41e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
 DTEND:20261119T141500Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 10\, ауд. 206
 DTSTART:20261119T124500Z
 STATUS:CONFIRMED
@@ -569,10 +184,208 @@ SUMMARY:Трехмерная компьютерная графика (Лабор
 UID:8566f19e828ea869ad09d0142849a2d3@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
+DTEND:20261119T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261119T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
+UID:8c5aca23526b9abd80ba55442930d41e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 206
+DTEND:20261207T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 2\, ауд. 206
+DTSTART:20261207T070000Z
+STATUS:CONFIRMED
+SUMMARY:Экономика (Практическое занятие)
+UID:9db91dc19df7eae55712e2ba78a06fca@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
+DTEND:20261217T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261217T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
+UID:d207a3aa79ebcf1b4c4b061bd7124d06@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
+DTEND:20261215T065000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261215T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:e7ca634edef0fd8a18525a84063730c6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
+DTEND:20261203T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261203T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
+UID:4b258bae6d1eadcaa4cea1029dec2ff8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 256
+DTEND:20261201T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 256
+DTSTART:20261201T110000Z
+STATUS:CONFIRMED
+SUMMARY:Дизайн промышленных изделий (Практическое занятие)
+UID:acb8a1e83f800d2d592fb0194a80a282@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
+DTEND:20261207T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 10\, ауд. 206
+DTSTART:20261207T124500Z
+STATUS:CONFIRMED
+SUMMARY:Трехмерная компьютерная графика (Лабораторная работа)
+UID:477ea3678e4dd1fa9ade3713719ca53c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 236
+DTEND:20261219T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261219T070000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Практическое занятие)
+UID:8eab5fc545140bd968bc2626724369f9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 256
+DTEND:20261215T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 256
+DTSTART:20261215T124500Z
+STATUS:CONFIRMED
+SUMMARY:Дизайн промышленных изделий (Практическое занятие)
+UID:da6044565e98955ecf52f1efe0e8be45@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Плюснин Е.С.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 026
+DTEND:20261116T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 026
+DTSTART:20261116T110000Z
+STATUS:CONFIRMED
+SUMMARY:Технология конструкционных материалов (Лабораторная работа)
+UID:abce0de4075f5979fc0e6ac645bc04bf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
+DTEND:20261217T065000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261217T052000Z
+STATUS:CONFIRMED
+SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
+UID:8a915b389a815d939a4ffaf2e43ccd59@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
+DTEND:20261203T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 10\, ауд. 206
+DTSTART:20261203T124500Z
+STATUS:CONFIRMED
+SUMMARY:Трехмерная компьютерная графика (Лабораторная работа)
+UID:a0acdd3f32f1340ba65b3a4ac5b4f80f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 256
+DTEND:20261201T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 256
+DTSTART:20261201T124500Z
+STATUS:CONFIRMED
+SUMMARY:Дизайн промышленных изделий (Практическое занятие)
+UID:5d45d332421afc8863e4429372a6f8f3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
+DTEND:20261203T065000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261203T052000Z
+STATUS:CONFIRMED
+SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
+UID:79bfc4a804bc0669063d05573773360d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 206
+DTEND:20261123T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 2\, ауд. 206
+DTSTART:20261123T070000Z
+STATUS:CONFIRMED
+SUMMARY:Экономика (Практическое занятие)
+UID:45d12c08b25430450e9d36a2d283f38a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сенников А.И.\nМесто: корп. 2\, ауд. 206
+DTEND:20261109T101500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 2\, ауд. 206
+DTSTART:20261109T084500Z
+STATUS:CONFIRMED
+SUMMARY:История России (Практическое занятие)
+UID:42e9597ee774de1cef9be3074d548996@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
+DTEND:20261123T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 10\, ауд. 206
+DTSTART:20261123T124500Z
+STATUS:CONFIRMED
+SUMMARY:Трехмерная компьютерная графика (Лабораторная работа)
+UID:eb4334d2b99536cfeab74999696d6ad3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 264
+DTEND:20261124T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261124T110000Z
+STATUS:CONFIRMED
+SUMMARY:Дизайн промышленных изделий (Практическое занятие)
+UID:4749684ed3a1b312e2d534a5d2624ffb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Плюснин Е.С.\nМесто: корп. 1\, ауд. 128
 DTEND:20261124T065000Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 1\, ауд. 128
 DTSTART:20261124T052000Z
 STATUS:CONFIRMED
@@ -580,43 +393,10 @@ SUMMARY:Технология конструкционных материалов
 UID:c5b045bc3923b999c00365a8814a9c31@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Бёрдов Д.А.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 217
-DTEND:20261125T123000Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 10\, ауд. 217
-DTSTART:20261125T110000Z
-STATUS:CONFIRMED
-SUMMARY:Основы производственного мастерства (Лабораторная работа)
-UID:d55287b49b35dbe58c7cb8a5704f1f62@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Плюснин Е.С.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 026
-DTEND:20261116T141500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 026
-DTSTART:20261116T124500Z
-STATUS:CONFIRMED
-SUMMARY:Технология конструкционных материалов (Лабораторная работа)
-UID:a101bf20988be89f90bc89e1dd8b7c29@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Плюснин Е.С.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 026
-DTEND:20261130T141500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 026
-DTSTART:20261130T124500Z
-STATUS:CONFIRMED
-SUMMARY:Технология конструкционных материалов (Лабораторная работа)
-UID:c290e8ec445e9fa4976513a4ba2acf71@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
 DTEND:20261123T123000Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 10\, ауд. 206
 DTSTART:20261123T110000Z
 STATUS:CONFIRMED
@@ -624,10 +404,10 @@ SUMMARY:Трехмерная компьютерная графика (Лабор
 UID:5d94caf8f26c76ca54b5f54d7caabb16@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
 DTEND:20261203T123000Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 10\, ауд. 206
 DTSTART:20261203T110000Z
 STATUS:CONFIRMED
@@ -635,10 +415,10 @@ SUMMARY:Трехмерная компьютерная графика (Лабор
 UID:bdd8ed56cb9e3d05ac55f9018cb9dc56@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
 DTEND:20261106T083000Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 9\, ауд. 115
 DTSTART:20261106T070000Z
 STATUS:CONFIRMED
@@ -646,21 +426,10 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:738be640fcc3e9a5506745a193c39131@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 534
-DTEND:20261126T141500Z
-LAST-MODIFIED:20261202T164340Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261126T124500Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:0dcc738d7572027ab6fed8a0537894b2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Плюснин Е.С.\nМесто: корп. 1\, ауд. 128
 DTEND:20261110T065000Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 1\, ауд. 128
 DTSTART:20261110T052000Z
 STATUS:CONFIRMED
@@ -668,14 +437,476 @@ SUMMARY:Технология конструкционных материалов
 UID:4369fd65a37d2003d90b9dc15dae1fc4@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164340Z
+DTSTAMP:20261203T210200Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 256
 DTEND:20261117T123000Z
-LAST-MODIFIED:20261202T164340Z
+LAST-MODIFIED:20261203T210200Z
 LOCATION:корп. 21\, ауд. 256
 DTSTART:20261117T110000Z
 STATUS:CONFIRMED
 SUMMARY:Дизайн промышленных изделий (Практическое занятие)
 UID:6ba154fe8818c09ec6b48beca915f764@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Плюснин Е.С.\nМесто: корп. 1\, ауд. 242
+DTEND:20261215T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 242
+DTSTART:20261215T070000Z
+STATUS:CONFIRMED
+SUMMARY:Технология конструкционных материалов (Лекция)
+UID:8f9e4b842a984b349242c5e19fe0c599@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
+DTEND:20261105T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261105T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
+UID:479c13c592f2d9514966329f9a3300a7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
+DTEND:20261217T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 10\, ауд. 206
+DTSTART:20261217T124500Z
+STATUS:CONFIRMED
+SUMMARY:Трехмерная компьютерная графика (Лабораторная работа)
+UID:bfe57bbf8face9c775b67b45567b9a31@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
+DTEND:20261127T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261127T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:28d32518f024d939d11f10679560619f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Плюснин Е.С.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 026
+DTEND:20261214T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 026
+DTSTART:20261214T110000Z
+STATUS:CONFIRMED
+SUMMARY:Технология конструкционных материалов (Лабораторная работа)
+UID:4ba8b30f8163776bcec455f8f5a2a5b5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 256
+DTEND:20261117T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 256
+DTSTART:20261117T124500Z
+STATUS:CONFIRMED
+SUMMARY:Дизайн промышленных изделий (Практическое занятие)
+UID:dbab8e2fad9434dce67108686d1e76c2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
+DTEND:20261119T065000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261119T052000Z
+STATUS:CONFIRMED
+SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
+UID:f709dc3eec4cb5762b02284c44d88b66@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
+DTEND:20261204T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261204T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:087888c04658fca311dda310ded156c1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 236
+DTEND:20261219T101500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261219T084500Z
+STATUS:CONFIRMED
+SUMMARY:История России (Практическое занятие)
+UID:0def58dceecac18aa79cf5cac5d6b013@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Бёрдов Д.А.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 217
+DTEND:20261125T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 10\, ауд. 217
+DTSTART:20261125T124500Z
+STATUS:CONFIRMED
+SUMMARY:Основы производственного мастерства (Лабораторная работа)
+UID:5b440f3001e8c99ee555a67e2293adfa@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Плюснин Е.С.\nМесто: корп. 1\, ауд. 242
+DTEND:20261117T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 242
+DTSTART:20261117T070000Z
+STATUS:CONFIRMED
+SUMMARY:Технология конструкционных материалов (Лекция)
+UID:9d5904718a782946d20ee2faef2d788e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
+DTEND:20261124T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261124T070000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:e9ee5f2410c68a0dcb9ecac9d10adb46@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Останин А.О.\nМесто: корп. 1\, ауд. 404
+DTEND:20261209T101500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 404
+DTSTART:20261209T084500Z
+STATUS:CONFIRMED
+SUMMARY:Введение в проектную деятельность (Практическое занятие)
+UID:fac976d0415a9711641ee2782cfd35bc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
+DTEND:20261201T065000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261201T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:d457076f3240ccffad13a879da9957f0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
+DTEND:20261113T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261113T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:d992c79f366c821b06e3e5b61ed55446@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Плюснин Е.С.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 026
+DTEND:20261130T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 026
+DTSTART:20261130T110000Z
+STATUS:CONFIRMED
+SUMMARY:Технология конструкционных материалов (Лабораторная работа)
+UID:96ec2767d41664a95ba592e41f484976@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 264
+DTEND:20261110T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261110T110000Z
+STATUS:CONFIRMED
+SUMMARY:Дизайн промышленных изделий (Практическое занятие)
+UID:0646091b29e264026a7a67f266703869@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Бёрдов Д.А.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 217
+DTEND:20261113T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 10\, ауд. 217
+DTSTART:20261113T124500Z
+STATUS:CONFIRMED
+SUMMARY:Основы производственного мастерства (Лабораторная работа)
+UID:c71e9bd7d6b9ada295d15e3eac742e23@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Бёрдов Д.А.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 217
+DTEND:20261125T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 10\, ауд. 217
+DTSTART:20261125T110000Z
+STATUS:CONFIRMED
+SUMMARY:Основы производственного мастерства (Лабораторная работа)
+UID:d55287b49b35dbe58c7cb8a5704f1f62@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Плюснин Е.С.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 026
+DTEND:20261130T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 026
+DTSTART:20261130T124500Z
+STATUS:CONFIRMED
+SUMMARY:Технология конструкционных материалов (Лабораторная работа)
+UID:c290e8ec445e9fa4976513a4ba2acf71@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 256
+DTEND:20261215T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 256
+DTSTART:20261215T110000Z
+STATUS:CONFIRMED
+SUMMARY:Дизайн промышленных изделий (Практическое занятие)
+UID:d1588670ed7e39dcda440ff813bb0463@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 264
+DTEND:20261124T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261124T124500Z
+STATUS:CONFIRMED
+SUMMARY:Дизайн промышленных изделий (Практическое занятие)
+UID:996b87de4dd8cee3c41defc0803b4d6b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Плюснин Е.С.\nМесто: корп. 1\, ауд. 242
+DTEND:20261201T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 242
+DTSTART:20261201T070000Z
+STATUS:CONFIRMED
+SUMMARY:Технология конструкционных материалов (Лекция)
+UID:f88bc3f66caeeb25006a3c578618d248@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Николаев А.Л.\nМесто: корп. 21\, ауд. 264
+DTEND:20261105T065000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261105T052000Z
+STATUS:CONFIRMED
+SUMMARY:Инфографика и технический рисунок (Лабораторная работа)
+UID:0cfa29003bca1b0756e7a7be1f34875e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
+DTEND:20261218T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261218T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:aac9058a3650bf959c8a7ae9cd4b8510@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
+DTEND:20261105T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 10\, ауд. 206
+DTSTART:20261105T110000Z
+STATUS:CONFIRMED
+SUMMARY:Трехмерная компьютерная графика (Лабораторная работа)
+UID:fd6422f60297515b0f8ab8fa679befc3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Останин А.О.\nМесто: корп. 1\, ауд. 404
+DTEND:20261125T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 404
+DTSTART:20261125T070000Z
+STATUS:CONFIRMED
+SUMMARY:Введение в проектную деятельность (Практическое занятие)
+UID:473a04593925ea389d50806aa278f802@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 207
+DTEND:20261110T101500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 2\, ауд. 207
+DTSTART:20261110T084500Z
+STATUS:CONFIRMED
+SUMMARY:Экономика (Практическое занятие)
+UID:3ad1de7da0c3533a462ad45db17f6933@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Плюснин Е.С.\nМесто: корп. 1\, ауд. 128
+DTEND:20261208T065000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 128
+DTSTART:20261208T052000Z
+STATUS:CONFIRMED
+SUMMARY:Технология конструкционных материалов (Лекция)
+UID:83bfc86cdf76288234295c584e42225d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
+DTEND:20261110T083000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261110T070000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:41aacc390beabbedc30e95a186e91bdd@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
+DTEND:20261207T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 10\, ауд. 206
+DTSTART:20261207T110000Z
+STATUS:CONFIRMED
+SUMMARY:Трехмерная компьютерная графика (Лабораторная работа)
+UID:dbb695d804ebb5fb245a6c5a9fe30f6b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Плюснин Е.С.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 026
+DTEND:20261214T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 026
+DTSTART:20261214T124500Z
+STATUS:CONFIRMED
+SUMMARY:Технология конструкционных материалов (Лабораторная работа)
+UID:a09bad77e073ad4f8c911e5474d037fe@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 264
+DTEND:20261110T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261110T124500Z
+STATUS:CONFIRMED
+SUMMARY:Дизайн промышленных изделий (Практическое занятие)
+UID:9880ec98fbbbe0bacaf7ebb118c99a42@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
+DTEND:20261117T065000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261117T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:2466657e40c3deb51b8858060b1a6821@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Останин А.О.\nМесто: корп. 1\, ауд. 404
+DTEND:20261125T101500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 404
+DTSTART:20261125T084500Z
+STATUS:CONFIRMED
+SUMMARY:Введение в проектную деятельность (Практическое занятие)
+UID:36665f43f75dbd240d4576f8e12f4704@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Макушев В.Ю.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
+DTEND:20261109T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 10\, ауд. 206
+DTSTART:20261109T110000Z
+STATUS:CONFIRMED
+SUMMARY:Трехмерная компьютерная графика (Лабораторная работа)
+UID:b97021fd0209283af7ee271aae0933ca@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кушова И.А.\nМесто: корп. 1\, ауд. 311
+DTEND:20261210T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 311
+DTSTART:20261210T110000Z
+STATUS:CONFIRMED
+SUMMARY:Основы российского законодательства (Практическое занятие)
+UID:839298b3c5c40feddd9f4f9fdf9a1982@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Останин А.О.\nМесто: корп. 1\, ауд. 404
+DTEND:20261111T101500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 404
+DTSTART:20261111T084500Z
+STATUS:CONFIRMED
+SUMMARY:Введение в проектную деятельность (Практическое занятие)
+UID:c60544535078e5e41cd8d65f315a7375@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Бёрдов Д.А.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 217
+DTEND:20261211T123000Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 10\, ауд. 217
+DTSTART:20261211T110000Z
+STATUS:CONFIRMED
+SUMMARY:Основы производственного мастерства (Лабораторная работа)
+UID:94759f04741a2e9e105015b1b4e156ce@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Плюснин Е.С.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 026
+DTEND:20261116T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 026
+DTSTART:20261116T124500Z
+STATUS:CONFIRMED
+SUMMARY:Технология конструкционных материалов (Лабораторная работа)
+UID:a101bf20988be89f90bc89e1dd8b7c29@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 21\, ауд. 264
+DTEND:20261208T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 21\, ауд. 264
+DTSTART:20261208T124500Z
+STATUS:CONFIRMED
+SUMMARY:Дизайн промышленных изделий (Практическое занятие)
+UID:6a7c33ea9cfcae008d81c2ecad53ff9c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210200Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 534
+DTEND:20261126T141500Z
+LAST-MODIFIED:20261203T210200Z
+LOCATION:корп. 1\, ауд. 534
+DTSTART:20261126T124500Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:0dcc738d7572027ab6fed8a0537894b2@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR

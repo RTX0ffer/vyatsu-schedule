@@ -8,65 +8,21 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261120T065000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261120T052000Z
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
+DTEND:20261210T155000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261210T142000Z
 STATUS:CONFIRMED
-SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
-UID:9d4c6364c5e7caed931bdf14731b43ba@vyatsu.schedule
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:efe8aa5990368d76b9392d42c7f4e37d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
-DTEND:20261116T123000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 206
-DTSTART:20261116T110000Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
-UID:3df2c3a09a079f629f03bc75c3d28dfa@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261120T083000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261120T070000Z
-STATUS:CONFIRMED
-SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
-UID:7b44f2864ebf42d3d641a7b671af4299@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261117T123000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261117T110000Z
-STATUS:CONFIRMED
-SUMMARY:Локальные вычислительные сети и их безопасность (Лабораторная работа)
-UID:6d831891546a21c37a9060862312321c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
-DTEND:20261123T101500Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 206
-DTSTART:20261123T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория информации и кодирования (Лабораторная работа)
-UID:75f9da8f1aa03ee9c82504eb7fd019cf@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
 DTEND:20261127T141500Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261127T124500Z
 STATUS:CONFIRMED
@@ -74,31 +30,10 @@ SUMMARY:Сети и системы передачи информации (Лек
 UID:a35a662253df08b8f6b985a79c6c6db9@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261204T083000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261204T070000Z
-STATUS:CONFIRMED
-SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
-UID:47ed00c51080db131c3adb01d934acc5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.
-DTEND:20261111T101500Z
-LAST-MODIFIED:20261202T164336Z
-DTSTART:20261111T084500Z
-STATUS:CONFIRMED
-SUMMARY:Методы и средства криптографической защиты информации (Лекция)
-UID:7016655d080fd3557dddde385f6d26fe@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
 DTEND:20261119T155000Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 9\, ауд. 115
 DTSTART:20261119T142000Z
 STATUS:CONFIRMED
@@ -106,65 +41,20 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:56d2caa18834b273516f3d843a169c73@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Колупаев А.В.\nМесто: корп. 3\, ауд. 102
-DTEND:20261126T065000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261126T052000Z
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.
+DTEND:20261209T101500Z
+LAST-MODIFIED:20261203T210155Z
+DTSTART:20261209T084500Z
 STATUS:CONFIRMED
-SUMMARY:Системы управления базами данных (Лекция)
-UID:343d0185057b2ba95041a0825a6a9c17@vyatsu.schedule
+SUMMARY:Методы и средства криптографической защиты информации (Лекция)
+UID:96372f4433e4971d4598d9291c61671b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261110T083000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261110T070000Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
-UID:9f63bcfae8773cfe04d42ef4a47146fb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261106T083000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261106T070000Z
-STATUS:CONFIRMED
-SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
-UID:34b03c2d5b26ce3e37d1097d5bde0a6c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261103T123000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261103T110000Z
-STATUS:CONFIRMED
-SUMMARY:Локальные вычислительные сети и их безопасность (Лабораторная работа)
-UID:a1ade8a354a90b3a767f52270f98c44f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
-DTEND:20261126T155000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 9\, ауд. 115
-DTSTART:20261126T142000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:4c9a1e2705e17834f01adc0b82658b20@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
 DTEND:20261130T101500Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 206
 DTSTART:20261130T084500Z
 STATUS:CONFIRMED
@@ -172,10 +62,32 @@ SUMMARY:Аппаратные средства вычислительной те�
 UID:9c41c2ca86453144c47e08533e1313d6@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
+DTEND:20261126T155000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261126T142000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:4c9a1e2705e17834f01adc0b82658b20@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.\nМесто: корп. 3\, ауд. 102
+DTEND:20261210T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261210T070000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Лекция)
+UID:2ac23dd818afca10f2f7fba850a38e66@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
 DTEND:20261110T123000Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 204б
 DTSTART:20261110T110000Z
 STATUS:CONFIRMED
@@ -183,43 +95,10 @@ SUMMARY:Методы и средства криптографической за
 UID:7a63e2b05a67e796838607c946f254ac@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261124T101500Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261124T084500Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
-UID:5f06b2ee9694399ea493158c36419f38@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
-DTEND:20261116T101500Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 206
-DTSTART:20261116T084500Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
-UID:2192f46c175d5111ce586234fe4bbb5d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261110T101500Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261110T084500Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
-UID:37df2b662dc68b34c8c3b25b6e25a028@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
 DTEND:20261202T101500Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 204а
 DTSTART:20261202T084500Z
 STATUS:CONFIRMED
@@ -227,10 +106,10 @@ SUMMARY:Методы и средства криптографической за
 UID:6c74487fd72bb06101c41b3658a5781f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
 DTEND:20261112T101500Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261112T084500Z
 STATUS:CONFIRMED
@@ -238,21 +117,21 @@ SUMMARY:Теория информации и кодирования (Лекци�
 UID:4c204344f63e9df5620a8e8172a21178@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
-DTEND:20261127T123000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261127T110000Z
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261208T101500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261208T084500Z
 STATUS:CONFIRMED
-SUMMARY:Сети и системы передачи информации (Практическое занятие)
-UID:50455b99e3764e29fe3843dd05853cb4@vyatsu.schedule
+SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
+UID:f630edf60d0a06f91b2f7597c0dc72c5@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Колупаев А.В.\nМесто: корп. 3\, ауд. 102
 DTEND:20261112T065000Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261112T052000Z
 STATUS:CONFIRMED
@@ -260,42 +139,10 @@ SUMMARY:Системы управления базами данных (Лекц�
 UID:0ccea7932d696d7c771ea0dbc83baaa1@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
-DTEND:20261109T083000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 206
-DTSTART:20261109T070000Z
-STATUS:CONFIRMED
-SUMMARY:Теория информации и кодирования (Лабораторная работа)
-UID:fe4967bf2c501d464526c3640a8b5ce3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.
-DTEND:20261125T101500Z
-LAST-MODIFIED:20261202T164336Z
-DTSTART:20261125T084500Z
-STATUS:CONFIRMED
-SUMMARY:Методы и средства криптографической защиты информации (Лекция)
-UID:587c885c915f9b91afa2328f6bad961d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
-DTEND:20261113T123000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261113T110000Z
-STATUS:CONFIRMED
-SUMMARY:Сети и системы передачи информации (Практическое занятие)
-UID:0bc7c3f29e168798090fe411087f5625@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
 DTEND:20261126T101500Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261126T084500Z
 STATUS:CONFIRMED
@@ -303,43 +150,10 @@ SUMMARY:Теория информации и кодирования (Лекци�
 UID:ca28dade623b245e27bb7d429fab94bc@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261110T141500Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261110T124500Z
-STATUS:CONFIRMED
-SUMMARY:Методы и средства криптографической защиты информации (Практическое занятие)
-UID:b6b87581aeb5e3dec8c153da2644b51e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.\nМесто: корп. 3\, ауд. 102
-DTEND:20261126T083000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261126T070000Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Лекция)
-UID:e71e13b5ed69c708f5848cbfed25ec9c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261125T065000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261125T052000Z
-STATUS:CONFIRMED
-SUMMARY:Системы управления базами данных (Лабораторная работа)
-UID:a26a7edd5fdcc1ad72a9d789f7899a1a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Метелев А.П.\nМесто: корп. 3\, ауд. 102
 DTEND:20261123T065000Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261123T052000Z
 STATUS:CONFIRMED
@@ -347,10 +161,10 @@ SUMMARY:Локальные вычислительные сети и их без�
 UID:8e98547a098e73393d7d030daaca9927@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
 DTEND:20261111T065000Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 204б
 DTSTART:20261111T052000Z
 STATUS:CONFIRMED
@@ -358,21 +172,21 @@ SUMMARY:Системы управления базами данных (Лабо�
 UID:6d61c3f59df6412e82d1003a4639feff@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
-DTEND:20261105T155000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 9\, ауд. 115
-DTSTART:20261105T142000Z
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
+DTEND:20261216T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204а
+DTSTART:20261216T070000Z
 STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:64f725493167667610c0fb6256a9f567@vyatsu.schedule
+SUMMARY:Методы и средства криптографической защиты информации (Лабораторная работа)
+UID:d9f331d428728f37268545d27ad889c1@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
 DTEND:20261118T101500Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 204а
 DTSTART:20261118T084500Z
 STATUS:CONFIRMED
@@ -380,120 +194,10 @@ SUMMARY:Методы и средства криптографической за
 UID:aa8af7e5fa920d94cf0700ec0b6b9236@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
-DTEND:20261130T123000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 206
-DTSTART:20261130T110000Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
-UID:e9fb77f88fb2fae557bdfa05f03b3744@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
-DTEND:20261123T083000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 206
-DTSTART:20261123T070000Z
-STATUS:CONFIRMED
-SUMMARY:Теория информации и кодирования (Лабораторная работа)
-UID:08e340765568e51e4a95cb8bc3f26e92@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
-DTEND:20261112T155000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 9\, ауд. 115
-DTSTART:20261112T142000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:67b7e5dd5886d15ed35e3ccdd28fee5c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261204T065000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261204T052000Z
-STATUS:CONFIRMED
-SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
-UID:4261b06dcdbb5c87e19336678871c3e8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
-DTEND:20261118T083000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204а
-DTSTART:20261118T070000Z
-STATUS:CONFIRMED
-SUMMARY:Методы и средства криптографической защиты информации (Лабораторная работа)
-UID:849321fbf62ff0902ea4a03bceb67edb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Суворов Г.В.\nМесто: корп. 3\, ауд. 105
-DTEND:20261202T065000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 105
-DTSTART:20261202T052000Z
-STATUS:CONFIRMED
-SUMMARY:Философия (Практическое занятие)
-UID:ed408ec6e2c72933106aa7eb5ccdea3a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
-DTEND:20261113T141500Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261113T124500Z
-STATUS:CONFIRMED
-SUMMARY:Сети и системы передачи информации (Лекция)
-UID:ad020dfb48a07385d82478a3dcc604e0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261124T141500Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261124T124500Z
-STATUS:CONFIRMED
-SUMMARY:Методы и средства криптографической защиты информации (Практическое занятие)
-UID:6ea9fec56614b357076b1f99ecfd036c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261106T065000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261106T052000Z
-STATUS:CONFIRMED
-SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
-UID:93596cd0635e6f5421d1a8ddd4dff223@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
-DTEND:20261109T101500Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 206
-DTSTART:20261109T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория информации и кодирования (Лабораторная работа)
-UID:f56f7e5533d625b1fd7a886bcd9f3342@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
 DTEND:20261203T155000Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 9\, ауд. 115
 DTSTART:20261203T142000Z
 STATUS:CONFIRMED
@@ -501,10 +205,21 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:34bc74d0923d678a9f3094ff122e5b9b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
+DTEND:20261113T141500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261113T124500Z
+STATUS:CONFIRMED
+SUMMARY:Сети и системы передачи информации (Лекция)
+UID:ad020dfb48a07385d82478a3dcc604e0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
 DTEND:20261202T083000Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 204а
 DTSTART:20261202T070000Z
 STATUS:CONFIRMED
@@ -512,87 +227,10 @@ SUMMARY:Методы и средства криптографической за
 UID:b8b8faa42f07b054d662e22a66b46b8d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
-DTEND:20261126T123000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261126T110000Z
-STATUS:CONFIRMED
-SUMMARY:Теория информации и кодирования (Практическое занятие)
-UID:1ec03cf99fd0e58239a39604ed90def4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Метелев А.П.\nМесто: корп. 3\, ауд. 102
-DTEND:20261109T065000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261109T052000Z
-STATUS:CONFIRMED
-SUMMARY:Локальные вычислительные сети и их безопасность (Лекция)
-UID:c5564f597d9eea733f9459c5cd853ee7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261103T101500Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261103T084500Z
-STATUS:CONFIRMED
-SUMMARY:Локальные вычислительные сети и их безопасность (Лабораторная работа)
-UID:6ddf5030b905b50a4af3acd7fe9f9f1d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261124T083000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261124T070000Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
-UID:4e957625dd2f66bb2c41f59e7c98febb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261111T083000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261111T070000Z
-STATUS:CONFIRMED
-SUMMARY:Системы управления базами данных (Лабораторная работа)
-UID:8fd3eaf4818eec0c6200dd8814ef3a4d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
-DTEND:20261124T123000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261124T110000Z
-STATUS:CONFIRMED
-SUMMARY:Методы и средства криптографической защиты информации (Практическое занятие)
-UID:222e058d2334e953830334ffcd00e1a9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Суворов Г.В.\nМесто: корп. 3\, ауд. 105
-DTEND:20261118T065000Z
-LAST-MODIFIED:20261202T164336Z
-LOCATION:корп. 3\, ауд. 105
-DTSTART:20261118T052000Z
-STATUS:CONFIRMED
-SUMMARY:Философия (Практическое занятие)
-UID:62d9247f82d5870ecea5a87f355a6764@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
 DTEND:20261125T083000Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 204б
 DTSTART:20261125T070000Z
 STATUS:CONFIRMED
@@ -600,10 +238,449 @@ SUMMARY:Системы управления базами данных (Лабо�
 UID:6f73de39a26f0f10d39288b6754cd913@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
+DTEND:20261112T123000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261112T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Практическое занятие)
+UID:52fa74e9f4c22d8564e91b1dd46e70a1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Метелев А.П.\nМесто: корп. 3\, ауд. 102
+DTEND:20261207T065000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261207T052000Z
+STATUS:CONFIRMED
+SUMMARY:Локальные вычислительные сети и их безопасность (Лекция)
+UID:719f9f9170acddb5c9deaf2d7fd4b6b1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
+DTEND:20261210T101500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261210T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Лекция)
+UID:4ded3fcd1ab128fad61b2857232bad2c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
+DTEND:20261217T155000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261217T142000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:64fe1ad307eb6115564d0baf091683b0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.
+DTEND:20261111T101500Z
+LAST-MODIFIED:20261203T210155Z
+DTSTART:20261111T084500Z
+STATUS:CONFIRMED
+SUMMARY:Методы и средства криптографической защиты информации (Лекция)
+UID:7016655d080fd3557dddde385f6d26fe@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Колупаев А.В.\nМесто: корп. 3\, ауд. 102
+DTEND:20261126T065000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261126T052000Z
+STATUS:CONFIRMED
+SUMMARY:Системы управления базами данных (Лекция)
+UID:343d0185057b2ba95041a0825a6a9c17@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261110T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261110T070000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
+UID:9f63bcfae8773cfe04d42ef4a47146fb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Колупаев А.В.\nМесто: корп. 3\, ауд. 102
+DTEND:20261210T065000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261210T052000Z
+STATUS:CONFIRMED
+SUMMARY:Системы управления базами данных (Лекция)
+UID:e7cea040787703a5b2360a0973c49d1d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
+DTEND:20261211T141500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261211T124500Z
+STATUS:CONFIRMED
+SUMMARY:Сети и системы передачи информации (Лекция)
+UID:d52a83f02a91bd09cace96c2a4678ee7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261209T065000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261209T052000Z
+STATUS:CONFIRMED
+SUMMARY:Системы управления базами данных (Лабораторная работа)
+UID:9f7a2fe9c1018a4fb014ba178d3657eb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
+DTEND:20261113T123000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261113T110000Z
+STATUS:CONFIRMED
+SUMMARY:Сети и системы передачи информации (Практическое занятие)
+UID:0bc7c3f29e168798090fe411087f5625@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261110T141500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261110T124500Z
+STATUS:CONFIRMED
+SUMMARY:Методы и средства криптографической защиты информации (Практическое занятие)
+UID:b6b87581aeb5e3dec8c153da2644b51e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261125T065000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261125T052000Z
+STATUS:CONFIRMED
+SUMMARY:Системы управления базами данных (Лабораторная работа)
+UID:a26a7edd5fdcc1ad72a9d789f7899a1a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261209T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261209T070000Z
+STATUS:CONFIRMED
+SUMMARY:Системы управления базами данных (Лабораторная работа)
+UID:ae97bf06a9916c0d2ac8f5b646a7de42@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261130T123000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261130T110000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
+UID:e9fb77f88fb2fae557bdfa05f03b3744@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261208T141500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261208T124500Z
+STATUS:CONFIRMED
+SUMMARY:Методы и средства криптографической защиты информации (Практическое занятие)
+UID:30fcc957b3bddb1efee51406ff04b7c9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
+DTEND:20261112T155000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261112T142000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:67b7e5dd5886d15ed35e3ccdd28fee5c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261204T065000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261204T052000Z
+STATUS:CONFIRMED
+SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
+UID:4261b06dcdbb5c87e19336678871c3e8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Метелев А.П.\nМесто: корп. 3\, ауд. 102
+DTEND:20261109T065000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261109T052000Z
+STATUS:CONFIRMED
+SUMMARY:Локальные вычислительные сети и их безопасность (Лекция)
+UID:c5564f597d9eea733f9459c5cd853ee7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Суворов Г.В.\nМесто: корп. 3\, ауд. 105
+DTEND:20261118T065000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 105
+DTSTART:20261118T052000Z
+STATUS:CONFIRMED
+SUMMARY:Философия (Практическое занятие)
+UID:62d9247f82d5870ecea5a87f355a6764@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
+DTEND:20261216T101500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204а
+DTSTART:20261216T084500Z
+STATUS:CONFIRMED
+SUMMARY:Методы и средства криптографической защиты информации (Лабораторная работа)
+UID:b7f05292ced76db568b1664e00c78290@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261120T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261120T070000Z
+STATUS:CONFIRMED
+SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
+UID:7b44f2864ebf42d3d641a7b671af4299@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261117T123000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261117T110000Z
+STATUS:CONFIRMED
+SUMMARY:Локальные вычислительные сети и их безопасность (Лабораторная работа)
+UID:6d831891546a21c37a9060862312321c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261123T101500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261123T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Лабораторная работа)
+UID:75f9da8f1aa03ee9c82504eb7fd019cf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261204T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261204T070000Z
+STATUS:CONFIRMED
+SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
+UID:47ed00c51080db131c3adb01d934acc5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261106T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261106T070000Z
+STATUS:CONFIRMED
+SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
+UID:34b03c2d5b26ce3e37d1097d5bde0a6c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261124T101500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261124T084500Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
+UID:5f06b2ee9694399ea493158c36419f38@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261116T101500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261116T084500Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
+UID:2192f46c175d5111ce586234fe4bbb5d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261110T101500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261110T084500Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
+UID:37df2b662dc68b34c8c3b25b6e25a028@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
+DTEND:20261210T123000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261210T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Практическое занятие)
+UID:7b85aa660926502d199056bdfe1b2284@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
+DTEND:20261127T123000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261127T110000Z
+STATUS:CONFIRMED
+SUMMARY:Сети и системы передачи информации (Практическое занятие)
+UID:50455b99e3764e29fe3843dd05853cb4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261109T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261109T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Лабораторная работа)
+UID:fe4967bf2c501d464526c3640a8b5ce3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Суворов Г.В.\nМесто: корп. 3\, ауд. 105
+DTEND:20261216T065000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 105
+DTSTART:20261216T052000Z
+STATUS:CONFIRMED
+SUMMARY:Философия (Практическое занятие)
+UID:f134584bd233ff5f3dc8f92dfefc5b43@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261208T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261208T070000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
+UID:09b439a7722075fcf490bb5af18afd53@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Суворов Г.В.\nМесто: корп. 3\, ауд. 105
+DTEND:20261202T065000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 105
+DTSTART:20261202T052000Z
+STATUS:CONFIRMED
+SUMMARY:Философия (Практическое занятие)
+UID:ed408ec6e2c72933106aa7eb5ccdea3a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261124T141500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261124T124500Z
+STATUS:CONFIRMED
+SUMMARY:Методы и средства криптографической защиты информации (Практическое занятие)
+UID:6ea9fec56614b357076b1f99ecfd036c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261106T065000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261106T052000Z
+STATUS:CONFIRMED
+SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
+UID:93596cd0635e6f5421d1a8ddd4dff223@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261124T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261124T070000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
+UID:4e957625dd2f66bb2c41f59e7c98febb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261124T123000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261124T110000Z
+STATUS:CONFIRMED
+SUMMARY:Методы и средства криптографической защиты информации (Практическое занятие)
+UID:222e058d2334e953830334ffcd00e1a9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261111T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261111T070000Z
+STATUS:CONFIRMED
+SUMMARY:Системы управления базами данных (Лабораторная работа)
+UID:8fd3eaf4818eec0c6200dd8814ef3a4d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
 DTEND:20261117T101500Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 204б
 DTSTART:20261117T084500Z
 STATUS:CONFIRMED
@@ -611,10 +688,10 @@ SUMMARY:Локальные вычислительные сети и их без�
 UID:bc14607ae22d76ae8afe6499e8e99a59@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
+DTSTAMP:20261203T210155Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.\nМесто: корп. 3\, ауд. 102
 DTEND:20261112T083000Z
-LAST-MODIFIED:20261202T164336Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261112T070000Z
 STATUS:CONFIRMED
@@ -622,14 +699,189 @@ SUMMARY:Аппаратные средства вычислительной те�
 UID:55d89a678e2dea17ba2702eb5103e875@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T164336Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
-DTEND:20261112T123000Z
-LAST-MODIFIED:20261202T164336Z
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261218T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261218T070000Z
+STATUS:CONFIRMED
+SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
+UID:c91ff73a33071bb914afbff9ba48d6ef@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261120T065000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261120T052000Z
+STATUS:CONFIRMED
+SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
+UID:9d4c6364c5e7caed931bdf14731b43ba@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261116T123000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261116T110000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
+UID:3df2c3a09a079f629f03bc75c3d28dfa@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261207T101500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261207T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Лабораторная работа)
+UID:c56319a9bd78568bd0241195a48c0080@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
+DTEND:20261211T123000Z
+LAST-MODIFIED:20261203T210155Z
 LOCATION:корп. 3\, ауд. 102
-DTSTART:20261112T110000Z
+DTSTART:20261211T110000Z
+STATUS:CONFIRMED
+SUMMARY:Сети и системы передачи информации (Практическое занятие)
+UID:7f4e417631f33ad06b731c7f2ee78132@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.
+DTEND:20261125T101500Z
+LAST-MODIFIED:20261203T210155Z
+DTSTART:20261125T084500Z
+STATUS:CONFIRMED
+SUMMARY:Методы и средства криптографической защиты информации (Лекция)
+UID:587c885c915f9b91afa2328f6bad961d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261214T123000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261214T110000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
+UID:362675adb5be7c1fbce724a8a687c9f0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261218T065000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261218T052000Z
+STATUS:CONFIRMED
+SUMMARY:Локальные вычислительные сети и их безопасность (Практическое занятие)
+UID:212e54d842b2a4208b053986efc93cba@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.\nМесто: корп. 3\, ауд. 102
+DTEND:20261126T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261126T070000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Лекция)
+UID:e71e13b5ed69c708f5848cbfed25ec9c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
+DTEND:20261105T155000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261105T142000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:64f725493167667610c0fb6256a9f567@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261123T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261123T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Лабораторная работа)
+UID:08e340765568e51e4a95cb8bc3f26e92@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
+DTEND:20261118T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204а
+DTSTART:20261118T070000Z
+STATUS:CONFIRMED
+SUMMARY:Методы и средства криптографической защиты информации (Лабораторная работа)
+UID:849321fbf62ff0902ea4a03bceb67edb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261109T101500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261109T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Лабораторная работа)
+UID:f56f7e5533d625b1fd7a886bcd9f3342@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
+DTEND:20261126T123000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261126T110000Z
 STATUS:CONFIRMED
 SUMMARY:Теория информации и кодирования (Практическое занятие)
-UID:52fa74e9f4c22d8564e91b1dd46e70a1@vyatsu.schedule
+UID:1ec03cf99fd0e58239a39604ed90def4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261214T101500Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261214T084500Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
+UID:76fbca8722b3bf601992dd24a6516e37@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204б
+DTEND:20261208T123000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261208T110000Z
+STATUS:CONFIRMED
+SUMMARY:Методы и средства криптографической защиты информации (Практическое занятие)
+UID:f91e499c803375835027207f24c8db3b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261203T210155Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261207T083000Z
+LAST-MODIFIED:20261203T210155Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261207T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Лабораторная работа)
+UID:9176b36f7e9eae9ee0ef0a7e01e963ac@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR
