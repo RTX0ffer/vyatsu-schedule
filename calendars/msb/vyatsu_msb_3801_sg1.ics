@@ -8,566 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Флаксман А.Л.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
-DTEND:20261126T141500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 206
-DTSTART:20261126T124500Z
-STATUS:CONFIRMED
-SUMMARY:Системы автоматизированного проектирования (Лабораторная работа)
-UID:3ca37c9789355dcfa070cd42c27afe47@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Флаксман А.Л.\nМесто: корп. 10\, ауд. 218
-DTEND:20261208T083000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 218
-DTSTART:20261208T070000Z
-STATUS:CONFIRMED
-SUMMARY:Системы автоматизированного проектирования (Лекция)
-UID:0522119a75087c06479e4e5c0f739748@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 215
-DTEND:20261210T155000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 215
-DTSTART:20261210T142000Z
-STATUS:CONFIRMED
-SUMMARY:Моделирование объектов в машиностроении (Лабораторная работа)
-UID:ffba341e2dd484b7bf8559d4871ecf38@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сущих В.М.\nМесто: корп. 8\, ауд. 608
-DTEND:20261130T141500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 8\, ауд. 608
-DTSTART:20261130T124500Z
-STATUS:CONFIRMED
-SUMMARY:Гидравлика и гидропневмопривод (Практическое занятие)
-UID:b3dba9d70fb52bfb039ff91c5a9c9fd1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Виноградов Д.О.\nМесто: корп. 10\, ауд. 218
-DTEND:20261110T101500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 218
-DTSTART:20261110T084500Z
-STATUS:CONFIRMED
-SUMMARY:Резание материалов и режущий инструмент (Лекция)
-UID:59445359bf18cb81951b36bccf36538d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Поляков С.М.\nМесто: корп. 1\, ауд. 433
-DTEND:20261127T123000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 433
-DTSTART:20261127T110000Z
-STATUS:CONFIRMED
-SUMMARY:Детали машин (Практическое занятие)
-UID:2dc7eebcede33b54eabc687f41a5caf2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Доминтян В.С.\nМесто: корп. 1\, ауд. 530
-DTEND:20261111T083000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 530
-DTSTART:20261111T070000Z
-STATUS:CONFIRMED
-SUMMARY:Технологии социального и профессионального взаимодействия (Практическое занятие)
-UID:cc6de5a77104be432fbaca6458d8e309@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Флаксман А.Л.\nМесто: корп. 10\, ауд. 218
-DTEND:20261110T083000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 218
-DTSTART:20261110T070000Z
-STATUS:CONFIRMED
-SUMMARY:Системы автоматизированного проектирования (Лекция)
-UID:09c114cf7073d1e38a1123db3b9afdc4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 435
-DTEND:20261217T083000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 435
-DTSTART:20261217T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электротехника и электроника (Практическое занятие)
-UID:de3ded82f39d22fcc675c870b96207da@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Виноградов Д.О.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 200
-DTEND:20261202T083000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 200
-DTSTART:20261202T070000Z
-STATUS:CONFIRMED
-SUMMARY:Резание материалов и режущий инструмент (Лабораторная работа)
-UID:5ec84148d415e002e4f633fbed54b71b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Виноградов Д.О.\nМесто: корп. 10\, ауд. 200
-DTEND:20261202T065000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 200
-DTSTART:20261202T052000Z
-STATUS:CONFIRMED
-SUMMARY:Резание материалов и режущий инструмент (Практическое занятие)
-UID:332d7c05bceb36f12465b748a40922fb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Виноградов Д.О.\nМесто: корп. 10\, ауд. 200
-DTEND:20261216T065000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 200
-DTSTART:20261216T052000Z
-STATUS:CONFIRMED
-SUMMARY:Резание материалов и режущий инструмент (Практическое занятие)
-UID:494abd03e25003fa19f67013720539ac@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 1\, ауд. 435
-DTEND:20261201T101500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 435
-DTSTART:20261201T084500Z
-STATUS:CONFIRMED
-SUMMARY:История дизайна\, науки и техники (Практическое занятие)
-UID:854223c0bfc6b10cfc4ce02e0c2b8d57@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Виноградов Д.О.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 200
-DTEND:20261216T083000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 200
-DTSTART:20261216T070000Z
-STATUS:CONFIRMED
-SUMMARY:Резание материалов и режущий инструмент (Лабораторная работа)
-UID:ed5b42ce4178bb93d76a26e692acd293@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Доминтян В.С.\nМесто: корп. 1\, ауд. 439
-DTEND:20261110T123000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261110T110000Z
-STATUS:CONFIRMED
-SUMMARY:Технологии социального и профессионального взаимодействия (Лекция)
-UID:4c776b366d33c9196135c10066486cba@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Виноградов Д.О.\nМесто: корп. 10\, ауд. 200
-DTEND:20261118T065000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 200
-DTSTART:20261118T052000Z
-STATUS:CONFIRMED
-SUMMARY:Резание материалов и режущий инструмент (Практическое занятие)
-UID:b3221c939c41be105101905f5ff728f8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сущих В.М.\nМесто: корп. 8\, ауд. 608
-DTEND:20261116T141500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 8\, ауд. 608
-DTSTART:20261116T124500Z
-STATUS:CONFIRMED
-SUMMARY:Гидравлика и гидропневмопривод (Практическое занятие)
-UID:f5a85c681a6e11347ad07429e8160659@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Поляков С.М.\nМесто: корп. 1\, ауд. 433
-DTEND:20261211T123000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 433
-DTSTART:20261211T110000Z
-STATUS:CONFIRMED
-SUMMARY:Детали машин (Практическое занятие)
-UID:7154b8be2fd7b8ace71f1cb84bcbd3d5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 435
-DTEND:20261203T083000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 435
-DTSTART:20261203T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электротехника и электроника (Практическое занятие)
-UID:7254d46b4ecde75c1c0bd1847c8f2875@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сущих В.М.\nМесто: корп. 8\, ауд. 604
-DTEND:20261116T123000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 8\, ауд. 604
-DTSTART:20261116T110000Z
-STATUS:CONFIRMED
-SUMMARY:Гидравлика и гидропневмопривод (Лекция)
-UID:4a4639c7816e231d77d300dc75a98393@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сущих В.М.\nМесто: корп. 8\, ауд. 604
-DTEND:20261130T123000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 8\, ауд. 604
-DTSTART:20261130T110000Z
-STATUS:CONFIRMED
-SUMMARY:Гидравлика и гидропневмопривод (Лекция)
-UID:f2d8f0cdc094623fee10ec6b44c85583@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 102
-DTEND:20261211T101500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 9\, ауд. 102
-DTSTART:20261211T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:6f046fe4b19f4b95bd23b3bbaf1b2d8c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Флаксман А.Л.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
-DTEND:20261112T141500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 206
-DTSTART:20261112T124500Z
-STATUS:CONFIRMED
-SUMMARY:Системы автоматизированного проектирования (Лабораторная работа)
-UID:a5f9122c4ceed58a1121325ab67f64ce@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 215
-DTEND:20261210T172500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 215
-DTSTART:20261210T155500Z
-STATUS:CONFIRMED
-SUMMARY:Моделирование объектов в машиностроении (Лабораторная работа)
-UID:ce2b12426739d80965b12bd9a3822e22@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 439
-DTEND:20261117T083000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261117T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электротехника и электроника (Лекция)
-UID:d2308dab1a76760fef49906f30a4ed2d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Поляков С.М.\nМесто: корп. 1\, ауд. 433
-DTEND:20261217T101500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 433
-DTSTART:20261217T084500Z
-STATUS:CONFIRMED
-SUMMARY:Детали машин (Практическое занятие)
-UID:33652b7a2552aba6eaf3de90f93e209d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 214
-DTEND:20261120T123000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 214
-DTSTART:20261120T110000Z
-STATUS:CONFIRMED
-SUMMARY:Системный инжиниринг (Практическое занятие)
-UID:17d1eb16e7b4bd560e9e7db859fb959a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 413
-DTEND:20261109T123000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 413
-DTSTART:20261109T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электротехника и электроника (Лабораторная работа)
-UID:8a6e3f5616c469ed6b2740994444d0cd@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 102
-DTEND:20261106T101500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 9\, ауд. 102
-DTSTART:20261106T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:02f48d53395eb6a5d161f1c50408009a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Бурдин Н.П.\nМесто: корп. 1\, ауд. 534
-DTEND:20261201T065000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261201T052000Z
-STATUS:CONFIRMED
-SUMMARY:История дизайна\, науки и техники (Лекция)
-UID:055cc8e9bbc21984a8ca5f593cf0b978@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Бурдин Н.П.\nМесто: корп. 1\, ауд. 534
-DTEND:20261215T065000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261215T052000Z
-STATUS:CONFIRMED
-SUMMARY:История дизайна\, науки и техники (Лекция)
-UID:b665d876af40dbad8647c64982efa6cb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Поляков С.М.\nПодгруппа: 1
-DTEND:20261119T123000Z
-LAST-MODIFIED:20261206T021635Z
-DTSTART:20261119T110000Z
-STATUS:CONFIRMED
-SUMMARY:Детали машин (Лабораторная работа)
-UID:acdfea29d0d45fb847c2ee28f4832faf@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 215
-DTEND:20261112T155000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 215
-DTSTART:20261112T142000Z
-STATUS:CONFIRMED
-SUMMARY:Моделирование объектов в машиностроении (Лабораторная работа)
-UID:1aeafe81275a67a2745bee84d048288f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 214
-DTEND:20261120T141500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 214
-DTSTART:20261120T124500Z
-STATUS:CONFIRMED
-SUMMARY:Системный инжиниринг (Практическое занятие)
-UID:4ddbf881e9ad835b0c6289c75a6b7aa3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Флаксман А.Л.\nМесто: корп. 10\, ауд. 218
-DTEND:20261124T083000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 218
-DTSTART:20261124T070000Z
-STATUS:CONFIRMED
-SUMMARY:Системы автоматизированного проектирования (Лекция)
-UID:68d18bfd9f706a16064155b0fb950ce3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Виноградов Д.О.\nМесто: корп. 10\, ауд. 218
-DTEND:20261124T101500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 218
-DTSTART:20261124T084500Z
-STATUS:CONFIRMED
-SUMMARY:Резание материалов и режущий инструмент (Лекция)
-UID:b43439943bb78c3cdc9003108d75da2f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 439
-DTEND:20261215T083000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261215T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электротехника и электроника (Лекция)
-UID:8361d0a2dcd0f81f1766e98dc27bb8d9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 214
-DTEND:20261218T123000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 214
-DTSTART:20261218T110000Z
-STATUS:CONFIRMED
-SUMMARY:Системный инжиниринг (Практическое занятие)
-UID:16bba4a2aef1bb69b728f46549eb445d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 215
-DTEND:20261126T172500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 215
-DTSTART:20261126T155500Z
-STATUS:CONFIRMED
-SUMMARY:Моделирование объектов в машиностроении (Лабораторная работа)
-UID:9500c066f697a092ae897edd94e787a3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Поляков С.М.\nПодгруппа: 1
-DTEND:20261119T141500Z
-LAST-MODIFIED:20261206T021635Z
-DTSTART:20261119T124500Z
-STATUS:CONFIRMED
-SUMMARY:Детали машин (Лабораторная работа)
-UID:cd29c903212150909a6d6464265f3890@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Поляков С.М.\nПодгруппа: 1
-DTEND:20261203T141500Z
-LAST-MODIFIED:20261206T021635Z
-DTSTART:20261203T124500Z
-STATUS:CONFIRMED
-SUMMARY:Детали машин (Лабораторная работа)
-UID:f714164fceb38f8125369eb0c8cd0d1c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 214
-DTEND:20261204T141500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 214
-DTSTART:20261204T124500Z
-STATUS:CONFIRMED
-SUMMARY:Системный инжиниринг (Практическое занятие)
-UID:609fa4da19af5c82313f8dffc35022bf@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Поляков С.М.\nПодгруппа: 1
-DTEND:20261217T141500Z
-LAST-MODIFIED:20261206T021635Z
-DTSTART:20261217T124500Z
-STATUS:CONFIRMED
-SUMMARY:Детали машин (Лабораторная работа)
-UID:f39977a4c052ac81e11aab5714a8af3d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сущих В.М.\nМесто: корп. 8\, ауд. 608
-DTEND:20261214T141500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 8\, ауд. 608
-DTSTART:20261214T124500Z
-STATUS:CONFIRMED
-SUMMARY:Гидравлика и гидропневмопривод (Практическое занятие)
-UID:385d26804680115980f107f3513f0fe3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Поляков С.М.\nМесто: корп. 1\, ауд. 433
-DTEND:20261203T101500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 433
-DTSTART:20261203T084500Z
-STATUS:CONFIRMED
-SUMMARY:Детали машин (Практическое занятие)
-UID:e760562e4d7f20a975a9972e77508a34@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 1\, ауд. 435
-DTEND:20261215T101500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 435
-DTSTART:20261215T084500Z
-STATUS:CONFIRMED
-SUMMARY:История дизайна\, науки и техники (Практическое занятие)
-UID:c4608b5b36b418c44d4761665de4f1bc@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Поляков С.М.\nПодгруппа: 1
-DTEND:20261217T123000Z
-LAST-MODIFIED:20261206T021635Z
-DTSTART:20261217T110000Z
-STATUS:CONFIRMED
-SUMMARY:Детали машин (Лабораторная работа)
-UID:9f47bf7ba87ab39150320fcc173e5160@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Флаксман А.Л.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
-DTEND:20261210T123000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 206
-DTSTART:20261210T110000Z
-STATUS:CONFIRMED
-SUMMARY:Системы автоматизированного проектирования (Лабораторная работа)
-UID:3e6b430c2ab430452ca458637e497e3a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 439
-DTEND:20261201T083000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261201T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электротехника и электроника (Лекция)
-UID:247ceaf72f21967348e2672dca23a530@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 215
-DTEND:20261112T172500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 215
-DTSTART:20261112T155500Z
-STATUS:CONFIRMED
-SUMMARY:Моделирование объектов в машиностроении (Лабораторная работа)
-UID:c44ede74540dbf2df37b8162439e5787@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 413
-DTEND:20261109T141500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 1\, ауд. 413
-DTSTART:20261109T124500Z
-STATUS:CONFIRMED
-SUMMARY:Электротехника и электроника (Лабораторная работа)
-UID:abc41b1e1af369b8eb5aa15a3a4a63d2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Флаксман А.Л.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
 DTEND:20261210T141500Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 10\, ауд. 206
 DTSTART:20261210T124500Z
 STATUS:CONFIRMED
@@ -575,10 +19,21 @@ SUMMARY:Системы автоматизированного проектиро
 UID:4a079553b3c35f9e72baa5473d582bd3@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 1\, ауд. 435
+DTEND:20261201T101500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 435
+DTSTART:20261201T084500Z
+STATUS:CONFIRMED
+SUMMARY:История дизайна\, науки и техники (Практическое занятие)
+UID:854223c0bfc6b10cfc4ce02e0c2b8d57@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 1\, ауд. 435
 DTEND:20261117T101500Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 1\, ауд. 435
 DTSTART:20261117T084500Z
 STATUS:CONFIRMED
@@ -586,10 +41,10 @@ SUMMARY:История дизайна\, науки и техники (Практ
 UID:e3fcb8bbbddc4af6a89cfef61b43614a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Виноградов Д.О.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 200
 DTEND:20261118T083000Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 10\, ауд. 200
 DTSTART:20261118T070000Z
 STATUS:CONFIRMED
@@ -597,21 +52,65 @@ SUMMARY:Резание материалов и режущий инструмен
 UID:b97424817b62eec8fc1341167b35acb5@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 214
-DTEND:20261106T123000Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 214
-DTSTART:20261106T110000Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Флаксман А.Л.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
+DTEND:20261126T141500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 206
+DTSTART:20261126T124500Z
 STATUS:CONFIRMED
-SUMMARY:Системный инжиниринг (Практическое занятие)
-UID:979a36c054c35d85e8be7885efe97117@vyatsu.schedule
+SUMMARY:Системы автоматизированного проектирования (Лабораторная работа)
+UID:3ca37c9789355dcfa070cd42c27afe47@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Виноградов Д.О.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 200
+DTEND:20261216T083000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 200
+DTSTART:20261216T070000Z
+STATUS:CONFIRMED
+SUMMARY:Резание материалов и режущий инструмент (Лабораторная работа)
+UID:ed5b42ce4178bb93d76a26e692acd293@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Доминтян В.С.\nМесто: корп. 1\, ауд. 439
+DTEND:20261110T123000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261110T110000Z
+STATUS:CONFIRMED
+SUMMARY:Технологии социального и профессионального взаимодействия (Лекция)
+UID:4c776b366d33c9196135c10066486cba@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 439
+DTEND:20261215T083000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261215T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электротехника и электроника (Лекция)
+UID:8361d0a2dcd0f81f1766e98dc27bb8d9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 214
+DTEND:20261218T123000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 214
+DTSTART:20261218T110000Z
+STATUS:CONFIRMED
+SUMMARY:Системный инжиниринг (Практическое занятие)
+UID:16bba4a2aef1bb69b728f46549eb445d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Виноградов Д.О.\nМесто: корп. 10\, ауд. 218
 DTEND:20261208T101500Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 10\, ауд. 218
 DTSTART:20261208T084500Z
 STATUS:CONFIRMED
@@ -619,10 +118,32 @@ SUMMARY:Резание материалов и режущий инструмен
 UID:75178d1a4675b76defc67e426ace25a9@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Виноградов Д.О.\nМесто: корп. 10\, ауд. 200
+DTEND:20261118T065000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 200
+DTSTART:20261118T052000Z
+STATUS:CONFIRMED
+SUMMARY:Резание материалов и режущий инструмент (Практическое занятие)
+UID:b3221c939c41be105101905f5ff728f8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 215
+DTEND:20261126T172500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 215
+DTSTART:20261126T155500Z
+STATUS:CONFIRMED
+SUMMARY:Моделирование объектов в машиностроении (Лабораторная работа)
+UID:9500c066f697a092ae897edd94e787a3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 214
 DTEND:20261204T123000Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 10\, ауд. 214
 DTSTART:20261204T110000Z
 STATUS:CONFIRMED
@@ -630,10 +151,32 @@ SUMMARY:Системный инжиниринг (Практическое зан
 UID:4e0ddd6ff6b101283bc0b9d9b83b8396@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сущих В.М.\nМесто: корп. 8\, ауд. 608
+DTEND:20261116T141500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 8\, ауд. 608
+DTSTART:20261116T124500Z
+STATUS:CONFIRMED
+SUMMARY:Гидравлика и гидропневмопривод (Практическое занятие)
+UID:f5a85c681a6e11347ad07429e8160659@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Флаксман А.Л.\nМесто: корп. 10\, ауд. 218
+DTEND:20261208T083000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261208T070000Z
+STATUS:CONFIRMED
+SUMMARY:Системы автоматизированного проектирования (Лекция)
+UID:0522119a75087c06479e4e5c0f739748@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 102
 DTEND:20261218T101500Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 9\, ауд. 102
 DTSTART:20261218T084500Z
 STATUS:CONFIRMED
@@ -641,10 +184,32 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:4f54db81ce38574ac585eabd447f2307@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Поляков С.М.\nМесто: корп. 1\, ауд. 433
+DTEND:20261211T123000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 433
+DTSTART:20261211T110000Z
+STATUS:CONFIRMED
+SUMMARY:Детали машин (Практическое занятие)
+UID:7154b8be2fd7b8ace71f1cb84bcbd3d5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 215
+DTEND:20261210T155000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 215
+DTSTART:20261210T142000Z
+STATUS:CONFIRMED
+SUMMARY:Моделирование объектов в машиностроении (Лабораторная работа)
+UID:ffba341e2dd484b7bf8559d4871ecf38@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Поляков С.М.\nМесто: корп. 1\, ауд. 433
 DTEND:20261119T101500Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 1\, ауд. 433
 DTSTART:20261119T084500Z
 STATUS:CONFIRMED
@@ -652,10 +217,10 @@ SUMMARY:Детали машин (Практическое занятие)
 UID:897b3f0aba233f5baa261d3e9faef0b8@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Виноградов Д.О.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 200
 DTEND:20261118T101500Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 10\, ауд. 200
 DTSTART:20261118T084500Z
 STATUS:CONFIRMED
@@ -663,10 +228,43 @@ SUMMARY:Резание материалов и режущий инструмен
 UID:ae061b0d210800cfca8cdc95c7392ce1@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 435
+DTEND:20261203T083000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 435
+DTSTART:20261203T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электротехника и электроника (Практическое занятие)
+UID:7254d46b4ecde75c1c0bd1847c8f2875@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сущих В.М.\nМесто: корп. 8\, ауд. 608
+DTEND:20261130T141500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 8\, ауд. 608
+DTSTART:20261130T124500Z
+STATUS:CONFIRMED
+SUMMARY:Гидравлика и гидропневмопривод (Практическое занятие)
+UID:b3dba9d70fb52bfb039ff91c5a9c9fd1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Виноградов Д.О.\nМесто: корп. 10\, ауд. 218
+DTEND:20261110T101500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261110T084500Z
+STATUS:CONFIRMED
+SUMMARY:Резание материалов и режущий инструмент (Лекция)
+UID:59445359bf18cb81951b36bccf36538d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Флаксман А.Л.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
 DTEND:20261126T123000Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 10\, ауд. 206
 DTSTART:20261126T110000Z
 STATUS:CONFIRMED
@@ -674,21 +272,95 @@ SUMMARY:Системы автоматизированного проектиро
 UID:a6627fb7c4a5afd834abd112895d5792@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 214
-DTEND:20261106T141500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 214
-DTSTART:20261106T124500Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сущих В.М.\nМесто: корп. 8\, ауд. 604
+DTEND:20261116T123000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 8\, ауд. 604
+DTSTART:20261116T110000Z
 STATUS:CONFIRMED
-SUMMARY:Системный инжиниринг (Практическое занятие)
-UID:5af7f7788bce4845f8850150cf6798bc@vyatsu.schedule
+SUMMARY:Гидравлика и гидропневмопривод (Лекция)
+UID:4a4639c7816e231d77d300dc75a98393@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Поляков С.М.\nПодгруппа: 1
+DTEND:20261119T141500Z
+LAST-MODIFIED:20261207T022640Z
+DTSTART:20261119T124500Z
+STATUS:CONFIRMED
+SUMMARY:Детали машин (Лабораторная работа)
+UID:cd29c903212150909a6d6464265f3890@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Поляков С.М.\nПодгруппа: 1
+DTEND:20261203T141500Z
+LAST-MODIFIED:20261207T022640Z
+DTSTART:20261203T124500Z
+STATUS:CONFIRMED
+SUMMARY:Детали машин (Лабораторная работа)
+UID:f714164fceb38f8125369eb0c8cd0d1c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 214
+DTEND:20261204T141500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 214
+DTSTART:20261204T124500Z
+STATUS:CONFIRMED
+SUMMARY:Системный инжиниринг (Практическое занятие)
+UID:609fa4da19af5c82313f8dffc35022bf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сущих В.М.\nМесто: корп. 8\, ауд. 604
+DTEND:20261130T123000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 8\, ауд. 604
+DTSTART:20261130T110000Z
+STATUS:CONFIRMED
+SUMMARY:Гидравлика и гидропневмопривод (Лекция)
+UID:f2d8f0cdc094623fee10ec6b44c85583@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Поляков С.М.\nПодгруппа: 1
+DTEND:20261217T141500Z
+LAST-MODIFIED:20261207T022640Z
+DTSTART:20261217T124500Z
+STATUS:CONFIRMED
+SUMMARY:Детали машин (Лабораторная работа)
+UID:f39977a4c052ac81e11aab5714a8af3d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Поляков С.М.\nМесто: корп. 1\, ауд. 433
+DTEND:20261127T123000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 433
+DTSTART:20261127T110000Z
+STATUS:CONFIRMED
+SUMMARY:Детали машин (Практическое занятие)
+UID:2dc7eebcede33b54eabc687f41a5caf2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 102
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 9\, ауд. 102
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:6f046fe4b19f4b95bd23b3bbaf1b2d8c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Доминтян В.С.\nМесто: корп. 1\, ауд. 530
 DTEND:20261111T101500Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 1\, ауд. 530
 DTSTART:20261111T084500Z
 STATUS:CONFIRMED
@@ -696,10 +368,10 @@ SUMMARY:Технологии социального и профессионал�
 UID:7ff3ba7fd81d072bf44148e6d7cb05c8@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 102
 DTEND:20261127T101500Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 9\, ауд. 102
 DTSTART:20261127T084500Z
 STATUS:CONFIRMED
@@ -707,10 +379,10 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:5069eb724e87475486bd4aefdafee036@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Виноградов Д.О.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 200
 DTEND:20261202T101500Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 10\, ауд. 200
 DTSTART:20261202T084500Z
 STATUS:CONFIRMED
@@ -718,10 +390,54 @@ SUMMARY:Резание материалов и режущий инструмен
 UID:a16fff668dd614cc88cdf7d4bc4cf8e7@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сущих В.М.\nМесто: корп. 8\, ауд. 608
+DTEND:20261214T141500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 8\, ауд. 608
+DTSTART:20261214T124500Z
+STATUS:CONFIRMED
+SUMMARY:Гидравлика и гидропневмопривод (Практическое занятие)
+UID:385d26804680115980f107f3513f0fe3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Поляков С.М.\nМесто: корп. 1\, ауд. 433
+DTEND:20261203T101500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 433
+DTSTART:20261203T084500Z
+STATUS:CONFIRMED
+SUMMARY:Детали машин (Практическое занятие)
+UID:e760562e4d7f20a975a9972e77508a34@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Доминтян В.С.\nМесто: корп. 1\, ауд. 530
+DTEND:20261111T083000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 530
+DTSTART:20261111T070000Z
+STATUS:CONFIRMED
+SUMMARY:Технологии социального и профессионального взаимодействия (Практическое занятие)
+UID:cc6de5a77104be432fbaca6458d8e309@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Флаксман А.Л.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
+DTEND:20261112T141500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 206
+DTSTART:20261112T124500Z
+STATUS:CONFIRMED
+SUMMARY:Системы автоматизированного проектирования (Лабораторная работа)
+UID:a5f9122c4ceed58a1121325ab67f64ce@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 435
 DTEND:20261119T083000Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 1\, ауд. 435
 DTSTART:20261119T070000Z
 STATUS:CONFIRMED
@@ -729,10 +445,32 @@ SUMMARY:Электротехника и электроника (Практиче
 UID:2423a95fd6b7d61d06d00c589a467977@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 215
+DTEND:20261210T172500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 215
+DTSTART:20261210T155500Z
+STATUS:CONFIRMED
+SUMMARY:Моделирование объектов в машиностроении (Лабораторная работа)
+UID:ce2b12426739d80965b12bd9a3822e22@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 439
+DTEND:20261117T083000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261117T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электротехника и электроника (Лекция)
+UID:d2308dab1a76760fef49906f30a4ed2d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Сущих В.М.\nМесто: корп. 8\, ауд. 604
 DTEND:20261214T123000Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 8\, ауд. 604
 DTSTART:20261214T110000Z
 STATUS:CONFIRMED
@@ -740,10 +478,43 @@ SUMMARY:Гидравлика и гидропневмопривод (Лекция
 UID:727f9dec8f50e629103666c397003812@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бурдин Н.П.\nМесто: корп. 1\, ауд. 435
+DTEND:20261215T101500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 435
+DTSTART:20261215T084500Z
+STATUS:CONFIRMED
+SUMMARY:История дизайна\, науки и техники (Практическое занятие)
+UID:c4608b5b36b418c44d4761665de4f1bc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Флаксман А.Л.\nМесто: корп. 10\, ауд. 218
+DTEND:20261110T083000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261110T070000Z
+STATUS:CONFIRMED
+SUMMARY:Системы автоматизированного проектирования (Лекция)
+UID:09c114cf7073d1e38a1123db3b9afdc4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 435
+DTEND:20261217T083000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 435
+DTSTART:20261217T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электротехника и электроника (Практическое занятие)
+UID:de3ded82f39d22fcc675c870b96207da@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Бурдин Н.П.\nМесто: корп. 1\, ауд. 534
 DTEND:20261117T065000Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 1\, ауд. 534
 DTSTART:20261117T052000Z
 STATUS:CONFIRMED
@@ -751,10 +522,31 @@ SUMMARY:История дизайна\, науки и техники (Лекци
 UID:5ccee2e26950dd8eb92a38f0d6b71ee1@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Поляков С.М.\nПодгруппа: 1
+DTEND:20261217T123000Z
+LAST-MODIFIED:20261207T022640Z
+DTSTART:20261217T110000Z
+STATUS:CONFIRMED
+SUMMARY:Детали машин (Лабораторная работа)
+UID:9f47bf7ba87ab39150320fcc173e5160@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Поляков С.М.\nМесто: корп. 1\, ауд. 433
+DTEND:20261217T101500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 433
+DTSTART:20261217T084500Z
+STATUS:CONFIRMED
+SUMMARY:Детали машин (Практическое занятие)
+UID:33652b7a2552aba6eaf3de90f93e209d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 102
 DTEND:20261113T101500Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 9\, ауд. 102
 DTSTART:20261113T084500Z
 STATUS:CONFIRMED
@@ -762,21 +554,76 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:a9d37ec938fce6d1a2b8a0a607b8a31c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Виноградов Д.О.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 200
-DTEND:20261216T101500Z
-LAST-MODIFIED:20261206T021635Z
-LOCATION:корп. 10\, ауд. 200
-DTSTART:20261216T084500Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Флаксман А.Л.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
+DTEND:20261210T123000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 206
+DTSTART:20261210T110000Z
 STATUS:CONFIRMED
-SUMMARY:Резание материалов и режущий инструмент (Лабораторная работа)
-UID:c03e10b0003f00feeb47ae0ba177a06f@vyatsu.schedule
+SUMMARY:Системы автоматизированного проектирования (Лабораторная работа)
+UID:3e6b430c2ab430452ca458637e497e3a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 214
+DTEND:20261120T123000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 214
+DTSTART:20261120T110000Z
+STATUS:CONFIRMED
+SUMMARY:Системный инжиниринг (Практическое занятие)
+UID:17d1eb16e7b4bd560e9e7db859fb959a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 413
+DTEND:20261109T123000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 413
+DTSTART:20261109T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электротехника и электроника (Лабораторная работа)
+UID:8a6e3f5616c469ed6b2740994444d0cd@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 439
+DTEND:20261201T083000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261201T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электротехника и электроника (Лекция)
+UID:247ceaf72f21967348e2672dca23a530@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Виноградов Д.О.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 200
+DTEND:20261202T083000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 200
+DTSTART:20261202T070000Z
+STATUS:CONFIRMED
+SUMMARY:Резание материалов и режущий инструмент (Лабораторная работа)
+UID:5ec84148d415e002e4f633fbed54b71b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 215
+DTEND:20261112T172500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 215
+DTSTART:20261112T155500Z
+STATUS:CONFIRMED
+SUMMARY:Моделирование объектов в машиностроении (Лабораторная работа)
+UID:c44ede74540dbf2df37b8162439e5787@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Флаксман А.Л.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 206
 DTEND:20261112T123000Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 10\, ауд. 206
 DTSTART:20261112T110000Z
 STATUS:CONFIRMED
@@ -784,20 +631,53 @@ SUMMARY:Системы автоматизированного проектиро
 UID:9a621936feb72e8247dec6992a20d9d4@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Виноградов Д.О.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 200
+DTEND:20261216T101500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 200
+DTSTART:20261216T084500Z
+STATUS:CONFIRMED
+SUMMARY:Резание материалов и режущий инструмент (Лабораторная работа)
+UID:c03e10b0003f00feeb47ae0ba177a06f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Бурдин Н.П.\nМесто: корп. 1\, ауд. 534
+DTEND:20261201T065000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 534
+DTSTART:20261201T052000Z
+STATUS:CONFIRMED
+SUMMARY:История дизайна\, науки и техники (Лекция)
+UID:055cc8e9bbc21984a8ca5f593cf0b978@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Поляков С.М.\nПодгруппа: 1
 DTEND:20261203T123000Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 DTSTART:20261203T110000Z
 STATUS:CONFIRMED
 SUMMARY:Детали машин (Лабораторная работа)
 UID:13ce745e27c196c524df7596703041d7@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Бурдин Н.П.\nМесто: корп. 1\, ауд. 534
+DTEND:20261215T065000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 534
+DTSTART:20261215T052000Z
+STATUS:CONFIRMED
+SUMMARY:История дизайна\, науки и техники (Лекция)
+UID:b665d876af40dbad8647c64982efa6cb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 102
 DTEND:20261204T101500Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 9\, ауд. 102
 DTSTART:20261204T084500Z
 STATUS:CONFIRMED
@@ -805,10 +685,10 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:69421d3dc0c631e1388fdb8f55e5201d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Поляков С.М.\nМесто: корп. 1\, ауд. 433
 DTEND:20261113T123000Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 1\, ауд. 433
 DTSTART:20261113T110000Z
 STATUS:CONFIRMED
@@ -816,10 +696,20 @@ SUMMARY:Детали машин (Практическое занятие)
 UID:073308fee7b4675c9b6164c904eeeeb3@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Поляков С.М.\nПодгруппа: 1
+DTEND:20261119T123000Z
+LAST-MODIFIED:20261207T022640Z
+DTSTART:20261119T110000Z
+STATUS:CONFIRMED
+SUMMARY:Детали машин (Лабораторная работа)
+UID:acdfea29d0d45fb847c2ee28f4832faf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 215
 DTEND:20261126T155000Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 10\, ауд. 215
 DTSTART:20261126T142000Z
 STATUS:CONFIRMED
@@ -827,10 +717,32 @@ SUMMARY:Моделирование объектов в машиностроен�
 UID:e79851a257c8c80ba5337340e1ddcff1@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 1\nМесто: корп. 10\, ауд. 215
+DTEND:20261112T155000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 215
+DTSTART:20261112T142000Z
+STATUS:CONFIRMED
+SUMMARY:Моделирование объектов в машиностроении (Лабораторная работа)
+UID:1aeafe81275a67a2745bee84d048288f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 214
+DTEND:20261120T141500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 214
+DTSTART:20261120T124500Z
+STATUS:CONFIRMED
+SUMMARY:Системный инжиниринг (Практическое занятие)
+UID:4ddbf881e9ad835b0c6289c75a6b7aa3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 102
 DTEND:20261120T101500Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 9\, ауд. 102
 DTSTART:20261120T084500Z
 STATUS:CONFIRMED
@@ -838,14 +750,69 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:bdb2f40fd27a46fa46dcbe51e472682e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261206T021635Z
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Косолапов Е.В.\nМесто: корп. 1\, ауд. 413
+DTEND:20261109T141500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 1\, ауд. 413
+DTSTART:20261109T124500Z
+STATUS:CONFIRMED
+SUMMARY:Электротехника и электроника (Лабораторная работа)
+UID:abc41b1e1af369b8eb5aa15a3a4a63d2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Флаксман А.Л.\nМесто: корп. 10\, ауд. 218
+DTEND:20261124T083000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261124T070000Z
+STATUS:CONFIRMED
+SUMMARY:Системы автоматизированного проектирования (Лекция)
+UID:68d18bfd9f706a16064155b0fb950ce3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 214
 DTEND:20261218T141500Z
-LAST-MODIFIED:20261206T021635Z
+LAST-MODIFIED:20261207T022640Z
 LOCATION:корп. 10\, ауд. 214
 DTSTART:20261218T124500Z
 STATUS:CONFIRMED
 SUMMARY:Системный инжиниринг (Практическое занятие)
 UID:d4ab6bdac95b81dc141b1589b5e2aeb8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Виноградов Д.О.\nМесто: корп. 10\, ауд. 200
+DTEND:20261202T065000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 200
+DTSTART:20261202T052000Z
+STATUS:CONFIRMED
+SUMMARY:Резание материалов и режущий инструмент (Практическое занятие)
+UID:332d7c05bceb36f12465b748a40922fb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Виноградов Д.О.\nМесто: корп. 10\, ауд. 200
+DTEND:20261216T065000Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 200
+DTSTART:20261216T052000Z
+STATUS:CONFIRMED
+SUMMARY:Резание материалов и режущий инструмент (Практическое занятие)
+UID:494abd03e25003fa19f67013720539ac@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261207T022640Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Виноградов Д.О.\nМесто: корп. 10\, ауд. 218
+DTEND:20261124T101500Z
+LAST-MODIFIED:20261207T022640Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261124T084500Z
+STATUS:CONFIRMED
+SUMMARY:Резание материалов и режущий инструмент (Лекция)
+UID:b43439943bb78c3cdc9003108d75da2f@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR
