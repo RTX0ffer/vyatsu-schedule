@@ -7,26 +7,4 @@ X-WR-CALNAME:Расписание ВятГУ ЭКНм-2601
 X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-DTSTAMP:20261211T105213Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Караулов В.М.\nМесто: корп. 16\, ауд. 210
-DTEND:20261111T172500Z
-LAST-MODIFIED:20261211T105213Z
-LOCATION:корп. 16\, ауд. 210
-DTSTART:20261111T155500Z
-STATUS:CONFIRMED
-SUMMARY:Методы и модели анализа экономических индикаторов деятельности предприятия (Практическое занятие)
-UID:ff7c2e7f09fea28ce68e3c450ef7b928@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105213Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Караулов В.М.\nМесто: корп. 16\, ауд. 210
-DTEND:20261111T155000Z
-LAST-MODIFIED:20261211T105213Z
-LOCATION:корп. 16\, ауд. 210
-DTSTART:20261111T142000Z
-STATUS:CONFIRMED
-SUMMARY:Методы и модели анализа экономических индикаторов деятельности предприятия (Лекция)
-UID:98314cd9abaabafb7b3abf7204b02dd9@vyatsu.schedule
-END:VEVENT
 END:VCALENDAR

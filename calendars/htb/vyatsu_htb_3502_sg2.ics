@@ -8,449 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 236
-DTEND:20261127T155000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261127T142000Z
-STATUS:CONFIRMED
-SUMMARY:Экономика (Практическое занятие)
-UID:7bc6396f994aae997cc1285c234345ba@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 15\, ауд. 211
-DTEND:20261217T065000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 15\, ауд. 211
-DTSTART:20261217T052000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:4f296a99dc51dd37dd10979f80176591@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Мельчаков М.А.\nМесто: корп. 1\, ауд. 435
-DTEND:20261209T123000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 435
-DTSTART:20261209T110000Z
-STATUS:CONFIRMED
-SUMMARY:Механика (Лекция)
-UID:5b7b55b6ac9a3447c1cabe57faa7f5b6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 534
-DTEND:20261126T065000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261126T052000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:0c9ec00f3b3cb5874a980ccb8b548ac0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Попова Н.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
-DTEND:20261130T155000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 9\, ауд. 101
-DTSTART:20261130T142000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:8d9f4f9be1402b939b769d22da457088@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Михайлова И.Ю.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 509
-DTEND:20261123T101500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 509
-DTSTART:20261123T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая электрохимия (Лабораторная работа)
-UID:017924c5cac3459bf641f256062e3c42@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 236
-DTEND:20261211T172500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261211T155500Z
-STATUS:CONFIRMED
-SUMMARY:Экономика (Практическое занятие)
-UID:4421f9dfb370aaaf20d6418c8b4f2edb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Попова Н.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
-DTEND:20261214T155000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 9\, ауд. 101
-DTSTART:20261214T142000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:ff71eaabf3307082139fb890c5d0ccf6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 15\, ауд. 211
-DTEND:20261119T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 15\, ауд. 211
-DTSTART:20261119T070000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:a8f4fd5f50f31dbe91d6726dadc2bf86@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Михайлова И.Ю.\nМесто: корп. 1\, ауд. 514
-DTEND:20261208T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 514
-DTSTART:20261208T070000Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая электрохимия (Лекция)
-UID:f3bc1f1dbdaef01202c919ccf35b230e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 534
-DTEND:20261210T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261210T070000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:a9b01c6ce056dd97f93e3a6fb3b18535@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Михайлова И.Ю.\nМесто: корп. 1\, ауд. 514
-DTEND:20261208T101500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 514
-DTSTART:20261208T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая электрохимия (Практическое занятие)
-UID:8bc2733fb4f18dc1d707d79c56f437df@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 531
-DTEND:20261214T101500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261214T084500Z
-STATUS:CONFIRMED
-SUMMARY:Материаловедение (Лекция)
-UID:91aee241da437786ab68fc2a3b7eb0ae@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 516
-DTEND:20261215T123000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261215T110000Z
-STATUS:CONFIRMED
-SUMMARY:Материаловедение (Практическое занятие)
-UID:ea1dba57924bc6f79a7499a5dfff73ee@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Михайлова И.Ю.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 509
-DTEND:20261207T123000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 509
-DTSTART:20261207T110000Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая электрохимия (Лабораторная работа)
-UID:a2a2ad1e4aa6e74afb790f67964708e1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 516
-DTEND:20261126T101500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261126T084500Z
-STATUS:CONFIRMED
-SUMMARY:История России (Практическое занятие)
-UID:607b6c12ea1aff321e3d1da4dcb0df69@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
-DTEND:20261125T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 502
-DTSTART:20261125T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность в области нанесения металлов и их соединений (Лабораторная работа)
-UID:fd0bb476f836bbdd19ac43004b7d8b5b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Михайлова И.Ю.\nМесто: корп. 1\, ауд. 531
-DTEND:20261215T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261215T070000Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая электрохимия (Лекция)
-UID:74d413cc50b68ad1bc27de590e2b858a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 534
-DTEND:20261112T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261112T070000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:aba50335b425ee4b48bf911059469d33@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мельчаков М.А.\nМесто: корп. 1\, ауд. 419
-DTEND:20261111T141500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 419
-DTSTART:20261111T124500Z
-STATUS:CONFIRMED
-SUMMARY:Механика (Практическое занятие)
-UID:5bfac67dbb3818fbbb079ff2e2e6b0f0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 531
-DTEND:20261113T123000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261113T110000Z
-STATUS:CONFIRMED
-SUMMARY:Процессы и аппараты химической технологии (Практическое занятие)
-UID:5c9beb669424d370e8b3cdd15fae1f43@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 531
-DTEND:20261214T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261214T070000Z
-STATUS:CONFIRMED
-SUMMARY:Материаловедение (Практическое занятие)
-UID:5db25df1dc983d6965decc9850b2dcac@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Михайлова И.Ю.\nМесто: корп. 1\, ауд. 531
-DTEND:20261117T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261117T070000Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая электрохимия (Лекция)
-UID:2561a87b05a59b2b28386887dde6620d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Попова Н.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
-DTEND:20261116T155000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 9\, ауд. 101
-DTSTART:20261116T142000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:e4bec285d5e51c027c592edd3e5b4206@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 516
-DTEND:20261112T123000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261112T110000Z
-STATUS:CONFIRMED
-SUMMARY:Процессы и аппараты химической технологии (Лекция)
-UID:50486bbaaaf8269a2afc8fec4b7d08ac@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 236
-DTEND:20261127T172500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261127T155500Z
-STATUS:CONFIRMED
-SUMMARY:Экономика (Практическое занятие)
-UID:eb2e9c01ec5a212522b0055104fee8c6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 15\, ауд. 211
-DTEND:20261119T065000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 15\, ауд. 211
-DTSTART:20261119T052000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:30f4c1374e325d85e74b9e00cf6d58a4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
-DTEND:20261118T101500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 502
-DTSTART:20261118T084500Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность в области нанесения металлов и их соединений (Лабораторная работа)
-UID:6260250cc30dc4c1d45ae1d75ef2dd1e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 516
-DTEND:20261112T101500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261112T084500Z
-STATUS:CONFIRMED
-SUMMARY:История России (Практическое занятие)
-UID:f66483139022089336a1ddc6ba406f4d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 516
-DTEND:20261126T123000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261126T110000Z
-STATUS:CONFIRMED
-SUMMARY:Процессы и аппараты химической технологии (Лекция)
-UID:2a3aaa7b50d2189dfd25fa86d55278a7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Михайлова И.Ю.\nМесто: корп. 1\, ауд. 531
-DTEND:20261201T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261201T070000Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая электрохимия (Лекция)
-UID:5b812ee46e4c3c006743cd4d9958785e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Михайлова И.Ю.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 509
-DTEND:20261123T123000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 509
-DTSTART:20261123T110000Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая электрохимия (Лабораторная работа)
-UID:aca4c85de1500b0ba346d0f4b1e217cc@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 516
-DTEND:20261210T101500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261210T084500Z
-STATUS:CONFIRMED
-SUMMARY:История России (Практическое занятие)
-UID:e36d0fa1e66bdf8bbd29c21e02c8ef18@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 15\, ауд. 211
-DTEND:20261203T065000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 15\, ауд. 211
-DTSTART:20261203T052000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:c4ab544d235c93240052d344c6249845@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Михайлова И.Ю.\nМесто: корп. 1\, ауд. 514
-DTEND:20261124T101500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 514
-DTSTART:20261124T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая электрохимия (Практическое занятие)
-UID:d67a9e3d18d555bba0622d23ba3f8dbd@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
-DTEND:20261202T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 502
-DTSTART:20261202T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность в области нанесения металлов и их соединений (Лабораторная работа)
-UID:f37b9bc9a3fec1f6e6966320b30b15c6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 531
-DTEND:20261116T123000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261116T110000Z
-STATUS:CONFIRMED
-SUMMARY:Процессы и аппараты химической технологии (Лекция)
-UID:35f288ee725fa407e74626df7aa0c1bc@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
-DTEND:20261118T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 502
-DTSTART:20261118T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность в области нанесения металлов и их соединений (Лабораторная работа)
-UID:a13a0c3539e54018f71daae57cccb706@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Камалов К.О.
-DTEND:20261211T141500Z
-LAST-MODIFIED:20261211T105205Z
-DTSTART:20261211T124500Z
-STATUS:CONFIRMED
-SUMMARY:Процессы и аппараты химической технологии (Лабораторная работа)
-UID:8b561b225c917ff56159117710c2d244@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Мельчаков М.А.\nМесто: корп. 1\, ауд. 433
-DTEND:20261124T141500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 433
-DTSTART:20261124T124500Z
-STATUS:CONFIRMED
-SUMMARY:Механика (Лабораторная работа)
-UID:6870b2941f5241e24059f7b3ecb0db93@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
 DTEND:20261125T101500Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 502
 DTSTART:20261125T084500Z
 STATUS:CONFIRMED
@@ -458,207 +19,10 @@ SUMMARY:Проектная деятельность в области нанес
 UID:111e44848576e52c0ea0d6db27f11f56@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
-DTEND:20261202T101500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 502
-DTSTART:20261202T084500Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность в области нанесения металлов и их соединений (Лабораторная работа)
-UID:3cd3415b3241c26d06b8f110533b2cd3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 531
-DTEND:20261116T101500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261116T084500Z
-STATUS:CONFIRMED
-SUMMARY:Материаловедение (Лекция)
-UID:2d70cad074f49018221770f8c29d08b6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
-DTEND:20261216T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 502
-DTSTART:20261216T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность в области нанесения металлов и их соединений (Лабораторная работа)
-UID:3b41e5a0a86328fa458e200ee29f1867@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 530
-DTEND:20261215T101500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 530
-DTSTART:20261215T084500Z
-STATUS:CONFIRMED
-SUMMARY:Процессы и аппараты химической технологии (Практическое занятие)
-UID:f7791edf4fb21df96c0fc735d8121387@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 534
-DTEND:20261126T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261126T070000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:5357dc9e15f05a5c1ef6e0321ab6c1b8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 531
-DTEND:20261130T101500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261130T084500Z
-STATUS:CONFIRMED
-SUMMARY:Материаловедение (Лекция)
-UID:3fb9c0bee4bfeb1ab29f4ef119407265@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 531
-DTEND:20261130T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261130T070000Z
-STATUS:CONFIRMED
-SUMMARY:Материаловедение (Практическое занятие)
-UID:3c4b7c9695ed27f477f9515ff16c9900@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Попова Н.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
-DTEND:20261207T155000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 9\, ауд. 101
-DTSTART:20261207T142000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:4d210dd4810d12ec90433a53fd67f251@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мельчаков М.А.\nМесто: корп. 1\, ауд. 435
-DTEND:20261125T141500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 435
-DTSTART:20261125T124500Z
-STATUS:CONFIRMED
-SUMMARY:Механика (Практическое занятие)
-UID:787941c50b17d242b7c1cb6e7578a351@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 236
-DTEND:20261211T155000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261211T142000Z
-STATUS:CONFIRMED
-SUMMARY:Экономика (Практическое занятие)
-UID:72047e89ea7fa7f45dce1a81a6c14e91@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 236
-DTEND:20261113T155000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261113T142000Z
-STATUS:CONFIRMED
-SUMMARY:Экономика (Практическое занятие)
-UID:fe77ae27e75d174f84c4e942c86736c0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Михайлова И.Ю.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 509
-DTEND:20261123T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 509
-DTSTART:20261123T070000Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая электрохимия (Лабораторная работа)
-UID:8388b706b87b24b5dfbd21168d2f1e68@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 531
-DTEND:20261211T123000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261211T110000Z
-STATUS:CONFIRMED
-SUMMARY:Процессы и аппараты химической технологии (Практическое занятие)
-UID:3d50fb18c942379adfcb487288d7c556@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 530
-DTEND:20261117T101500Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 530
-DTSTART:20261117T084500Z
-STATUS:CONFIRMED
-SUMMARY:Процессы и аппараты химической технологии (Практическое занятие)
-UID:0425892cc98cdb99eea2073e87d56740@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Камалов К.О.
-DTEND:20261127T141500Z
-LAST-MODIFIED:20261211T105205Z
-DTSTART:20261127T124500Z
-STATUS:CONFIRMED
-SUMMARY:Процессы и аппараты химической технологии (Лабораторная работа)
-UID:65e3212b271d49e0c51ed6ee5837c469@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Мельчаков М.А.\nМесто: корп. 1\, ауд. 435
-DTEND:20261125T123000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 435
-DTSTART:20261125T110000Z
-STATUS:CONFIRMED
-SUMMARY:Механика (Лекция)
-UID:e68f674b9f9d9839e0a9332f0a66c03c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 15\, ауд. 211
-DTEND:20261203T083000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 15\, ауд. 211
-DTSTART:20261203T070000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:8c3792f2febaf96aef396c6dd3f5b797@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 534
-DTEND:20261210T065000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261210T052000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:d5894f9f0f4905eb2b84c00af0613b1c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
 DTEND:20261209T101500Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 502
 DTSTART:20261209T084500Z
 STATUS:CONFIRMED
@@ -666,10 +30,32 @@ SUMMARY:Проектная деятельность в области нанес
 UID:db9721c1b881abe220fcd5aaf665d544@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
+DTEND:20261202T101500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 502
+DTSTART:20261202T084500Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области нанесения металлов и их соединений (Лабораторная работа)
+UID:3cd3415b3241c26d06b8f110533b2cd3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 531
+DTEND:20261116T101500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261116T084500Z
+STATUS:CONFIRMED
+SUMMARY:Материаловедение (Лекция)
+UID:2d70cad074f49018221770f8c29d08b6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
 DTEND:20261209T083000Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 502
 DTSTART:20261209T070000Z
 STATUS:CONFIRMED
@@ -677,10 +63,10 @@ SUMMARY:Проектная деятельность в области нанес
 UID:4c68dc3fb5efab3ad8082bb9f0bfe1f9@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 531
 DTEND:20261127T123000Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 531
 DTSTART:20261127T110000Z
 STATUS:CONFIRMED
@@ -688,10 +74,54 @@ SUMMARY:Процессы и аппараты химической техноло
 UID:7bb2d24a94e31537aa8e576f7315f8dc@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 236
+DTEND:20261127T155000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261127T142000Z
+STATUS:CONFIRMED
+SUMMARY:Экономика (Практическое занятие)
+UID:7bc6396f994aae997cc1285c234345ba@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
+DTEND:20261216T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 502
+DTSTART:20261216T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области нанесения металлов и их соединений (Лабораторная работа)
+UID:3b41e5a0a86328fa458e200ee29f1867@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 530
+DTEND:20261215T101500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 530
+DTSTART:20261215T084500Z
+STATUS:CONFIRMED
+SUMMARY:Процессы и аппараты химической технологии (Практическое занятие)
+UID:f7791edf4fb21df96c0fc735d8121387@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 534
+DTEND:20261126T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 534
+DTSTART:20261126T070000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:5357dc9e15f05a5c1ef6e0321ab6c1b8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 531
 DTEND:20261116T083000Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 531
 DTSTART:20261116T070000Z
 STATUS:CONFIRMED
@@ -699,10 +129,32 @@ SUMMARY:Материаловедение (Практическое заняти�
 UID:941d6b00d813d90334f40b9f3fc126da@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 531
+DTEND:20261130T101500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261130T084500Z
+STATUS:CONFIRMED
+SUMMARY:Материаловедение (Лекция)
+UID:3fb9c0bee4bfeb1ab29f4ef119407265@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 15\, ауд. 211
+DTEND:20261217T065000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 15\, ауд. 211
+DTSTART:20261217T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:4f296a99dc51dd37dd10979f80176591@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 530
 DTEND:20261201T101500Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 530
 DTSTART:20261201T084500Z
 STATUS:CONFIRMED
@@ -710,10 +162,98 @@ SUMMARY:Процессы и аппараты химической техноло
 UID:66acf4b3ffc55b72ceb81cb9f90043cd@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Мельчаков М.А.\nМесто: корп. 1\, ауд. 435
+DTEND:20261209T123000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 435
+DTSTART:20261209T110000Z
+STATUS:CONFIRMED
+SUMMARY:Механика (Лекция)
+UID:5b7b55b6ac9a3447c1cabe57faa7f5b6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 534
+DTEND:20261126T065000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 534
+DTSTART:20261126T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:0c9ec00f3b3cb5874a980ccb8b548ac0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 531
+DTEND:20261113T123000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261113T110000Z
+STATUS:CONFIRMED
+SUMMARY:Процессы и аппараты химической технологии (Практическое занятие)
+UID:5c9beb669424d370e8b3cdd15fae1f43@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 531
+DTEND:20261214T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261214T070000Z
+STATUS:CONFIRMED
+SUMMARY:Материаловедение (Практическое занятие)
+UID:5db25df1dc983d6965decc9850b2dcac@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Михайлова И.Ю.\nМесто: корп. 1\, ауд. 531
+DTEND:20261117T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261117T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая электрохимия (Лекция)
+UID:2561a87b05a59b2b28386887dde6620d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Попова Н.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
+DTEND:20261130T155000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 9\, ауд. 101
+DTSTART:20261130T142000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:8d9f4f9be1402b939b769d22da457088@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Попова Н.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
+DTEND:20261116T155000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 9\, ауд. 101
+DTSTART:20261116T142000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:e4bec285d5e51c027c592edd3e5b4206@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 531
+DTEND:20261130T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261130T070000Z
+STATUS:CONFIRMED
+SUMMARY:Материаловедение (Практическое занятие)
+UID:3c4b7c9695ed27f477f9515ff16c9900@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 516
 DTEND:20261210T123000Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 516
 DTSTART:20261210T110000Z
 STATUS:CONFIRMED
@@ -721,31 +261,31 @@ SUMMARY:Процессы и аппараты химической техноло
 UID:a42d50cc2376df452e26d2b63c348894@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Камалов К.О.
 DTEND:20261113T141500Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 DTSTART:20261113T124500Z
 STATUS:CONFIRMED
 SUMMARY:Процессы и аппараты химической технологии (Лабораторная работа)
 UID:31cf5c30bb6489b285102da7aafd28af@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 534
-DTEND:20261112T065000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261112T052000Z
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 516
+DTEND:20261112T123000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 516
+DTSTART:20261112T110000Z
 STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:14060890cf2c192cf361060941042e88@vyatsu.schedule
+SUMMARY:Процессы и аппараты химической технологии (Лекция)
+UID:50486bbaaaf8269a2afc8fec4b7d08ac@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 531
 DTEND:20261214T123000Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 531
 DTSTART:20261214T110000Z
 STATUS:CONFIRMED
@@ -753,10 +293,43 @@ SUMMARY:Процессы и аппараты химической техноло
 UID:5a6b43423d315894e495a6b68323a695@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Попова Н.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
+DTEND:20261207T155000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 9\, ауд. 101
+DTSTART:20261207T142000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:4d210dd4810d12ec90433a53fd67f251@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мельчаков М.А.\nМесто: корп. 1\, ауд. 435
+DTEND:20261125T141500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 435
+DTSTART:20261125T124500Z
+STATUS:CONFIRMED
+SUMMARY:Механика (Практическое занятие)
+UID:787941c50b17d242b7c1cb6e7578a351@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Михайлова И.Ю.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 509
+DTEND:20261123T101500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 509
+DTSTART:20261123T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая электрохимия (Лабораторная работа)
+UID:017924c5cac3459bf641f256062e3c42@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Михайлова И.Ю.\nМесто: корп. 1\, ауд. 514
 DTEND:20261124T083000Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 514
 DTSTART:20261124T070000Z
 STATUS:CONFIRMED
@@ -764,10 +337,21 @@ SUMMARY:Теоретическая электрохимия (Лекция)
 UID:e777668e034b2b27162194cd4dce649a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 15\, ауд. 211
+DTEND:20261119T065000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 15\, ауд. 211
+DTSTART:20261119T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:30f4c1374e325d85e74b9e00cf6d58a4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 236
 DTEND:20261113T172500Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 236
 DTSTART:20261113T155500Z
 STATUS:CONFIRMED
@@ -775,10 +359,43 @@ SUMMARY:Экономика (Практическое занятие)
 UID:0a8a2ecb91a66d3ebcc71069dcf8bd23@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
+DTEND:20261118T101500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 502
+DTSTART:20261118T084500Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области нанесения металлов и их соединений (Лабораторная работа)
+UID:6260250cc30dc4c1d45ae1d75ef2dd1e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 236
+DTEND:20261127T172500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261127T155500Z
+STATUS:CONFIRMED
+SUMMARY:Экономика (Практическое занятие)
+UID:eb2e9c01ec5a212522b0055104fee8c6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 236
+DTEND:20261211T155000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261211T142000Z
+STATUS:CONFIRMED
+SUMMARY:Экономика (Практическое занятие)
+UID:72047e89ea7fa7f45dce1a81a6c14e91@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 531
 DTEND:20261130T123000Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 531
 DTSTART:20261130T110000Z
 STATUS:CONFIRMED
@@ -786,10 +403,10 @@ SUMMARY:Процессы и аппараты химической техноло
 UID:554d484e66f629a3d26184f791b12413@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Мельчаков М.А.\nМесто: корп. 1\, ауд. 433
 DTEND:20261124T123000Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 433
 DTSTART:20261124T110000Z
 STATUS:CONFIRMED
@@ -797,10 +414,10 @@ SUMMARY:Механика (Лабораторная работа)
 UID:f9ddf94494de596129b3a3179ef1ebae@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Михайлова И.Ю.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 509
 DTEND:20261207T083000Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 509
 DTSTART:20261207T070000Z
 STATUS:CONFIRMED
@@ -808,10 +425,10 @@ SUMMARY:Теоретическая электрохимия (Лаборатор�
 UID:ceb91425c1f785bd9a6ab2286a17445f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Михайлова И.Ю.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 509
 DTEND:20261207T101500Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 509
 DTSTART:20261207T084500Z
 STATUS:CONFIRMED
@@ -819,10 +436,10 @@ SUMMARY:Теоретическая электрохимия (Лаборатор�
 UID:05a7d8c50759c2da98b44d0ed2bdaac5@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Попова Н.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
 DTEND:20261123T155000Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 9\, ауд. 101
 DTSTART:20261123T142000Z
 STATUS:CONFIRMED
@@ -830,10 +447,54 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:c3798fcb5f4c25f47575a97b4c83daf6@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 236
+DTEND:20261211T172500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261211T155500Z
+STATUS:CONFIRMED
+SUMMARY:Экономика (Практическое занятие)
+UID:4421f9dfb370aaaf20d6418c8b4f2edb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Попова Н.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
+DTEND:20261214T155000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 9\, ауд. 101
+DTSTART:20261214T142000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:ff71eaabf3307082139fb890c5d0ccf6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 15\, ауд. 211
+DTEND:20261119T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 15\, ауд. 211
+DTSTART:20261119T070000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:a8f4fd5f50f31dbe91d6726dadc2bf86@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Михайлова И.Ю.\nМесто: корп. 1\, ауд. 514
+DTEND:20261208T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 514
+DTSTART:20261208T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая электрохимия (Лекция)
+UID:f3bc1f1dbdaef01202c919ccf35b230e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 15\, ауд. 211
 DTEND:20261217T083000Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 15\, ауд. 211
 DTSTART:20261217T070000Z
 STATUS:CONFIRMED
@@ -841,21 +502,108 @@ SUMMARY:История России (Лекция)
 UID:d626f5ba2630be5bc0fd69c7ba94f75f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Мельчаков М.А.\nМесто: корп. 1\, ауд. 435
-DTEND:20261111T123000Z
-LAST-MODIFIED:20261211T105205Z
-LOCATION:корп. 1\, ауд. 435
-DTSTART:20261111T110000Z
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 516
+DTEND:20261126T123000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 516
+DTSTART:20261126T110000Z
 STATUS:CONFIRMED
-SUMMARY:Механика (Лекция)
-UID:83c8d6aca8a802698e379d704af7555a@vyatsu.schedule
+SUMMARY:Процессы и аппараты химической технологии (Лекция)
+UID:2a3aaa7b50d2189dfd25fa86d55278a7@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 534
+DTEND:20261210T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 534
+DTSTART:20261210T070000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:a9b01c6ce056dd97f93e3a6fb3b18535@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 236
+DTEND:20261113T155000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261113T142000Z
+STATUS:CONFIRMED
+SUMMARY:Экономика (Практическое занятие)
+UID:fe77ae27e75d174f84c4e942c86736c0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Михайлова И.Ю.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 509
+DTEND:20261123T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 509
+DTSTART:20261123T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая электрохимия (Лабораторная работа)
+UID:8388b706b87b24b5dfbd21168d2f1e68@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 531
+DTEND:20261211T123000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261211T110000Z
+STATUS:CONFIRMED
+SUMMARY:Процессы и аппараты химической технологии (Практическое занятие)
+UID:3d50fb18c942379adfcb487288d7c556@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Михайлова И.Ю.\nМесто: корп. 1\, ауд. 531
+DTEND:20261201T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261201T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая электрохимия (Лекция)
+UID:5b812ee46e4c3c006743cd4d9958785e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Михайлова И.Ю.\nМесто: корп. 1\, ауд. 514
+DTEND:20261208T101500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 514
+DTSTART:20261208T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая электрохимия (Практическое занятие)
+UID:8bc2733fb4f18dc1d707d79c56f437df@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 530
+DTEND:20261117T101500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 530
+DTSTART:20261117T084500Z
+STATUS:CONFIRMED
+SUMMARY:Процессы и аппараты химической технологии (Практическое занятие)
+UID:0425892cc98cdb99eea2073e87d56740@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Камалов К.О.
+DTEND:20261127T141500Z
+LAST-MODIFIED:20261212T105932Z
+DTSTART:20261127T124500Z
+STATUS:CONFIRMED
+SUMMARY:Процессы и аппараты химической технологии (Лабораторная работа)
+UID:65e3212b271d49e0c51ed6ee5837c469@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мельчаков М.А.\nМесто: корп. 1\, ауд. 435
 DTEND:20261209T141500Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 435
 DTSTART:20261209T124500Z
 STATUS:CONFIRMED
@@ -863,14 +611,211 @@ SUMMARY:Механика (Практическое занятие)
 UID:8c350881fa3a364af681d338016d8707@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261211T105205Z
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Михайлова И.Ю.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 509
+DTEND:20261123T123000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 509
+DTSTART:20261123T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая электрохимия (Лабораторная работа)
+UID:aca4c85de1500b0ba346d0f4b1e217cc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 531
+DTEND:20261214T101500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261214T084500Z
+STATUS:CONFIRMED
+SUMMARY:Материаловедение (Лекция)
+UID:91aee241da437786ab68fc2a3b7eb0ae@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Мельчаков М.А.\nМесто: корп. 1\, ауд. 435
+DTEND:20261125T123000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 435
+DTSTART:20261125T110000Z
+STATUS:CONFIRMED
+SUMMARY:Механика (Лекция)
+UID:e68f674b9f9d9839e0a9332f0a66c03c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
 DTEND:20261216T101500Z
-LAST-MODIFIED:20261211T105205Z
+LAST-MODIFIED:20261212T105932Z
 LOCATION:корп. 1\, ауд. 502
 DTSTART:20261216T084500Z
 STATUS:CONFIRMED
 SUMMARY:Проектная деятельность в области нанесения металлов и их соединений (Лабораторная работа)
 UID:6037ca678a45c4df09d4cfbfa77e6fc6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 15\, ауд. 211
+DTEND:20261203T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 15\, ауд. 211
+DTSTART:20261203T070000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:8c3792f2febaf96aef396c6dd3f5b797@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 516
+DTEND:20261210T101500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 516
+DTSTART:20261210T084500Z
+STATUS:CONFIRMED
+SUMMARY:История России (Практическое занятие)
+UID:e36d0fa1e66bdf8bbd29c21e02c8ef18@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 516
+DTEND:20261215T123000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 516
+DTSTART:20261215T110000Z
+STATUS:CONFIRMED
+SUMMARY:Материаловедение (Практическое занятие)
+UID:ea1dba57924bc6f79a7499a5dfff73ee@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 534
+DTEND:20261210T065000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 534
+DTSTART:20261210T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:d5894f9f0f4905eb2b84c00af0613b1c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 15\, ауд. 211
+DTEND:20261203T065000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 15\, ауд. 211
+DTSTART:20261203T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:c4ab544d235c93240052d344c6249845@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Михайлова И.Ю.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 509
+DTEND:20261207T123000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 509
+DTSTART:20261207T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая электрохимия (Лабораторная работа)
+UID:a2a2ad1e4aa6e74afb790f67964708e1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Михайлова И.Ю.\nМесто: корп. 1\, ауд. 514
+DTEND:20261124T101500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 514
+DTSTART:20261124T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая электрохимия (Практическое занятие)
+UID:d67a9e3d18d555bba0622d23ba3f8dbd@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Чучкалов А.В.\nМесто: корп. 1\, ауд. 516
+DTEND:20261126T101500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 516
+DTSTART:20261126T084500Z
+STATUS:CONFIRMED
+SUMMARY:История России (Практическое занятие)
+UID:607b6c12ea1aff321e3d1da4dcb0df69@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Камалов К.О.\nМесто: корп. 1\, ауд. 531
+DTEND:20261116T123000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261116T110000Z
+STATUS:CONFIRMED
+SUMMARY:Процессы и аппараты химической технологии (Лекция)
+UID:35f288ee725fa407e74626df7aa0c1bc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
+DTEND:20261118T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 502
+DTSTART:20261118T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области нанесения металлов и их соединений (Лабораторная работа)
+UID:a13a0c3539e54018f71daae57cccb706@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
+DTEND:20261202T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 502
+DTSTART:20261202T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области нанесения металлов и их соединений (Лабораторная работа)
+UID:f37b9bc9a3fec1f6e6966320b30b15c6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Мельчаков М.А.\nМесто: корп. 1\, ауд. 433
+DTEND:20261124T141500Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 433
+DTSTART:20261124T124500Z
+STATUS:CONFIRMED
+SUMMARY:Механика (Лабораторная работа)
+UID:6870b2941f5241e24059f7b3ecb0db93@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Камалов К.О.
+DTEND:20261211T141500Z
+LAST-MODIFIED:20261212T105932Z
+DTSTART:20261211T124500Z
+STATUS:CONFIRMED
+SUMMARY:Процессы и аппараты химической технологии (Лабораторная работа)
+UID:8b561b225c917ff56159117710c2d244@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Девятерикова С.В.\nМесто: корп. 1\, ауд. 502
+DTEND:20261125T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 502
+DTSTART:20261125T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области нанесения металлов и их соединений (Лабораторная работа)
+UID:fd0bb476f836bbdd19ac43004b7d8b5b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261212T105932Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Михайлова И.Ю.\nМесто: корп. 1\, ауд. 531
+DTEND:20261215T083000Z
+LAST-MODIFIED:20261212T105932Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261215T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая электрохимия (Лекция)
+UID:74d413cc50b68ad1bc27de590e2b858a@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR
