@@ -7,48 +7,4 @@ X-WR-CALNAME:ВятГУ ПОДб-5707 (2 подгр.)
 X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-DTSTAMP:20261212T105930Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Широков Д.В.\nМесто: корп. 14\, ауд. 234
-DTEND:20261113T065000Z
-LAST-MODIFIED:20261212T105930Z
-LOCATION:корп. 14\, ауд. 234
-DTSTART:20261113T052000Z
-STATUS:CONFIRMED
-SUMMARY:Математическая логика и теория алгоритмов (Лекция)
-UID:9e587836c9db7010328a76570c66779b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261212T105930Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Чермных О.В.\nМесто: корп. 16\, ауд. 315
-DTEND:20261112T123000Z
-LAST-MODIFIED:20261212T105930Z
-LOCATION:корп. 16\, ауд. 315
-DTSTART:20261112T110000Z
-STATUS:CONFIRMED
-SUMMARY:Математическое моделирование и модели реальных процессов (Лабораторная работа)
-UID:683bf452d5b573cd0ba548ad78d6e70b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261212T105930Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Широков Д.В.\nМесто: корп. 14\, ауд. 234
-DTEND:20261113T083000Z
-LAST-MODIFIED:20261212T105930Z
-LOCATION:корп. 14\, ауд. 234
-DTSTART:20261113T070000Z
-STATUS:CONFIRMED
-SUMMARY:Математическая логика и теория алгоритмов (Практическое занятие)
-UID:bffb00fe61edac1cf5330657a5204b37@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261212T105930Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nМесто: корп. 16\, ауд. 302
-DTEND:20261112T141500Z
-LAST-MODIFIED:20261212T105930Z
-LOCATION:корп. 16\, ауд. 302
-DTSTART:20261112T124500Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура компьютерных сетей (Лабораторная работа)
-UID:c0b2c7bc1df96e45cd34d3e7941f7c3e@vyatsu.schedule
-END:VEVENT
 END:VCALENDAR

@@ -7,15 +7,4 @@ X-WR-CALNAME:ВятГУ ПОДб-5705 (1 подгр.)
 X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-DTSTAMP:20261212T105930Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Черемисинова Р.А.\nМесто: корп. 15\, ауд. 210
-DTEND:20261112T123000Z
-LAST-MODIFIED:20261212T105930Z
-LOCATION:корп. 15\, ауд. 210
-DTSTART:20261112T110000Z
-STATUS:CONFIRMED
-SUMMARY:Методы исследовательской и проектной деятельности (Практическое занятие)
-UID:1c7696a54d1fa4237d9000601a7c45b2@vyatsu.schedule
-END:VEVENT
 END:VCALENDAR
