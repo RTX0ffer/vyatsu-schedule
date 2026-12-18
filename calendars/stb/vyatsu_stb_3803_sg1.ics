@@ -8,329 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шишкин В.М.\nМесто: корп. 6\, ауд. 306
-DTEND:20261210T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 306
-DTSTART:20261210T124500Z
-STATUS:CONFIRMED
-SUMMARY:Строительная механика с основами теории упругости (Практическое занятие)
-UID:be72b4cedbb516a42a9d589e3b21f89a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261201T065000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261201T052000Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:9143b9d16accf037653027ed6a0b7a70@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 204
-DTEND:20261209T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261209T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектирование строительных конструкций с автоматизацией строительного проектирования (Лекция)
-UID:07f7f6c72c60982a337771eedb992628@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бузиков Ш.В.\nМесто: корп. 6\, ауд. 405
-DTEND:20261217T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 405
-DTSTART:20261217T124500Z
-STATUS:CONFIRMED
-SUMMARY:Технология строительного производства (Практическое занятие)
-UID:4a12eb752e7f72862ac94c5c7ebb5b20@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Никулин А.В.\nМесто: корп. 6\, ауд. 301
-DTEND:20261210T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 301
-DTSTART:20261210T110000Z
-STATUS:CONFIRMED
-SUMMARY:Механика грунтов (Практическое занятие)
-UID:99e8ea4efa60f8f698dc969a50ef2929@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 305
-DTEND:20261202T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261202T084500Z
-STATUS:CONFIRMED
-SUMMARY:Сметное дело и ценообразование в строительстве (Лабораторная работа)
-UID:d64340d71e1e247efb62fa1ab0711284@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 305
-DTEND:20261216T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261216T084500Z
-STATUS:CONFIRMED
-SUMMARY:Сметное дело и ценообразование в строительстве (Лабораторная работа)
-UID:a98fbcee0e3bb27fd6d25e222525e4a5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 403
-DTEND:20261212T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 403
-DTSTART:20261212T084500Z
-STATUS:CONFIRMED
-SUMMARY:Проектирование строительных конструкций с автоматизацией строительного проектирования (Лабораторная работа)
-UID:d91ae8679f3a61d5612d8851317feeb2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 403
-DTEND:20261128T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 403
-DTSTART:20261128T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектирование строительных конструкций с автоматизацией строительного проектирования (Лабораторная работа)
-UID:0f141f497adf5aa3ebda1a3539e25cb0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261124T065000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261124T052000Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:f755f4ffabafa7f64f438ff7ac7f2c72@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
-DTEND:20261207T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 9\, ауд. 116
-DTSTART:20261207T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:02119e5ad3feeb8f106a282a6b2de421@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зыкин А.А.\nМесто: корп. 6\, ауд. 405
-DTEND:20261207T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 405
-DTSTART:20261207T124500Z
-STATUS:CONFIRMED
-SUMMARY:Инженерные системы зданий и сооружений (Лабораторная работа)
-UID:f5d37102f86722df2b4458142e852133@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261208T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261208T124500Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:2b0765f2335b62f8c5d234fbc03ead7b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261117T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261117T110000Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:4cf88773b1a99a58b0bc3da0a3d8cf01@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 334
-DTEND:20261204T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 1\, ауд. 334
-DTSTART:20261204T070000Z
-STATUS:CONFIRMED
-SUMMARY:Сопротивление материалов (Практическое занятие)
-UID:c6079db777a6ed183f2744c32a5fc0da@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бузиков Ш.В.\nМесто: корп. 6\, ауд. 405
-DTEND:20261203T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 405
-DTSTART:20261203T124500Z
-STATUS:CONFIRMED
-SUMMARY:Технология строительного производства (Практическое занятие)
-UID:b5aba9d1adcee9377101b53865ae981a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бузиков Ш.В.\nМесто: корп. 6\, ауд. 306
-DTEND:20261130T155000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 306
-DTSTART:20261130T142000Z
-STATUS:CONFIRMED
-SUMMARY:Технология строительного производства (Практическое занятие)
-UID:fe558fe3858c2bced2d1df09365fdecb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Зыкин А.А.\nМесто: корп. 1\, ауд. 242
-DTEND:20261211T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261211T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерные системы зданий и сооружений (Лекция)
-UID:47e8f9f6ded5adadb0ba7b2e3528ff7e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 204
-DTEND:20261125T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261125T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектирование строительных конструкций с автоматизацией строительного проектирования (Лекция)
-UID:65db2090d738b1456bca1d85893710da@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 305
-DTEND:20261118T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261118T070000Z
-STATUS:CONFIRMED
-SUMMARY:Сметное дело и ценообразование в строительстве (Лабораторная работа)
-UID:d626d69f40acd3394cf5dc5d3708aa63@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 305
-DTEND:20261202T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261202T070000Z
-STATUS:CONFIRMED
-SUMMARY:Сметное дело и ценообразование в строительстве (Лабораторная работа)
-UID:e787949f5fa2f9b6a8d4a113b567c37c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Никулин А.В.\nМесто: корп. 6\, ауд. 204
-DTEND:20261217T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261217T110000Z
-STATUS:CONFIRMED
-SUMMARY:Механика грунтов (Лекция)
-UID:fbd9dd4ad91f99816603b791dec33eb6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261208T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261208T110000Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:66dd3b5a70fefd5f0c1263771a4eb758@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Бузиков Ш.В.\nМесто: корп. 6\, ауд. 210
-DTEND:20261214T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 210
-DTSTART:20261214T124500Z
-STATUS:CONFIRMED
-SUMMARY:Технология строительного производства (Лекция)
-UID:77cab1aa39901ae697ef6bbae62056c8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 334
-DTEND:20261218T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 1\, ауд. 334
-DTSTART:20261218T070000Z
-STATUS:CONFIRMED
-SUMMARY:Сопротивление материалов (Практическое занятие)
-UID:3d5380860460d50d3d218cc3dad83a74@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Зыкин А.А.\nМесто: корп. 1\, ауд. 242
-DTEND:20261127T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261127T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерные системы зданий и сооружений (Лекция)
-UID:7795a8bd8046c9c8e97790f062e8527c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261201T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261201T084500Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:72b9c13fcad4d0572c966dc1345040e9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Никулин А.В.\nМесто: корп. 6\, ауд. 301
-DTEND:20261126T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 301
-DTSTART:20261126T110000Z
-STATUS:CONFIRMED
-SUMMARY:Механика грунтов (Практическое занятие)
-UID:8c89a027ebe48a5d71a4398a07c0b2fb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 305
-DTEND:20261216T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261216T070000Z
-STATUS:CONFIRMED
-SUMMARY:Сметное дело и ценообразование в строительстве (Лабораторная работа)
-UID:6ce24dc21827106d0c8c299c4cb6cf80@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
+DTSTAMP:20261218T002453Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шишкин В.М.\nМесто: корп. 6\, ауд. 306
 DTEND:20261126T141500Z
-LAST-MODIFIED:20261217T014631Z
+LAST-MODIFIED:20261218T002453Z
 LOCATION:корп. 6\, ауд. 306
 DTSTART:20261126T124500Z
 STATUS:CONFIRMED
@@ -338,197 +19,10 @@ SUMMARY:Строительная механика с основами теори
 UID:3b07a68b4b67c1a357788b83ed8cdcf5@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 403
-DTEND:20261125T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 403
-DTSTART:20261125T110000Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура промышленных зданий (Практическое занятие)
-UID:6b6974ba90604ddaf28de99b5c76441a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зыкин А.А.\nМесто: корп. 6\, ауд. 405
-DTEND:20261207T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 405
-DTSTART:20261207T110000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерные системы зданий и сооружений (Практическое занятие)
-UID:50e2446f5ad297e8290b332ad7148c0a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Шишкин В.М.\nМесто: корп. 6\, ауд. 210
-DTEND:20261214T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 210
-DTSTART:20261214T110000Z
-STATUS:CONFIRMED
-SUMMARY:Строительная механика с основами теории упругости (Лекция)
-UID:e218fe7e83ca4ee7337568275289afc5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 334
-DTEND:20261120T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 1\, ауд. 334
-DTSTART:20261120T084500Z
-STATUS:CONFIRMED
-SUMMARY:Сопротивление материалов (Практическое занятие)
-UID:e1abe6841925addc4cf26b86947cba2c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261117T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261117T084500Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:15da0e3b5fc1755bda6b9fbda40e48b9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Елькина Л.В.\nМесто: корп. 6\, ауд. 204
-DTEND:20261209T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261209T084500Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура промышленных зданий (Лекция)
-UID:204d77bdbbafc1568783f6daa7a82ee6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 305
-DTEND:20261118T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261118T084500Z
-STATUS:CONFIRMED
-SUMMARY:Сметное дело и ценообразование в строительстве (Лабораторная работа)
-UID:fab349e7ade828dfaaaa3a0f7b3d5bfa@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 403
-DTEND:20261212T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 403
-DTSTART:20261212T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектирование строительных конструкций с автоматизацией строительного проектирования (Лабораторная работа)
-UID:f760ba170abfb230e60d67826b833e1f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 403
-DTEND:20261125T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 403
-DTSTART:20261125T124500Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура промышленных зданий (Практическое занятие)
-UID:87fd75a1abdb980da7f619be96165b74@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 403
-DTEND:20261128T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 403
-DTSTART:20261128T084500Z
-STATUS:CONFIRMED
-SUMMARY:Проектирование строительных конструкций с автоматизацией строительного проектирования (Лабораторная работа)
-UID:64a14e71cf55164a880b456957e83609@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261124T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261124T084500Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:819ac976ba852a425f446798509272d1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Никулин А.В.\nМесто: корп. 6\, ауд. 204
-DTEND:20261119T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261119T110000Z
-STATUS:CONFIRMED
-SUMMARY:Механика грунтов (Лекция)
-UID:ebcfca614d65f0123c6f28b144c636ca@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261124T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261124T124500Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:bfadca8809c21c5e1f897dd2b4e84a8b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261117T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261117T124500Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:fd77457e574364d1961cae1cffa667c9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Елькина Л.В.\nМесто: корп. 6\, ауд. 204
-DTEND:20261125T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261125T084500Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура промышленных зданий (Лекция)
-UID:1a99b1c07f3ea6c124c72f751795ac17@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 403
-DTEND:20261209T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 403
-DTSTART:20261209T124500Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура промышленных зданий (Практическое занятие)
-UID:937069c01944a988d030d647d64dd6a8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261201T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261201T124500Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:9ff484e616b92d7054cdf487fbe94587@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
+DTSTAMP:20261218T002453Z
 DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
 DTEND:20261201T123000Z
-LAST-MODIFIED:20261217T014631Z
+LAST-MODIFIED:20261218T002453Z
 LOCATION:корп. 6\, ауд. 305
 DTSTART:20261201T110000Z
 STATUS:CONFIRMED
@@ -536,208 +30,10 @@ SUMMARY:Учебная практика №1\, ознакомительная п
 UID:a6f3c138d4b0c4be67893f3dea3811af@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зыкин А.А.\nМесто: корп. 6\, ауд. 405
-DTEND:20261123T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 405
-DTSTART:20261123T124500Z
-STATUS:CONFIRMED
-SUMMARY:Инженерные системы зданий и сооружений (Лабораторная работа)
-UID:eca2356ef912704211bca160082aa844@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
-DTEND:20261123T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 9\, ауд. 116
-DTSTART:20261123T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:3382c36925e27b7c549666ea51b8298b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 334
-DTEND:20261218T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 1\, ауд. 334
-DTSTART:20261218T084500Z
-STATUS:CONFIRMED
-SUMMARY:Сопротивление материалов (Практическое занятие)
-UID:a4c6facbde5e2da62bfb68c4bb2e00d2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261208T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261208T070000Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:f0a3f780ba8fccdd53c49a36dd867893@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Пахарева И.В.\nМесто: корп. 6\, ауд. 403
-DTEND:20261211T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 403
-DTSTART:20261211T124500Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Практическое занятие)
-UID:8db35a4c75d77789e320f9087420971e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 242
-DTEND:20261127T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261127T084500Z
-STATUS:CONFIRMED
-SUMMARY:Сопротивление материалов (Лекция)
-UID:f4b7773f0819d0996c29d02476f51019@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 204
-DTEND:20261126T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261126T084500Z
-STATUS:CONFIRMED
-SUMMARY:Сметное дело и ценообразование в строительстве (Лекция)
-UID:105f3d1b686d7bcd98c76b6c6c7979e8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Пахарева И.В.\nМесто: корп. 6\, ауд. 403
-DTEND:20261211T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 403
-DTSTART:20261211T110000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Практическое занятие)
-UID:007bba58ffe98ae63d04a4cc5e69895f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261208T065000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261208T052000Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:2a11a8ced317aa784f042e20c9f9241c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
-DTEND:20261214T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 9\, ауд. 116
-DTSTART:20261214T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:e7776e2e531da8203975df26b74ebe7c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 242
-DTEND:20261211T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261211T084500Z
-STATUS:CONFIRMED
-SUMMARY:Сопротивление материалов (Лекция)
-UID:1ca24afc3495dc555677db10e79ef69b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 403
-DTEND:20261209T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 403
-DTSTART:20261209T110000Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура промышленных зданий (Практическое занятие)
-UID:41ff617a63ecc44d4a2ac16b707e70b0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261124T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261124T110000Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:69dfe52c21d65c297a39e23a7d9c0426@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261124T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261124T070000Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:3716cba968e01298e5705470f839fc3a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Пахарева И.В.\nМесто: корп. 6\, ауд. 403
-DTEND:20261127T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 403
-DTSTART:20261127T124500Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Практическое занятие)
-UID:2429d6b5d058c912e398b9c24918cf20@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зыкин А.А.\nМесто: корп. 6\, ауд. 405
-DTEND:20261123T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 405
-DTSTART:20261123T110000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерные системы зданий и сооружений (Практическое занятие)
-UID:ab9d2e0c23ea42999cea4030bf7bee15@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бузиков Ш.В.\nМесто: корп. 6\, ауд. 405
-DTEND:20261119T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 405
-DTSTART:20261119T124500Z
-STATUS:CONFIRMED
-SUMMARY:Технология строительного производства (Практическое занятие)
-UID:987dbeaaa547d74f5bb47f5191bb2228@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 334
-DTEND:20261204T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 1\, ауд. 334
-DTSTART:20261204T084500Z
-STATUS:CONFIRMED
-SUMMARY:Сопротивление материалов (Практическое занятие)
-UID:fc56b7239104388377cb167872bdd092@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
+DTSTAMP:20261218T002453Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 334
 DTEND:20261120T083000Z
-LAST-MODIFIED:20261217T014631Z
+LAST-MODIFIED:20261218T002453Z
 LOCATION:корп. 1\, ауд. 334
 DTSTART:20261120T070000Z
 STATUS:CONFIRMED
@@ -745,10 +41,241 @@ SUMMARY:Сопротивление материалов (Практическо�
 UID:614ad935648ecc1a621ffe251e145e12@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шишкин В.М.\nМесто: корп. 6\, ауд. 306
+DTEND:20261210T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 306
+DTSTART:20261210T124500Z
+STATUS:CONFIRMED
+SUMMARY:Строительная механика с основами теории упругости (Практическое занятие)
+UID:be72b4cedbb516a42a9d589e3b21f89a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261201T065000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261201T052000Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:9143b9d16accf037653027ed6a0b7a70@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 204
+DTEND:20261209T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261209T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектирование строительных конструкций с автоматизацией строительного проектирования (Лекция)
+UID:07f7f6c72c60982a337771eedb992628@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бузиков Ш.В.\nМесто: корп. 6\, ауд. 405
+DTEND:20261217T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 405
+DTSTART:20261217T124500Z
+STATUS:CONFIRMED
+SUMMARY:Технология строительного производства (Практическое занятие)
+UID:4a12eb752e7f72862ac94c5c7ebb5b20@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зыкин А.А.\nМесто: корп. 6\, ауд. 405
+DTEND:20261123T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 405
+DTSTART:20261123T124500Z
+STATUS:CONFIRMED
+SUMMARY:Инженерные системы зданий и сооружений (Лабораторная работа)
+UID:eca2356ef912704211bca160082aa844@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Никулин А.В.\nМесто: корп. 6\, ауд. 301
+DTEND:20261210T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 301
+DTSTART:20261210T110000Z
+STATUS:CONFIRMED
+SUMMARY:Механика грунтов (Практическое занятие)
+UID:99e8ea4efa60f8f698dc969a50ef2929@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 305
+DTEND:20261202T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261202T084500Z
+STATUS:CONFIRMED
+SUMMARY:Сметное дело и ценообразование в строительстве (Лабораторная работа)
+UID:d64340d71e1e247efb62fa1ab0711284@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 305
+DTEND:20261216T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261216T084500Z
+STATUS:CONFIRMED
+SUMMARY:Сметное дело и ценообразование в строительстве (Лабораторная работа)
+UID:a98fbcee0e3bb27fd6d25e222525e4a5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
+DTEND:20261123T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 9\, ауд. 116
+DTSTART:20261123T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:3382c36925e27b7c549666ea51b8298b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 403
+DTEND:20261212T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 403
+DTSTART:20261212T084500Z
+STATUS:CONFIRMED
+SUMMARY:Проектирование строительных конструкций с автоматизацией строительного проектирования (Лабораторная работа)
+UID:d91ae8679f3a61d5612d8851317feeb2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 403
+DTEND:20261125T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 403
+DTSTART:20261125T110000Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура промышленных зданий (Практическое занятие)
+UID:6b6974ba90604ddaf28de99b5c76441a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 403
+DTEND:20261128T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 403
+DTSTART:20261128T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектирование строительных конструкций с автоматизацией строительного проектирования (Лабораторная работа)
+UID:0f141f497adf5aa3ebda1a3539e25cb0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 334
+DTEND:20261218T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 1\, ауд. 334
+DTSTART:20261218T084500Z
+STATUS:CONFIRMED
+SUMMARY:Сопротивление материалов (Практическое занятие)
+UID:a4c6facbde5e2da62bfb68c4bb2e00d2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261124T065000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261124T052000Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:f755f4ffabafa7f64f438ff7ac7f2c72@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
+DTEND:20261207T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 9\, ауд. 116
+DTSTART:20261207T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:02119e5ad3feeb8f106a282a6b2de421@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 334
+DTEND:20261120T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 1\, ауд. 334
+DTSTART:20261120T084500Z
+STATUS:CONFIRMED
+SUMMARY:Сопротивление материалов (Практическое занятие)
+UID:e1abe6841925addc4cf26b86947cba2c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зыкин А.А.\nМесто: корп. 6\, ауд. 405
+DTEND:20261207T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 405
+DTSTART:20261207T110000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерные системы зданий и сооружений (Практическое занятие)
+UID:50e2446f5ad297e8290b332ad7148c0a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зыкин А.А.\nМесто: корп. 6\, ауд. 405
+DTEND:20261207T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 405
+DTSTART:20261207T124500Z
+STATUS:CONFIRMED
+SUMMARY:Инженерные системы зданий и сооружений (Лабораторная работа)
+UID:f5d37102f86722df2b4458142e852133@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261208T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261208T070000Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:f0a3f780ba8fccdd53c49a36dd867893@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261208T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261208T124500Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:2b0765f2335b62f8c5d234fbc03ead7b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Шишкин В.М.\nМесто: корп. 6\, ауд. 210
+DTEND:20261214T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 210
+DTSTART:20261214T110000Z
+STATUS:CONFIRMED
+SUMMARY:Строительная механика с основами теории упругости (Лекция)
+UID:e218fe7e83ca4ee7337568275289afc5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бузиков Ш.В.\nМесто: корп. 6\, ауд. 306
 DTEND:20261214T155000Z
-LAST-MODIFIED:20261217T014631Z
+LAST-MODIFIED:20261218T002453Z
 LOCATION:корп. 6\, ауд. 306
 DTSTART:20261214T142000Z
 STATUS:CONFIRMED
@@ -756,10 +283,65 @@ SUMMARY:Технология строительного производства
 UID:6de64e95a2938300ba949c08891c5abd@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Елькина Л.В.\nМесто: корп. 6\, ауд. 204
+DTEND:20261209T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261209T084500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура промышленных зданий (Лекция)
+UID:204d77bdbbafc1568783f6daa7a82ee6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Пахарева И.В.\nМесто: корп. 6\, ауд. 403
+DTEND:20261211T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 403
+DTSTART:20261211T124500Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:8db35a4c75d77789e320f9087420971e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 242
+DTEND:20261127T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 1\, ауд. 242
+DTSTART:20261127T084500Z
+STATUS:CONFIRMED
+SUMMARY:Сопротивление материалов (Лекция)
+UID:f4b7773f0819d0996c29d02476f51019@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 334
+DTEND:20261204T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 1\, ауд. 334
+DTSTART:20261204T070000Z
+STATUS:CONFIRMED
+SUMMARY:Сопротивление материалов (Практическое занятие)
+UID:c6079db777a6ed183f2744c32a5fc0da@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 305
+DTEND:20261216T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261216T070000Z
+STATUS:CONFIRMED
+SUMMARY:Сметное дело и ценообразование в строительстве (Лабораторная работа)
+UID:6ce24dc21827106d0c8c299c4cb6cf80@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 204
 DTEND:20261210T101500Z
-LAST-MODIFIED:20261217T014631Z
+LAST-MODIFIED:20261218T002453Z
 LOCATION:корп. 6\, ауд. 204
 DTSTART:20261210T084500Z
 STATUS:CONFIRMED
@@ -767,87 +349,32 @@ SUMMARY:Сметное дело и ценообразование в строи�
 UID:3f92674dbea3bbc44e0afa11bb057bad@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261117T065000Z
-LAST-MODIFIED:20261217T014631Z
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 305
+DTEND:20261118T101500Z
+LAST-MODIFIED:20261218T002453Z
 LOCATION:корп. 6\, ауд. 305
-DTSTART:20261117T052000Z
+DTSTART:20261118T084500Z
 STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:8231ff96c4bb5aaab08f25da28f8b0dd@vyatsu.schedule
+SUMMARY:Сметное дело и ценообразование в строительстве (Лабораторная работа)
+UID:fab349e7ade828dfaaaa3a0f7b3d5bfa@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261208T101500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261208T084500Z
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 204
+DTEND:20261126T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261126T084500Z
 STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:53f20b5f73d889d673d0010dac7c8635@vyatsu.schedule
+SUMMARY:Сметное дело и ценообразование в строительстве (Лекция)
+UID:105f3d1b686d7bcd98c76b6c6c7979e8@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Пахарева И.В.\nМесто: корп. 6\, ауд. 403
-DTEND:20261127T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 403
-DTSTART:20261127T110000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Практическое занятие)
-UID:29e33fc42912f66413904864576415e5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261117T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261117T070000Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:949f4c39b6d79b3c74480b28afc8615f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Шишкин В.М.\nМесто: корп. 6\, ауд. 210
-DTEND:20261130T123000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 210
-DTSTART:20261130T110000Z
-STATUS:CONFIRMED
-SUMMARY:Строительная механика с основами теории упругости (Лекция)
-UID:ef88f31574472fecd998bdd51153f535@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Бузиков Ш.В.\nМесто: корп. 6\, ауд. 210
-DTEND:20261130T141500Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 210
-DTSTART:20261130T124500Z
-STATUS:CONFIRMED
-SUMMARY:Технология строительного производства (Лекция)
-UID:8c3e47bd49df86f5673e6a1e8a0983dd@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
-DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
-DTEND:20261201T083000Z
-LAST-MODIFIED:20261217T014631Z
-LOCATION:корп. 6\, ауд. 305
-DTSTART:20261201T070000Z
-STATUS:CONFIRMED
-SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
-UID:5dc0ca0d69ac7e5363893c084d9d2323@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
+DTSTAMP:20261218T002453Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
 DTEND:20261130T101500Z
-LAST-MODIFIED:20261217T014631Z
+LAST-MODIFIED:20261218T002453Z
 LOCATION:корп. 9\, ауд. 116
 DTSTART:20261130T084500Z
 STATUS:CONFIRMED
@@ -855,10 +382,428 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:650c686730686675208793600775ab58@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014631Z
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261208T065000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261208T052000Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:2a11a8ced317aa784f042e20c9f9241c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бузиков Ш.В.\nМесто: корп. 6\, ауд. 405
+DTEND:20261203T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 405
+DTSTART:20261203T124500Z
+STATUS:CONFIRMED
+SUMMARY:Технология строительного производства (Практическое занятие)
+UID:b5aba9d1adcee9377101b53865ae981a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Пахарева И.В.\nМесто: корп. 6\, ауд. 403
+DTEND:20261211T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 403
+DTSTART:20261211T110000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:007bba58ffe98ae63d04a4cc5e69895f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 403
+DTEND:20261212T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 403
+DTSTART:20261212T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектирование строительных конструкций с автоматизацией строительного проектирования (Лабораторная работа)
+UID:f760ba170abfb230e60d67826b833e1f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 403
+DTEND:20261125T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 403
+DTSTART:20261125T124500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура промышленных зданий (Практическое занятие)
+UID:87fd75a1abdb980da7f619be96165b74@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261208T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261208T084500Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:53f20b5f73d889d673d0010dac7c8635@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 242
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 1\, ауд. 242
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Сопротивление материалов (Лекция)
+UID:1ca24afc3495dc555677db10e79ef69b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
+DTEND:20261214T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 9\, ауд. 116
+DTSTART:20261214T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:e7776e2e531da8203975df26b74ebe7c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бузиков Ш.В.\nМесто: корп. 6\, ауд. 306
+DTEND:20261130T155000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 306
+DTSTART:20261130T142000Z
+STATUS:CONFIRMED
+SUMMARY:Технология строительного производства (Практическое занятие)
+UID:fe558fe3858c2bced2d1df09365fdecb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Зыкин А.А.\nМесто: корп. 1\, ауд. 242
+DTEND:20261211T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 1\, ауд. 242
+DTSTART:20261211T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерные системы зданий и сооружений (Лекция)
+UID:47e8f9f6ded5adadb0ba7b2e3528ff7e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 403
+DTEND:20261128T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 403
+DTSTART:20261128T084500Z
+STATUS:CONFIRMED
+SUMMARY:Проектирование строительных конструкций с автоматизацией строительного проектирования (Лабораторная работа)
+UID:64a14e71cf55164a880b456957e83609@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261124T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261124T084500Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:819ac976ba852a425f446798509272d1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 204
+DTEND:20261125T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261125T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектирование строительных конструкций с автоматизацией строительного проектирования (Лекция)
+UID:65db2090d738b1456bca1d85893710da@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Пахарева И.В.\nМесто: корп. 6\, ауд. 403
+DTEND:20261127T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 403
+DTSTART:20261127T110000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:29e33fc42912f66413904864576415e5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261124T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261124T110000Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:69dfe52c21d65c297a39e23a7d9c0426@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 403
+DTEND:20261209T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 403
+DTSTART:20261209T110000Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура промышленных зданий (Практическое занятие)
+UID:41ff617a63ecc44d4a2ac16b707e70b0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Шишкин В.М.\nМесто: корп. 6\, ауд. 210
+DTEND:20261130T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 210
+DTSTART:20261130T110000Z
+STATUS:CONFIRMED
+SUMMARY:Строительная механика с основами теории упругости (Лекция)
+UID:ef88f31574472fecd998bdd51153f535@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 305
+DTEND:20261118T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261118T070000Z
+STATUS:CONFIRMED
+SUMMARY:Сметное дело и ценообразование в строительстве (Лабораторная работа)
+UID:d626d69f40acd3394cf5dc5d3708aa63@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Никулин А.В.\nМесто: корп. 6\, ауд. 204
+DTEND:20261119T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261119T110000Z
+STATUS:CONFIRMED
+SUMMARY:Механика грунтов (Лекция)
+UID:ebcfca614d65f0123c6f28b144c636ca@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Седых Т.П.\nМесто: корп. 6\, ауд. 305
+DTEND:20261202T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261202T070000Z
+STATUS:CONFIRMED
+SUMMARY:Сметное дело и ценообразование в строительстве (Лабораторная работа)
+UID:e787949f5fa2f9b6a8d4a113b567c37c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261124T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261124T124500Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:bfadca8809c21c5e1f897dd2b4e84a8b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Никулин А.В.\nМесто: корп. 6\, ауд. 204
+DTEND:20261217T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261217T110000Z
+STATUS:CONFIRMED
+SUMMARY:Механика грунтов (Лекция)
+UID:fbd9dd4ad91f99816603b791dec33eb6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261208T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261208T110000Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:66dd3b5a70fefd5f0c1263771a4eb758@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Бузиков Ш.В.\nМесто: корп. 6\, ауд. 210
+DTEND:20261214T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 210
+DTSTART:20261214T124500Z
+STATUS:CONFIRMED
+SUMMARY:Технология строительного производства (Лекция)
+UID:77cab1aa39901ae697ef6bbae62056c8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 334
+DTEND:20261218T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 1\, ауд. 334
+DTSTART:20261218T070000Z
+STATUS:CONFIRMED
+SUMMARY:Сопротивление материалов (Практическое занятие)
+UID:3d5380860460d50d3d218cc3dad83a74@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Зыкин А.А.\nМесто: корп. 1\, ауд. 242
+DTEND:20261127T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 1\, ауд. 242
+DTSTART:20261127T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерные системы зданий и сооружений (Лекция)
+UID:7795a8bd8046c9c8e97790f062e8527c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261201T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261201T084500Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:72b9c13fcad4d0572c966dc1345040e9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Елькина Л.В.\nМесто: корп. 6\, ауд. 204
+DTEND:20261125T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261125T084500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура промышленных зданий (Лекция)
+UID:1a99b1c07f3ea6c124c72f751795ac17@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261124T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261124T070000Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:3716cba968e01298e5705470f839fc3a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 403
+DTEND:20261209T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 403
+DTSTART:20261209T124500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура промышленных зданий (Практическое занятие)
+UID:937069c01944a988d030d647d64dd6a8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Бузиков Ш.В.\nМесто: корп. 6\, ауд. 210
+DTEND:20261130T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 210
+DTSTART:20261130T124500Z
+STATUS:CONFIRMED
+SUMMARY:Технология строительного производства (Лекция)
+UID:8c3e47bd49df86f5673e6a1e8a0983dd@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261201T083000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261201T070000Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:5dc0ca0d69ac7e5363893c084d9d2323@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Пахарева И.В.\nМесто: корп. 6\, ауд. 403
+DTEND:20261127T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 403
+DTSTART:20261127T124500Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:2429d6b5d058c912e398b9c24918cf20@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Никулин А.В.\nМесто: корп. 6\, ауд. 301
+DTEND:20261126T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 301
+DTSTART:20261126T110000Z
+STATUS:CONFIRMED
+SUMMARY:Механика грунтов (Практическое занятие)
+UID:8c89a027ebe48a5d71a4398a07c0b2fb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практика\nМесто: корп. 6\, ауд. 305
+DTEND:20261201T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 305
+DTSTART:20261201T124500Z
+STATUS:CONFIRMED
+SUMMARY:Учебная практика №1\, ознакомительная практика (Практика)
+UID:9ff484e616b92d7054cdf487fbe94587@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зыкин А.А.\nМесто: корп. 6\, ауд. 405
+DTEND:20261123T123000Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 405
+DTSTART:20261123T110000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерные системы зданий и сооружений (Практическое занятие)
+UID:ab9d2e0c23ea42999cea4030bf7bee15@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Бузиков Ш.В.\nМесто: корп. 6\, ауд. 405
+DTEND:20261119T141500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 6\, ауд. 405
+DTSTART:20261119T124500Z
+STATUS:CONFIRMED
+SUMMARY:Технология строительного производства (Практическое занятие)
+UID:987dbeaaa547d74f5bb47f5191bb2228@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Одегов В.А.\nМесто: корп. 1\, ауд. 334
+DTEND:20261204T101500Z
+LAST-MODIFIED:20261218T002453Z
+LOCATION:корп. 1\, ауд. 334
+DTSTART:20261204T084500Z
+STATUS:CONFIRMED
+SUMMARY:Сопротивление материалов (Практическое занятие)
+UID:fc56b7239104388377cb167872bdd092@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002453Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Никулин А.В.\nМесто: корп. 6\, ауд. 204
 DTEND:20261203T123000Z
-LAST-MODIFIED:20261217T014631Z
+LAST-MODIFIED:20261218T002453Z
 LOCATION:корп. 6\, ауд. 204
 DTSTART:20261203T110000Z
 STATUS:CONFIRMED

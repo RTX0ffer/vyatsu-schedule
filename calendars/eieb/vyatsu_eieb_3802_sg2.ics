@@ -8,175 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Басманов В.Г.\nМесто: корп. 8\, ауд. 604
-DTEND:20261208T123000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 604
-DTSTART:20261208T110000Z
-STATUS:CONFIRMED
-SUMMARY:Техника высоких напряжений (Лекция)
-UID:79d8a9599a550954ee2dd5b22fb82fb1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 603
-DTEND:20261211T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261211T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Лекция)
-UID:cb167a6a2e2c7ce1d58a111b4afca5e8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ожегов А.Н.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 306
-DTEND:20261204T141500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 306
-DTSTART:20261204T124500Z
-STATUS:CONFIRMED
-SUMMARY:Приемники и потребители электрической энергии (Лабораторная работа)
-UID:b27b25f4811bf6cf38e5d657666454e1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 507
-DTEND:20261127T141500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 507
-DTSTART:20261127T124500Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
-UID:b461f0436344b6cef388fa170c6f66b3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 115
-DTEND:20261208T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 9\, ауд. 115
-DTSTART:20261208T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:7debc73219e4d8cc2907374251fe0884@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 507
-DTEND:20261211T141500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 507
-DTSTART:20261211T124500Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
-UID:c8815d9c26c40f0c50565507b33aabbb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Малышева Н.М.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 303
-DTEND:20261130T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 303
-DTSTART:20261130T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лабораторная работа)
-UID:1acb4a488923eadfee2f0c4d9dca77d5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кривошеин И.Л.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 411
-DTEND:20261120T083000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 1\, ауд. 411
-DTSTART:20261120T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника (Лабораторная работа)
-UID:8ecca40cee43bf21b3d8b687a5c3e083@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 115
-DTEND:20261215T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 9\, ауд. 115
-DTSTART:20261215T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:e5b036d22aa0d02b957ab90bc4a5b55c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 603
-DTEND:20261201T155000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261201T142000Z
-STATUS:CONFIRMED
-SUMMARY:Приемники и потребители электрической энергии (Лекция)
-UID:4313ebb44e3eb1d24119ab7a536c883c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 607
-DTEND:20261123T065000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 607
-DTSTART:20261123T052000Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
-UID:007c38d809181843391e6c7c2ad2538b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 501
-DTEND:20261123T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 501
-DTSTART:20261123T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Лекция)
-UID:cde0b9760b9efe639d66c416cdb19ed2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Малышева Н.М.\nМесто: корп. 8\, ауд. 603
-DTEND:20261208T141500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261208T124500Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лекция)
-UID:c26772eedb61c0d6bcf551f65c4531f7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 603
-DTEND:20261217T123000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261217T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Лекция)
-UID:e4889ce07acedbffd677f19041319cc2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Глазырин М.А.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 401
-DTEND:20261130T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 401
-DTSTART:20261130T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Лабораторная работа)
-UID:fdaf3871ce5e5008f83be3833242953c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 533
 DTEND:20261204T123000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 1\, ауд. 533
 DTSTART:20261204T110000Z
 STATUS:CONFIRMED
@@ -184,417 +19,10 @@ SUMMARY:Безопасность жизнедеятельности (Лабор�
 UID:ef562e68caed1278deaff27efe0e3162@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Басманов В.Г.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 103
-DTEND:20261130T141500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 103
-DTSTART:20261130T124500Z
-STATUS:CONFIRMED
-SUMMARY:Техника высоких напряжений (Лабораторная работа)
-UID:867a0b62dd90311f0a09885c43249117@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Басманов В.Г.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 103
-DTEND:20261130T123000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 103
-DTSTART:20261130T110000Z
-STATUS:CONFIRMED
-SUMMARY:Техника высоких напряжений (Лабораторная работа)
-UID:d0692f6cd8146446c29ec6551bcfbcd5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 115
-DTEND:20261117T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 9\, ауд. 115
-DTSTART:20261117T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:f3bfd3e729e351a162e5c843461c9d94@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Малышева Н.М.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 303
-DTEND:20261214T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 303
-DTSTART:20261214T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лабораторная работа)
-UID:0c4d207adf09441d9b0d00c01d865c82@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Репкина Н.Г.\nМесто: корп. 8\, ауд. 506
-DTEND:20261217T083000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 506
-DTSTART:20261217T070000Z
-STATUS:CONFIRMED
-SUMMARY:Средства передачи электрической энергии (Лекция)
-UID:d1871dd89e2788bca963cb55df7e346b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 507
-DTEND:20261119T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 507
-DTSTART:20261119T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
-UID:965b4cbfb67ae233f6edc024e5d05fc0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Басманов В.Г.\nМесто: корп. 8\, ауд. 604
-DTEND:20261201T141500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 604
-DTSTART:20261201T124500Z
-STATUS:CONFIRMED
-SUMMARY:Техника высоких напряжений (Лекция)
-UID:7dce0800ef08c6130ef7444f353640cf@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кривошеин И.Л.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 411
-DTEND:20261204T083000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 1\, ауд. 411
-DTSTART:20261204T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника (Лабораторная работа)
-UID:60da2bca949df2fae845e9b1f340a836@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кривошеин И.Л.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 411
-DTEND:20261120T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 1\, ауд. 411
-DTSTART:20261120T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроника (Лабораторная работа)
-UID:1a9e3fa67e416806ee5595600aa14cf0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 603
-DTEND:20261119T123000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261119T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Лекция)
-UID:c4e53000134b2008486f13c113f53cea@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 507
-DTEND:20261203T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 507
-DTSTART:20261203T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
-UID:63f039e0949b761a18a70d297bc4e64e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Глазырин М.А.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 401
-DTEND:20261214T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 401
-DTSTART:20261214T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Лабораторная работа)
-UID:8f765f4020d3b971737f91fd1c0e78f0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Глазырин М.А.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 401
-DTEND:20261130T083000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 401
-DTSTART:20261130T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Лабораторная работа)
-UID:a85afc6818573cc0b8430b2a42d1f41f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соловьева А.С.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 603
-DTEND:20261209T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261209T084500Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Практическое занятие)
-UID:b48d9c7459c9d615a39b7a7dffb5fcc2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 607
-DTEND:20261211T123000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 607
-DTSTART:20261211T110000Z
-STATUS:CONFIRMED
-SUMMARY:Приемники и потребители электрической энергии (Практическое занятие)
-UID:7afbcfac9f89a9b306a070e2285a916c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 533
-DTEND:20261120T123000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 1\, ауд. 533
-DTSTART:20261120T110000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
-UID:947bad02f005d3842be71d0fa6514089@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Малышева Н.М.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 303
-DTEND:20261130T083000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 303
-DTSTART:20261130T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лабораторная работа)
-UID:f6074009d23ca494158ef826af19b92b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Малышева Н.М.\nМесто: корп. 8\, ауд. 603
-DTEND:20261124T141500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261124T124500Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лекция)
-UID:36b3811f4388d5746f5f043918ca1379@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Басманов В.Г.\nМесто: корп. 8\, ауд. 604
-DTEND:20261124T123000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 604
-DTSTART:20261124T110000Z
-STATUS:CONFIRMED
-SUMMARY:Техника высоких напряжений (Лекция)
-UID:f4bc45baca63f00f79f0f43071f17899@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 603
-DTEND:20261127T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261127T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Лекция)
-UID:5b7fa5f8a13f3eab2e5ba1e10442dc36@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Дегтерев Б.И.\nМесто: корп. 1\, ауд. 533
-DTEND:20261126T083000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 1\, ауд. 533
-DTSTART:20261126T070000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
-UID:55371bf73c8ab7e66a343e7efd29e328@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ожегов А.Н.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 306
-DTEND:20261120T141500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 306
-DTSTART:20261120T124500Z
-STATUS:CONFIRMED
-SUMMARY:Приемники и потребители электрической энергии (Лабораторная работа)
-UID:54956a37406ee5cd83761b4dc52ba86d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Басманов В.Г.\nМесто: корп. 8\, ауд. 604
-DTEND:20261117T141500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 604
-DTSTART:20261117T124500Z
-STATUS:CONFIRMED
-SUMMARY:Техника высоких напряжений (Лекция)
-UID:5d7ed6e8652585e97887745c5447dca4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 603
-DTEND:20261117T155000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261117T142000Z
-STATUS:CONFIRMED
-SUMMARY:Приемники и потребители электрической энергии (Лекция)
-UID:68793cb9a850c906f189fa292184a191@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 501
-DTEND:20261207T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 501
-DTSTART:20261207T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Лекция)
-UID:3f9f78afe23af707047cb0c6efaad001@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 607
-DTEND:20261207T065000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 607
-DTSTART:20261207T052000Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
-UID:7893d3a5895e23736fdbd937976a5be7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 533
-DTEND:20261218T123000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 1\, ауд. 533
-DTSTART:20261218T110000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
-UID:7cb618bb18252ab49d2c25fd46fb6d19@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 603
-DTEND:20261126T123000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261126T110000Z
-STATUS:CONFIRMED
-SUMMARY:Приемники и потребители электрической энергии (Лекция)
-UID:3c7d116e38bc4f663995e887989d102e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Кривошеин И.Л.\nМесто: корп. 1\, ауд. 435
-DTEND:20261210T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 1\, ауд. 435
-DTSTART:20261210T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроника (Лекция)
-UID:d7d4cd25562b3ee81ce1609579c7c9f8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 607
-DTEND:20261127T123000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 607
-DTSTART:20261127T110000Z
-STATUS:CONFIRMED
-SUMMARY:Приемники и потребители электрической энергии (Практическое занятие)
-UID:cb570936978c3eafb651001ca325790d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 115
-DTEND:20261201T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 9\, ауд. 115
-DTSTART:20261201T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:acbe7e2b55d5280b5672f73966c1eb7c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Малышева Н.М.\nМесто: корп. 8\, ауд. 604
-DTEND:20261117T123000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 604
-DTSTART:20261117T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лекция)
-UID:52de8156a02aa9ed2247c5b09b55f3b9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 507
-DTEND:20261217T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 507
-DTSTART:20261217T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
-UID:ac6e04388eb9554cc730a21521523213@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Басманов В.Г.\nМесто: корп. 8\, ауд. 604
-DTEND:20261215T141500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 604
-DTSTART:20261215T124500Z
-STATUS:CONFIRMED
-SUMMARY:Техника высоких напряжений (Лекция)
-UID:53b9c1d1b9854adf0f8a213786edaab5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 603
-DTEND:20261124T155000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261124T142000Z
-STATUS:CONFIRMED
-SUMMARY:Приемники и потребители электрической энергии (Лекция)
-UID:ec17f2ba48bcda141b970b9eb2ad5bbf@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Малышева Н.М.\nМесто: корп. 8\, ауд. 604
-DTEND:20261201T123000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 604
-DTSTART:20261201T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электрические машины (Лекция)
-UID:dda7c12c0088a8fa8e636fde39579966@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 533
-DTEND:20261120T141500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 1\, ауд. 533
-DTSTART:20261120T124500Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
-UID:c48c9319d4a96eb62bb014585aec8e19@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Репкина Н.Г.\nМесто: корп. 8\, ауд. 506
 DTEND:20261119T083000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 8\, ауд. 506
 DTSTART:20261119T070000Z
 STATUS:CONFIRMED
@@ -602,10 +30,54 @@ SUMMARY:Средства передачи электрической энерг�
 UID:0c13e723a1d2619ca1808925433094f5@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Басманов В.Г.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 103
+DTEND:20261130T141500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 103
+DTSTART:20261130T124500Z
+STATUS:CONFIRMED
+SUMMARY:Техника высоких напряжений (Лабораторная работа)
+UID:867a0b62dd90311f0a09885c43249117@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Басманов В.Г.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 103
+DTEND:20261130T123000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 103
+DTSTART:20261130T110000Z
+STATUS:CONFIRMED
+SUMMARY:Техника высоких напряжений (Лабораторная работа)
+UID:d0692f6cd8146446c29ec6551bcfbcd5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Басманов В.Г.\nМесто: корп. 8\, ауд. 604
+DTEND:20261208T123000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 604
+DTSTART:20261208T110000Z
+STATUS:CONFIRMED
+SUMMARY:Техника высоких напряжений (Лекция)
+UID:79d8a9599a550954ee2dd5b22fb82fb1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 603
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Лекция)
+UID:cb167a6a2e2c7ce1d58a111b4afca5e8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соловьева А.С.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 603
 DTEND:20261125T101500Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 8\, ауд. 603
 DTSTART:20261125T084500Z
 STATUS:CONFIRMED
@@ -613,10 +85,43 @@ SUMMARY:Проектная деятельность (Практическое з
 UID:fb4cf1b071caa8a77382ac3e310c71d0@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Дегтерев Б.И.\nМесто: корп. 1\, ауд. 533
+DTEND:20261126T083000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 1\, ауд. 533
+DTSTART:20261126T070000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
+UID:55371bf73c8ab7e66a343e7efd29e328@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ожегов А.Н.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 306
+DTEND:20261204T141500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 306
+DTSTART:20261204T124500Z
+STATUS:CONFIRMED
+SUMMARY:Приемники и потребители электрической энергии (Лабораторная работа)
+UID:b27b25f4811bf6cf38e5d657666454e1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ожегов А.Н.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 306
+DTEND:20261120T141500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 306
+DTSTART:20261120T124500Z
+STATUS:CONFIRMED
+SUMMARY:Приемники и потребители электрической энергии (Лабораторная работа)
+UID:54956a37406ee5cd83761b4dc52ba86d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Малышева Н.М.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 303
 DTEND:20261214T083000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 8\, ауд. 303
 DTSTART:20261214T070000Z
 STATUS:CONFIRMED
@@ -624,21 +129,32 @@ SUMMARY:Электрические машины (Лабораторная раб
 UID:954940c99f9c0ef7df42acf3fc3ccfe3@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 603
-DTEND:20261215T155000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 603
-DTSTART:20261215T142000Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 507
+DTEND:20261127T141500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 507
+DTSTART:20261127T124500Z
 STATUS:CONFIRMED
-SUMMARY:Приемники и потребители электрической энергии (Лекция)
-UID:d4aadc902bba7b127c5898e4d98c1c7e@vyatsu.schedule
+SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
+UID:b461f0436344b6cef388fa170c6f66b3@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 115
+DTEND:20261208T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261208T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:7debc73219e4d8cc2907374251fe0884@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Дегтерев Б.И.\nМесто: корп. 1\, ауд. 533
 DTEND:20261210T083000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 1\, ауд. 533
 DTSTART:20261210T070000Z
 STATUS:CONFIRMED
@@ -646,20 +162,86 @@ SUMMARY:Безопасность жизнедеятельности (Практ�
 UID:8539d337637edb37c421fc0e4c7103d7@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Малышева Н.М.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 303
+DTEND:20261214T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 303
+DTSTART:20261214T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лабораторная работа)
+UID:0c4d207adf09441d9b0d00c01d865c82@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 603
+DTEND:20261215T155000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261215T142000Z
+STATUS:CONFIRMED
+SUMMARY:Приемники и потребители электрической энергии (Лекция)
+UID:d4aadc902bba7b127c5898e4d98c1c7e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 507
+DTEND:20261119T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 507
+DTSTART:20261119T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
+UID:965b4cbfb67ae233f6edc024e5d05fc0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Репкина Н.Г.\nМесто: корп. 8\, ауд. 506
+DTEND:20261217T083000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 506
+DTSTART:20261217T070000Z
+STATUS:CONFIRMED
+SUMMARY:Средства передачи электрической энергии (Лекция)
+UID:d1871dd89e2788bca963cb55df7e346b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Басманов В.Г.\nМесто: корп. 8\, ауд. 604
+DTEND:20261201T141500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 604
+DTSTART:20261201T124500Z
+STATUS:CONFIRMED
+SUMMARY:Техника высоких напряжений (Лекция)
+UID:7dce0800ef08c6130ef7444f353640cf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 501
+DTEND:20261207T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 501
+DTSTART:20261207T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Лекция)
+UID:3f9f78afe23af707047cb0c6efaad001@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соловьева А.С.
 DTEND:20261207T083000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 DTSTART:20261207T070000Z
 STATUS:CONFIRMED
 SUMMARY:Средства передачи электрической энергии (Практическое занятие)
 UID:9c7b4d14e5aa5ad822ef951b0188b45d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 115
 DTEND:20261124T101500Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 9\, ауд. 115
 DTSTART:20261124T084500Z
 STATUS:CONFIRMED
@@ -667,10 +249,32 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:127b51e4978bdee03de8b87e9471cd69@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кривошеин И.Л.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 411
+DTEND:20261204T083000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 1\, ауд. 411
+DTSTART:20261204T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника (Лабораторная работа)
+UID:60da2bca949df2fae845e9b1f340a836@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кривошеин И.Л.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 411
+DTEND:20261120T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 1\, ауд. 411
+DTSTART:20261120T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроника (Лабораторная работа)
+UID:1a9e3fa67e416806ee5595600aa14cf0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ожегов А.Н.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 306
 DTEND:20261120T123000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 8\, ауд. 306
 DTSTART:20261120T110000Z
 STATUS:CONFIRMED
@@ -678,21 +282,32 @@ SUMMARY:Приемники и потребители электрической 
 UID:e6a62f8d9a69aee4fae008e3692aa865@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ожегов А.Н.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 306
-DTEND:20261218T123000Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 8\, ауд. 306
-DTSTART:20261218T110000Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 607
+DTEND:20261207T065000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 607
+DTSTART:20261207T052000Z
 STATUS:CONFIRMED
-SUMMARY:Приемники и потребители электрической энергии (Лабораторная работа)
-UID:b138544b5aaf507f811afabcb8a5998f@vyatsu.schedule
+SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
+UID:7893d3a5895e23736fdbd937976a5be7@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 603
+DTEND:20261126T123000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261126T110000Z
+STATUS:CONFIRMED
+SUMMARY:Приемники и потребители электрической энергии (Лекция)
+UID:3c7d116e38bc4f663995e887989d102e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Репкина Н.Г.\nМесто: корп. 8\, ауд. 506
 DTEND:20261203T083000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 8\, ауд. 506
 DTSTART:20261203T070000Z
 STATUS:CONFIRMED
@@ -700,21 +315,21 @@ SUMMARY:Средства передачи электрической энерг�
 UID:af19a3fbff14077bc44ea6f1e6c83321@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кривошеин И.Л.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 411
-DTEND:20261218T101500Z
-LAST-MODIFIED:20261217T014632Z
-LOCATION:корп. 1\, ауд. 411
-DTSTART:20261218T084500Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кривошеин И.Л.\nМесто: корп. 1\, ауд. 435
+DTEND:20261210T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 1\, ауд. 435
+DTSTART:20261210T084500Z
 STATUS:CONFIRMED
-SUMMARY:Электроника (Лабораторная работа)
-UID:c18e78577afecc135a15ef6eb5ebe9c4@vyatsu.schedule
+SUMMARY:Электроника (Лекция)
+UID:d7d4cd25562b3ee81ce1609579c7c9f8@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Кривошеин И.Л.\nМесто: корп. 1\, ауд. 435
 DTEND:20261126T101500Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 1\, ауд. 435
 DTSTART:20261126T084500Z
 STATUS:CONFIRMED
@@ -722,10 +337,21 @@ SUMMARY:Электроника (Лекция)
 UID:623050f2692a74962ff525c7ca65b20f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кривошеин И.Л.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 411
+DTEND:20261218T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 1\, ауд. 411
+DTSTART:20261218T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроника (Лабораторная работа)
+UID:c18e78577afecc135a15ef6eb5ebe9c4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ожегов А.Н.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 306
 DTEND:20261204T123000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 8\, ауд. 306
 DTSTART:20261204T110000Z
 STATUS:CONFIRMED
@@ -733,10 +359,65 @@ SUMMARY:Приемники и потребители электрической 
 UID:3d0c6b1207872e31bc4d4035520756dc@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 533
+DTEND:20261218T123000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 1\, ауд. 533
+DTSTART:20261218T110000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
+UID:7cb618bb18252ab49d2c25fd46fb6d19@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 603
+DTEND:20261119T123000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261119T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Лекция)
+UID:c4e53000134b2008486f13c113f53cea@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 607
+DTEND:20261127T123000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 607
+DTSTART:20261127T110000Z
+STATUS:CONFIRMED
+SUMMARY:Приемники и потребители электрической энергии (Практическое занятие)
+UID:cb570936978c3eafb651001ca325790d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 507
+DTEND:20261211T141500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 507
+DTSTART:20261211T124500Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
+UID:c8815d9c26c40f0c50565507b33aabbb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 115
+DTEND:20261201T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261201T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:acbe7e2b55d5280b5672f73966c1eb7c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ожегов А.Н.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 306
 DTEND:20261218T141500Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 8\, ауд. 306
 DTSTART:20261218T124500Z
 STATUS:CONFIRMED
@@ -744,10 +425,10 @@ SUMMARY:Приемники и потребители электрической 
 UID:dd5b9b0d5d1d1d9736a1b64889fed597@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 607
 DTEND:20261119T141500Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 8\, ауд. 607
 DTSTART:20261119T124500Z
 STATUS:CONFIRMED
@@ -755,10 +436,10 @@ SUMMARY:Приемники и потребители электрической 
 UID:52b8342d27d16c7eccd653e4a86e6c0c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кривошеин И.Л.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 411
 DTEND:20261204T101500Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 1\, ауд. 411
 DTSTART:20261204T084500Z
 STATUS:CONFIRMED
@@ -766,10 +447,32 @@ SUMMARY:Электроника (Лабораторная работа)
 UID:b80a185e74ae8c8818c5509e267d78cd@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 507
+DTEND:20261203T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 507
+DTSTART:20261203T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
+UID:63f039e0949b761a18a70d297bc4e64e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Глазырин М.А.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 401
+DTEND:20261214T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 401
+DTSTART:20261214T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Лабораторная работа)
+UID:8f765f4020d3b971737f91fd1c0e78f0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 603
 DTEND:20261203T123000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 8\, ауд. 603
 DTSTART:20261203T110000Z
 STATUS:CONFIRMED
@@ -777,10 +480,43 @@ SUMMARY:Электроэнергетические системы и сети (�
 UID:79af380133ec2eb0d53b4ce83afc906d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Малышева Н.М.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 303
+DTEND:20261130T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 303
+DTSTART:20261130T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лабораторная работа)
+UID:1acb4a488923eadfee2f0c4d9dca77d5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Глазырин М.А.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 401
+DTEND:20261130T083000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 401
+DTSTART:20261130T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Лабораторная работа)
+UID:a85afc6818573cc0b8430b2a42d1f41f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соловьева А.С.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 603
+DTEND:20261209T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261209T084500Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:b48d9c7459c9d615a39b7a7dffb5fcc2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кривошеин И.Л.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 411
 DTEND:20261218T083000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 1\, ауд. 411
 DTSTART:20261218T070000Z
 STATUS:CONFIRMED
@@ -788,10 +524,21 @@ SUMMARY:Электроника (Лабораторная работа)
 UID:2ff5f29db64b101cd81e893ea4828fa6@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кривошеин И.Л.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 411
+DTEND:20261120T083000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 1\, ауд. 411
+DTSTART:20261120T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника (Лабораторная работа)
+UID:8ecca40cee43bf21b3d8b687a5c3e083@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Глазырин М.А.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 401
 DTEND:20261214T083000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 8\, ауд. 401
 DTSTART:20261214T070000Z
 STATUS:CONFIRMED
@@ -799,10 +546,32 @@ SUMMARY:Электроэнергетические системы и сети (�
 UID:6e29903a0567897cf7af192cdd2bf9ff@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Салопин О.М.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 115
+DTEND:20261215T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261215T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:e5b036d22aa0d02b957ab90bc4a5b55c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 603
+DTEND:20261201T155000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261201T142000Z
+STATUS:CONFIRMED
+SUMMARY:Приемники и потребители электрической энергии (Лекция)
+UID:4313ebb44e3eb1d24119ab7a536c883c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Малышева Н.М.\nМесто: корп. 8\, ауд. 604
 DTEND:20261215T123000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 8\, ауд. 604
 DTSTART:20261215T110000Z
 STATUS:CONFIRMED
@@ -810,10 +579,32 @@ SUMMARY:Электрические машины (Лекция)
 UID:fe30c4c7d82b8a9bb156e78c7caaf757@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 607
+DTEND:20261211T123000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 607
+DTSTART:20261211T110000Z
+STATUS:CONFIRMED
+SUMMARY:Приемники и потребители электрической энергии (Практическое занятие)
+UID:7afbcfac9f89a9b306a070e2285a916c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 533
+DTEND:20261120T123000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 1\, ауд. 533
+DTSTART:20261120T110000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
+UID:947bad02f005d3842be71d0fa6514089@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 533
 DTEND:20261218T141500Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 1\, ауд. 533
 DTSTART:20261218T124500Z
 STATUS:CONFIRMED
@@ -821,20 +612,141 @@ SUMMARY:Безопасность жизнедеятельности (Лабор�
 UID:bfcf8a71dbdbebf7419dfb5c2e8138ac@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 607
+DTEND:20261123T065000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 607
+DTSTART:20261123T052000Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
+UID:007c38d809181843391e6c7c2ad2538b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ожегов А.Н.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 306
+DTEND:20261218T123000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 306
+DTSTART:20261218T110000Z
+STATUS:CONFIRMED
+SUMMARY:Приемники и потребители электрической энергии (Лабораторная работа)
+UID:b138544b5aaf507f811afabcb8a5998f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 507
+DTEND:20261217T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 507
+DTSTART:20261217T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Практическое занятие)
+UID:ac6e04388eb9554cc730a21521523213@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Басманов В.Г.\nМесто: корп. 8\, ауд. 604
+DTEND:20261215T141500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 604
+DTSTART:20261215T124500Z
+STATUS:CONFIRMED
+SUMMARY:Техника высоких напряжений (Лекция)
+UID:53b9c1d1b9854adf0f8a213786edaab5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Малышева Н.М.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 303
+DTEND:20261130T083000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 303
+DTSTART:20261130T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лабораторная работа)
+UID:f6074009d23ca494158ef826af19b92b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 501
+DTEND:20261123T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 501
+DTSTART:20261123T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Лекция)
+UID:cde0b9760b9efe639d66c416cdb19ed2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 603
+DTEND:20261124T155000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261124T142000Z
+STATUS:CONFIRMED
+SUMMARY:Приемники и потребители электрической энергии (Лекция)
+UID:ec17f2ba48bcda141b970b9eb2ad5bbf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соловьева А.С.
 DTEND:20261123T083000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 DTSTART:20261123T070000Z
 STATUS:CONFIRMED
 SUMMARY:Средства передачи электрической энергии (Практическое занятие)
 UID:1322977e274d49e1b5500748fda632aa@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Малышева Н.М.\nМесто: корп. 8\, ауд. 603
+DTEND:20261208T141500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261208T124500Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лекция)
+UID:c26772eedb61c0d6bcf551f65c4531f7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Малышева Н.М.\nМесто: корп. 8\, ауд. 603
+DTEND:20261124T141500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261124T124500Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лекция)
+UID:36b3811f4388d5746f5f043918ca1379@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Малышева Н.М.\nМесто: корп. 8\, ауд. 604
+DTEND:20261201T123000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 604
+DTSTART:20261201T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электрические машины (Лекция)
+UID:dda7c12c0088a8fa8e636fde39579966@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Басманов В.Г.\nМесто: корп. 8\, ауд. 604
+DTEND:20261124T123000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 604
+DTSTART:20261124T110000Z
+STATUS:CONFIRMED
+SUMMARY:Техника высоких напряжений (Лекция)
+UID:f4bc45baca63f00f79f0f43071f17899@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 603
 DTEND:20261210T123000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 8\, ауд. 603
 DTSTART:20261210T110000Z
 STATUS:CONFIRMED
@@ -842,10 +754,43 @@ SUMMARY:Приемники и потребители электрической 
 UID:700dde7f3f76f3d6511da81366d721fc@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 533
+DTEND:20261120T141500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 1\, ауд. 533
+DTSTART:20261120T124500Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
+UID:c48c9319d4a96eb62bb014585aec8e19@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 603
+DTEND:20261217T123000Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261217T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Лекция)
+UID:e4889ce07acedbffd677f19041319cc2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Глазырин М.А.\nМесто: корп. 8\, ауд. 603
+DTEND:20261127T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 603
+DTSTART:20261127T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Лекция)
+UID:5b7fa5f8a13f3eab2e5ba1e10442dc36@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Дегтерев Б.И.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 533
 DTEND:20261204T141500Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 1\, ауд. 533
 DTSTART:20261204T124500Z
 STATUS:CONFIRMED
@@ -853,14 +798,25 @@ SUMMARY:Безопасность жизнедеятельности (Лабор�
 UID:bd96e17d6f59884818b4e7f56a381eb8@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261217T014632Z
+DTSTAMP:20261218T002455Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Ожегов А.Н.\nМесто: корп. 8\, ауд. 603
 DTEND:20261119T155000Z
-LAST-MODIFIED:20261217T014632Z
+LAST-MODIFIED:20261218T002455Z
 LOCATION:корп. 8\, ауд. 603
 DTSTART:20261119T142000Z
 STATUS:CONFIRMED
 SUMMARY:Приемники и потребители электрической энергии (Лекция)
 UID:fcbbe1296e14b5ef559b0cde0782daca@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261218T002455Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Глазырин М.А.\nПодгруппа: 2\nМесто: корп. 8\, ауд. 401
+DTEND:20261130T101500Z
+LAST-MODIFIED:20261218T002455Z
+LOCATION:корп. 8\, ауд. 401
+DTSTART:20261130T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроэнергетические системы и сети (Лабораторная работа)
+UID:fdaf3871ce5e5008f83be3833242953c@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR
