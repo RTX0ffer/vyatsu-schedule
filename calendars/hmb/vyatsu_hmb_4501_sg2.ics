@@ -8,151 +8,20 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 421
-DTEND:20261130T123000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 421
-DTSTART:20261130T110000Z
-STATUS:CONFIRMED
-SUMMARY:Фармацевтическая технология (Лекция)
-UID:f78679189010f10e56f9da35144e0374@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 403
-DTEND:20261210T101500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 403
-DTSTART:20261210T084500Z
-STATUS:CONFIRMED
-SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лабораторная работа)
-UID:93a55542bf33c99d81132b01553adbc6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 421
-DTEND:20261211T141500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 421
-DTSTART:20261211T124500Z
-STATUS:CONFIRMED
-SUMMARY:Кристаллохимия (Лабораторная работа)
-UID:6f47c74b1b883c268bf46584e691a6fe@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 405
-DTEND:20261204T123000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 405
-DTSTART:20261204T110000Z
-STATUS:CONFIRMED
-SUMMARY:Фармацевтическая технология (Лабораторная работа)
-UID:1643c38a5dc62a41abf67cbe12d8ec2a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Фокина А.И.\nМесто: корп. 15\, ауд. 421
-DTEND:20261125T065000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 421
-DTSTART:20261125T052000Z
-STATUS:CONFIRMED
-SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лекция)
-UID:66f4f176d3cc6401b43f0c2a41773c5a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 423
-DTEND:20261208T123000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 423
-DTSTART:20261208T110000Z
-STATUS:CONFIRMED
-SUMMARY:Фармацевтическая технология (Лекция)
-UID:2fbca6f14e80f533d08e8715af78b49a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
-DTEND:20261130T101500Z
-LAST-MODIFIED:20261218T002448Z
-DTSTART:20261130T084500Z
+DTEND:20261222T101500Z
+LAST-MODIFIED:20261219T001729Z
+DTSTART:20261222T084500Z
 STATUS:CONFIRMED
 SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
-UID:290ed81d53d68a47f6cdc5a433e97377@vyatsu.schedule
+UID:6ce30432cd2f2109e7075f80619bbc2f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
-DTEND:20261219T141500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 423
-DTSTART:20261219T124500Z
-STATUS:CONFIRMED
-SUMMARY:Теория и методика обучения химии (Лабораторная работа)
-UID:a612831c93819ee0fcd72c84ebf4e48f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
-DTEND:20261208T101500Z
-LAST-MODIFIED:20261218T002448Z
-DTSTART:20261208T084500Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
-UID:d9aa129a032b08c19c689f01c0ecee9a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Береснева Е.В.\nМесто: корп. 15\, ауд. 423
-DTEND:20261125T083000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 423
-DTSTART:20261125T070000Z
-STATUS:CONFIRMED
-SUMMARY:Теория и методика обучения химии (Лекция)
-UID:5e1a91a7969f683a238dc5d9616d8637@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 331
-DTEND:20261201T123000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 331
-DTSTART:20261201T110000Z
-STATUS:CONFIRMED
-SUMMARY:Коллоидная химия (Лабораторная работа)
-UID:4f423a6a39ba2fabfcade0d1010605a1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сазанов А.В.\nМесто: корп. 15\, ауд. 310
-DTEND:20261118T083000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 310
-DTSTART:20261118T070000Z
-STATUS:CONFIRMED
-SUMMARY:Хроматографические методы анализа (Лекция)
-UID:0fb7cccda87f0d96f0aeaf8869253b34@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Береснева Е.В.\nМесто: корп. 15\, ауд. 423
-DTEND:20261125T101500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 423
-DTSTART:20261125T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория и методика обучения химии (Лекция)
-UID:447ace5735b15c2b49b71fe28fd07bea@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 331
 DTEND:20261215T123000Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 331
 DTSTART:20261215T110000Z
 STATUS:CONFIRMED
@@ -160,21 +29,10 @@ SUMMARY:Коллоидная химия (Лабораторная работа)
 UID:017c7ec2fa464330a70a8cea19e5d2d2@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 403
-DTEND:20261126T101500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 403
-DTSTART:20261126T084500Z
-STATUS:CONFIRMED
-SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лабораторная работа)
-UID:f0b0ebfacf3cf444a4163d2da96512b9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Сазанова М.Л.\nМесто: корп. 15\, ауд. 310
 DTEND:20261216T083000Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 310
 DTSTART:20261216T070000Z
 STATUS:CONFIRMED
@@ -182,21 +40,10 @@ SUMMARY:Хроматографические методы анализа (Лек
 UID:4678461beaeff90ed4094d7af9500aae@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 423
-DTEND:20261124T123000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 423
-DTSTART:20261124T110000Z
-STATUS:CONFIRMED
-SUMMARY:Фармацевтическая технология (Лекция)
-UID:1d43bcbef155ec08d2f25e3bd510ef79@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сазанов А.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 418
 DTEND:20261203T083000Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 418
 DTSTART:20261203T070000Z
 STATUS:CONFIRMED
@@ -204,10 +51,10 @@ SUMMARY:Хроматографические методы анализа (Лаб
 UID:041ee3898246cdddee44b2fd8c0de8d2@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
 DTEND:20261203T141500Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 423
 DTSTART:20261203T124500Z
 STATUS:CONFIRMED
@@ -215,43 +62,21 @@ SUMMARY:Теория и методика обучения химии (Лабор
 UID:3deed8de1b40f2ab58c8a373fde83ad5@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 405
-DTEND:20261218T123000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 405
-DTSTART:20261218T110000Z
-STATUS:CONFIRMED
-SUMMARY:Фармацевтическая технология (Лабораторная работа)
-UID:4a2fb1988b547ae2c42936790e198959@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 423
-DTEND:20261127T101500Z
-LAST-MODIFIED:20261218T002448Z
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
+DTEND:20261225T141500Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 423
-DTSTART:20261127T084500Z
+DTSTART:20261225T124500Z
 STATUS:CONFIRMED
-SUMMARY:Кристаллохимия (Лекция)
-UID:8788281de80d6d1c43f979be14d7da2b@vyatsu.schedule
+SUMMARY:Теория и методика обучения химии (Лабораторная работа)
+UID:cfc3572c67e6b3f6c0c23e0dffcb61de@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Фокина А.И.\nМесто: корп. 15\, ауд. 421
-DTEND:20261210T123000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 421
-DTSTART:20261210T110000Z
-STATUS:CONFIRMED
-SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лекция)
-UID:e07b8647507fa0a2dc9eafa93670ca39@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 405
 DTEND:20261120T123000Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 405
 DTSTART:20261120T110000Z
 STATUS:CONFIRMED
@@ -259,10 +84,10 @@ SUMMARY:Фармацевтическая технология (Лаборато�
 UID:108505609c2d0c320e08b19d55c60c9d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Береснева Е.В.\nМесто: корп. 15\, ауд. 423
 DTEND:20261209T083000Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 423
 DTSTART:20261209T070000Z
 STATUS:CONFIRMED
@@ -270,73 +95,31 @@ SUMMARY:Теория и методика обучения химии (Лекци
 UID:d9a3ad39a6d3b4e2aaa27f506d4b5ac9@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Береснева Е.В.\nМесто: корп. 15\, ауд. 423
-DTEND:20261209T101500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 423
-DTSTART:20261209T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория и методика обучения химии (Лекция)
-UID:4e0fa3a957c5cb215982762df3ab3a88@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
 DTEND:20261214T083000Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 DTSTART:20261214T070000Z
 STATUS:CONFIRMED
 SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
 UID:cec73a6ceac56e4bf6cabd754f4ceef9@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
-DTEND:20261124T083000Z
-LAST-MODIFIED:20261218T002448Z
-DTSTART:20261124T070000Z
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
+DTEND:20261225T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261225T110000Z
 STATUS:CONFIRMED
-SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
-UID:94e133464aa65f6aa14b9e9216abd1b2@vyatsu.schedule
+SUMMARY:Теория и методика обучения химии (Лабораторная работа)
+UID:45c739da67b4f14cb4ed023c2248deac@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
-DTEND:20261208T083000Z
-LAST-MODIFIED:20261218T002448Z
-DTSTART:20261208T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
-UID:5ebb9c516bdea24aad443ad63d610355@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 405
-DTEND:20261120T141500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 405
-DTSTART:20261120T124500Z
-STATUS:CONFIRMED
-SUMMARY:Фармацевтическая технология (Лабораторная работа)
-UID:a8f1c4568ec132f22667ed0809817350@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сазанов А.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 418
-DTEND:20261119T101500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 418
-DTSTART:20261119T084500Z
-STATUS:CONFIRMED
-SUMMARY:Хроматографические методы анализа (Лабораторная работа)
-UID:6f458d8b4be58674c94eb271040258d0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Сазанов А.В.\nМесто: корп. 15\, ауд. 310
 DTEND:20261202T083000Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 310
 DTSTART:20261202T070000Z
 STATUS:CONFIRMED
@@ -344,10 +127,10 @@ SUMMARY:Хроматографические методы анализа (Лек
 UID:9579a3ddcc01c276acf5735b05d27185@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 331
 DTEND:20261201T141500Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 331
 DTSTART:20261201T124500Z
 STATUS:CONFIRMED
@@ -355,140 +138,21 @@ SUMMARY:Коллоидная химия (Лабораторная работа)
 UID:0f819ee5f0bfc6b959836e6adbaf647a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сазанов А.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 418
-DTEND:20261203T101500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 418
-DTSTART:20261203T084500Z
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 331
+DTEND:20261229T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 331
+DTSTART:20261229T110000Z
 STATUS:CONFIRMED
-SUMMARY:Хроматографические методы анализа (Лабораторная работа)
-UID:8110e2b309ad2c4b59b4acc01db83669@vyatsu.schedule
+SUMMARY:Коллоидная химия (Лабораторная работа)
+UID:5bfcacfd252376a2f882d29f3a95c643@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Горностаева Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 515
-DTEND:20261207T123000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 1\, ауд. 515
-DTSTART:20261207T110000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
-UID:b186f16f1f85583526b6267a2463d72e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 421
-DTEND:20261214T123000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 421
-DTSTART:20261214T110000Z
-STATUS:CONFIRMED
-SUMMARY:Фармацевтическая технология (Лекция)
-UID:90bb8a851f2acaa0c521b174acf13b82@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 310
-DTEND:20261216T101500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 310
-DTSTART:20261216T084500Z
-STATUS:CONFIRMED
-SUMMARY:Кристаллохимия (Лекция)
-UID:0dd7a4ebe97144801d21c98971a36a80@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Горностаева Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 515
-DTEND:20261207T141500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 1\, ауд. 515
-DTSTART:20261207T124500Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
-UID:ffda95a823aa21888e44210a26ecb742@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
-DTEND:20261203T123000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 423
-DTSTART:20261203T110000Z
-STATUS:CONFIRMED
-SUMMARY:Теория и методика обучения химии (Лабораторная работа)
-UID:476171bfcb16a441fdab3937dd842cc2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
-DTEND:20261119T141500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 423
-DTSTART:20261119T124500Z
-STATUS:CONFIRMED
-SUMMARY:Теория и методика обучения химии (Лабораторная работа)
-UID:5bd9924c7973d6ff19ecdc646d03fbcf@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
-DTEND:20261130T083000Z
-LAST-MODIFIED:20261218T002448Z
-DTSTART:20261130T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
-UID:29d99bd19d9e2f4c94cfe5092b24c843@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Береснева Е.В.\nМесто: корп. 15\, ауд. 423
-DTEND:20261219T101500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 423
-DTSTART:20261219T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория и методика обучения химии (Лекция)
-UID:e6e9c299c636ade8f542f7605d858d29@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
-DTEND:20261217T141500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 423
-DTSTART:20261217T124500Z
-STATUS:CONFIRMED
-SUMMARY:Теория и методика обучения химии (Лабораторная работа)
-UID:5187a13674373354279d0510379331b3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
-DTEND:20261124T101500Z
-LAST-MODIFIED:20261218T002448Z
-DTSTART:20261124T084500Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
-UID:5558ddfd1cef156e7fee0f484d8c8366@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 423
-DTEND:20261127T083000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 423
-DTSTART:20261127T070000Z
-STATUS:CONFIRMED
-SUMMARY:Кристаллохимия (Лекция)
-UID:c6eea67707935a07d66a5c45f7f2d519@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 331
 DTEND:20261215T141500Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 331
 DTSTART:20261215T124500Z
 STATUS:CONFIRMED
@@ -496,43 +160,10 @@ SUMMARY:Коллоидная химия (Лабораторная работа)
 UID:d8c0aaf1d9275788436426fdbc1267da@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 310
-DTEND:20261202T101500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 310
-DTSTART:20261202T084500Z
-STATUS:CONFIRMED
-SUMMARY:Кристаллохимия (Лекция)
-UID:26ab8f658437acfd7b75eb59fcc49efe@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
-DTEND:20261119T123000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 423
-DTSTART:20261119T110000Z
-STATUS:CONFIRMED
-SUMMARY:Теория и методика обучения химии (Лабораторная работа)
-UID:a678ab9767546fba0b455c87d00488a3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 423
-DTEND:20261211T101500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 423
-DTSTART:20261211T084500Z
-STATUS:CONFIRMED
-SUMMARY:Кристаллохимия (Лекция)
-UID:7b5749d9dfad2d217f3aed4d83a2e60b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
 DTEND:20261217T123000Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 423
 DTSTART:20261217T110000Z
 STATUS:CONFIRMED
@@ -540,43 +171,20 @@ SUMMARY:Теория и методика обучения химии (Лабор
 UID:c46b532e7d6ea38a2000c9dff73838f0@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Горностаева Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 515
-DTEND:20261123T141500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 1\, ауд. 515
-DTSTART:20261123T124500Z
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
+DTEND:20261228T083000Z
+LAST-MODIFIED:20261219T001729Z
+DTSTART:20261228T070000Z
 STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
-UID:802c9b65264ac6d074bedcdd35baf056@vyatsu.schedule
+SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
+UID:a58a9a209724e9069726e967b1ccbd09@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сазанов А.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 418
-DTEND:20261119T083000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 418
-DTSTART:20261119T070000Z
-STATUS:CONFIRMED
-SUMMARY:Хроматографические методы анализа (Лабораторная работа)
-UID:3d7990efb49686f54029be74fe05e51c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 421
-DTEND:20261127T141500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 421
-DTSTART:20261127T124500Z
-STATUS:CONFIRMED
-SUMMARY:Кристаллохимия (Лабораторная работа)
-UID:8bda09547e3df1b03eb70f63ca5ead62@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Горностаева Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 515
 DTEND:20261123T123000Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 1\, ауд. 515
 DTSTART:20261123T110000Z
 STATUS:CONFIRMED
@@ -584,32 +192,10 @@ SUMMARY:Безопасность жизнедеятельности (Лабор�
 UID:ec22ebe6f6ac5b88fb714bfb8c12106f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 421
-DTEND:20261211T123000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 421
-DTSTART:20261211T110000Z
-STATUS:CONFIRMED
-SUMMARY:Кристаллохимия (Лабораторная работа)
-UID:df6c955fef02805ac4372c7506045d40@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 403
-DTEND:20261210T083000Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 403
-DTSTART:20261210T070000Z
-STATUS:CONFIRMED
-SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лабораторная работа)
-UID:ef657286aa20498643fec0de69edb411@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 421
 DTEND:20261127T123000Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 421
 DTSTART:20261127T110000Z
 STATUS:CONFIRMED
@@ -617,10 +203,216 @@ SUMMARY:Кристаллохимия (Лабораторная работа)
 UID:fcce0c60176089ec3a23d88eb4601bf8@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Фокина А.И.\nМесто: корп. 15\, ауд. 421
+DTEND:20261125T065000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 421
+DTSTART:20261125T052000Z
+STATUS:CONFIRMED
+SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лекция)
+UID:66f4f176d3cc6401b43f0c2a41773c5a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сазанова М.Л.\nМесто: корп. 15\, ауд. 310
+DTEND:20261230T083000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 310
+DTSTART:20261230T070000Z
+STATUS:CONFIRMED
+SUMMARY:Хроматографические методы анализа (Лекция)
+UID:c283853dd1b465151e9ed0ac2cef1756@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
+DTEND:20261222T083000Z
+LAST-MODIFIED:20261219T001729Z
+DTSTART:20261222T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
+UID:fa6bf88814f6064d914837d4695652c4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 421
+DTEND:20261228T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 421
+DTSTART:20261228T110000Z
+STATUS:CONFIRMED
+SUMMARY:Фармацевтическая технология (Лекция)
+UID:f06d514b643b9cfd3697c32c890af8f7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 405
+DTEND:20261218T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 405
+DTSTART:20261218T110000Z
+STATUS:CONFIRMED
+SUMMARY:Фармацевтическая технология (Лабораторная работа)
+UID:4a2fb1988b547ae2c42936790e198959@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 403
+DTEND:20261126T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 403
+DTSTART:20261126T084500Z
+STATUS:CONFIRMED
+SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лабораторная работа)
+UID:f0b0ebfacf3cf444a4163d2da96512b9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 423
+DTEND:20261127T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261127T084500Z
+STATUS:CONFIRMED
+SUMMARY:Кристаллохимия (Лекция)
+UID:8788281de80d6d1c43f979be14d7da2b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Фокина А.И.\nМесто: корп. 15\, ауд. 421
+DTEND:20261210T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 421
+DTSTART:20261210T110000Z
+STATUS:CONFIRMED
+SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лекция)
+UID:e07b8647507fa0a2dc9eafa93670ca39@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Горностаева Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 515
+DTEND:20261221T141500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 1\, ауд. 515
+DTSTART:20261221T124500Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
+UID:8773abee5b23f127447cc5cb62da7014@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
+DTEND:20261208T083000Z
+LAST-MODIFIED:20261219T001729Z
+DTSTART:20261208T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
+UID:5ebb9c516bdea24aad443ad63d610355@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 405
+DTEND:20261120T141500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 405
+DTSTART:20261120T124500Z
+STATUS:CONFIRMED
+SUMMARY:Фармацевтическая технология (Лабораторная работа)
+UID:a8f1c4568ec132f22667ed0809817350@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сазанов А.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 418
+DTEND:20261203T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 418
+DTSTART:20261203T084500Z
+STATUS:CONFIRMED
+SUMMARY:Хроматографические методы анализа (Лабораторная работа)
+UID:8110e2b309ad2c4b59b4acc01db83669@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Горностаева Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 515
+DTEND:20261221T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 1\, ауд. 515
+DTSTART:20261221T110000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
+UID:4204f7b2678c40eda34939e9b7894e85@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 421
+DTEND:20261214T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 421
+DTSTART:20261214T110000Z
+STATUS:CONFIRMED
+SUMMARY:Фармацевтическая технология (Лекция)
+UID:90bb8a851f2acaa0c521b174acf13b82@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
+DTEND:20261130T083000Z
+LAST-MODIFIED:20261219T001729Z
+DTSTART:20261130T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
+UID:29d99bd19d9e2f4c94cfe5092b24c843@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
+DTEND:20261217T141500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261217T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и методика обучения химии (Лабораторная работа)
+UID:5187a13674373354279d0510379331b3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 423
+DTEND:20261127T083000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261127T070000Z
+STATUS:CONFIRMED
+SUMMARY:Кристаллохимия (Лекция)
+UID:c6eea67707935a07d66a5c45f7f2d519@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Береснева Е.В.\nМесто: корп. 15\, ауд. 423
+DTEND:20261223T083000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261223T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теория и методика обучения химии (Лекция)
+UID:c7b2b1e252e9f1a59d8a2c1e6649b83e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 403
+DTEND:20261210T083000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 403
+DTSTART:20261210T070000Z
+STATUS:CONFIRMED
+SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лабораторная работа)
+UID:ef657286aa20498643fec0de69edb411@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 423
 DTEND:20261211T083000Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 423
 DTSTART:20261211T070000Z
 STATUS:CONFIRMED
@@ -628,32 +420,248 @@ SUMMARY:Кристаллохимия (Лекция)
 UID:7ac85159cb575b71e935fe2e889ebe28@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 405
-DTEND:20261218T141500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 405
-DTSTART:20261218T124500Z
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Береснева Е.В.\nМесто: корп. 15\, ауд. 423
+DTEND:20261223T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261223T084500Z
 STATUS:CONFIRMED
-SUMMARY:Фармацевтическая технология (Лабораторная работа)
-UID:74038b15e1d96e825dc4020404615a14@vyatsu.schedule
+SUMMARY:Теория и методика обучения химии (Лекция)
+UID:4afb018faa14fb51ff01bf1b1d39be83@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
+DTEND:20261214T101500Z
+LAST-MODIFIED:20261219T001729Z
+DTSTART:20261214T084500Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
+UID:eb83632f567f03e5640a9834fc410445@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 421
+DTEND:20261130T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 421
+DTSTART:20261130T110000Z
+STATUS:CONFIRMED
+SUMMARY:Фармацевтическая технология (Лекция)
+UID:f78679189010f10e56f9da35144e0374@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 403
-DTEND:20261126T083000Z
-LAST-MODIFIED:20261218T002448Z
+DTEND:20261210T101500Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 403
-DTSTART:20261126T070000Z
+DTSTART:20261210T084500Z
 STATUS:CONFIRMED
 SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лабораторная работа)
-UID:40afd210ac2c7e67fa3acc4d1c6a0b2d@vyatsu.schedule
+UID:93a55542bf33c99d81132b01553adbc6@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 421
+DTEND:20261211T141500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 421
+DTSTART:20261211T124500Z
+STATUS:CONFIRMED
+SUMMARY:Кристаллохимия (Лабораторная работа)
+UID:6f47c74b1b883c268bf46584e691a6fe@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 405
+DTEND:20261204T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 405
+DTSTART:20261204T110000Z
+STATUS:CONFIRMED
+SUMMARY:Фармацевтическая технология (Лабораторная работа)
+UID:1643c38a5dc62a41abf67cbe12d8ec2a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
+DTEND:20261130T101500Z
+LAST-MODIFIED:20261219T001729Z
+DTSTART:20261130T084500Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
+UID:290ed81d53d68a47f6cdc5a433e97377@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
+DTEND:20261219T141500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261219T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и методика обучения химии (Лабораторная работа)
+UID:a612831c93819ee0fcd72c84ebf4e48f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
+DTEND:20261208T101500Z
+LAST-MODIFIED:20261219T001729Z
+DTSTART:20261208T084500Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
+UID:d9aa129a032b08c19c689f01c0ecee9a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Береснева Е.В.\nМесто: корп. 15\, ауд. 423
+DTEND:20261125T083000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261125T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теория и методика обучения химии (Лекция)
+UID:5e1a91a7969f683a238dc5d9616d8637@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 331
+DTEND:20261201T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 331
+DTSTART:20261201T110000Z
+STATUS:CONFIRMED
+SUMMARY:Коллоидная химия (Лабораторная работа)
+UID:4f423a6a39ba2fabfcade0d1010605a1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 331
+DTEND:20261229T141500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 331
+DTSTART:20261229T124500Z
+STATUS:CONFIRMED
+SUMMARY:Коллоидная химия (Лабораторная работа)
+UID:9e83c6e3564eb402eaac52cc6149da2b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
+DTEND:20261124T083000Z
+LAST-MODIFIED:20261219T001729Z
+DTSTART:20261124T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
+UID:94e133464aa65f6aa14b9e9216abd1b2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сазанов А.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 418
+DTEND:20261119T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 418
+DTSTART:20261119T084500Z
+STATUS:CONFIRMED
+SUMMARY:Хроматографические методы анализа (Лабораторная работа)
+UID:6f458d8b4be58674c94eb271040258d0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Горностаева Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 515
+DTEND:20261207T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 1\, ауд. 515
+DTSTART:20261207T110000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
+UID:b186f16f1f85583526b6267a2463d72e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 310
+DTEND:20261216T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 310
+DTSTART:20261216T084500Z
+STATUS:CONFIRMED
+SUMMARY:Кристаллохимия (Лекция)
+UID:0dd7a4ebe97144801d21c98971a36a80@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Горностаева Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 515
+DTEND:20261207T141500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 1\, ауд. 515
+DTSTART:20261207T124500Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
+UID:ffda95a823aa21888e44210a26ecb742@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
+DTEND:20261203T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261203T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теория и методика обучения химии (Лабораторная работа)
+UID:476171bfcb16a441fdab3937dd842cc2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Береснева Е.В.\nМесто: корп. 15\, ауд. 423
+DTEND:20261219T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261219T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и методика обучения химии (Лекция)
+UID:e6e9c299c636ade8f542f7605d858d29@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 423
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Кристаллохимия (Лекция)
+UID:7b5749d9dfad2d217f3aed4d83a2e60b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Горностаева Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 515
+DTEND:20261123T141500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 1\, ауд. 515
+DTSTART:20261123T124500Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
+UID:802c9b65264ac6d074bedcdd35baf056@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
+DTEND:20261226T065000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261226T052000Z
+STATUS:CONFIRMED
+SUMMARY:Теория и методика обучения химии (Лабораторная работа)
+UID:e5721c270e3797ca7000a488f04d1511@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
 DTEND:20261219T123000Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 423
 DTSTART:20261219T110000Z
 STATUS:CONFIRMED
@@ -661,35 +669,287 @@ SUMMARY:Теория и методика обучения химии (Лабор
 UID:fbb120253858dd9696ca73e594ec576c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 310
-DTEND:20261118T101500Z
-LAST-MODIFIED:20261218T002448Z
-LOCATION:корп. 15\, ауд. 310
-DTSTART:20261118T084500Z
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 405
+DTEND:20261218T141500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 405
+DTSTART:20261218T124500Z
+STATUS:CONFIRMED
+SUMMARY:Фармацевтическая технология (Лабораторная работа)
+UID:74038b15e1d96e825dc4020404615a14@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 423
+DTEND:20261225T083000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261225T070000Z
 STATUS:CONFIRMED
 SUMMARY:Кристаллохимия (Лекция)
-UID:c738fa8e5ae29758f8e8c3f036c4ae23@vyatsu.schedule
+UID:1c3d1801e61614d9f5c4dde184e98bde@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 403
+DTEND:20261126T083000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 403
+DTSTART:20261126T070000Z
+STATUS:CONFIRMED
+SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лабораторная работа)
+UID:40afd210ac2c7e67fa3acc4d1c6a0b2d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 310
+DTEND:20261230T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 310
+DTSTART:20261230T084500Z
+STATUS:CONFIRMED
+SUMMARY:Кристаллохимия (Лекция)
+UID:456611f9c1042e71c25ad82ea6fc5580@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 403
+DTEND:20261224T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 403
+DTSTART:20261224T084500Z
+STATUS:CONFIRMED
+SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лабораторная работа)
+UID:7b926d9ab49ea8214789bcd4580a8bd1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 421
+DTEND:20261225T141500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 421
+DTSTART:20261225T124500Z
+STATUS:CONFIRMED
+SUMMARY:Кристаллохимия (Лабораторная работа)
+UID:3e64aade53d0b9151276022ebf22bd98@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 403
+DTEND:20261224T083000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 403
+DTSTART:20261224T070000Z
+STATUS:CONFIRMED
+SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лабораторная работа)
+UID:ec2ad0e6b455beeb8f3f3d9cb0526d25@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 423
+DTEND:20261208T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261208T110000Z
+STATUS:CONFIRMED
+SUMMARY:Фармацевтическая технология (Лекция)
+UID:2fbca6f14e80f533d08e8715af78b49a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Береснева Е.В.\nМесто: корп. 15\, ауд. 423
+DTEND:20261226T083000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261226T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теория и методика обучения химии (Лекция)
+UID:2c68e949171760101ddf81164273df29@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Береснева Е.В.\nМесто: корп. 15\, ауд. 423
+DTEND:20261125T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261125T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и методика обучения химии (Лекция)
+UID:447ace5735b15c2b49b71fe28fd07bea@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 423
+DTEND:20261124T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261124T110000Z
+STATUS:CONFIRMED
+SUMMARY:Фармацевтическая технология (Лекция)
+UID:1d43bcbef155ec08d2f25e3bd510ef79@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 423
+DTEND:20261225T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261225T084500Z
+STATUS:CONFIRMED
+SUMMARY:Кристаллохимия (Лекция)
+UID:4bbdabae92a749ec8c0c81afc04bf984@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Фокина А.И.\nМесто: корп. 15\, ауд. 421
+DTEND:20261224T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 421
+DTSTART:20261224T110000Z
+STATUS:CONFIRMED
+SUMMARY:Метрология\, стандартизация и сертификация в анализе лекарственных средств (Лекция)
+UID:5258a8a1d51e179490ea1ce887eda921@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 421
+DTEND:20261225T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 421
+DTSTART:20261225T110000Z
+STATUS:CONFIRMED
+SUMMARY:Кристаллохимия (Лабораторная работа)
+UID:72b38cbf38d2ce8add9c38e9e0b36a84@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
+DTEND:20261119T141500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261119T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и методика обучения химии (Лабораторная работа)
+UID:5bd9924c7973d6ff19ecdc646d03fbcf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
-DTEND:20261214T101500Z
-LAST-MODIFIED:20261218T002448Z
-DTSTART:20261214T084500Z
+DTEND:20261124T101500Z
+LAST-MODIFIED:20261219T001729Z
+DTSTART:20261124T084500Z
 STATUS:CONFIRMED
 SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
-UID:eb83632f567f03e5640a9834fc410445@vyatsu.schedule
+UID:5558ddfd1cef156e7fee0f484d8c8366@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002448Z
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Зайцев М.А.\nМесто: корп. 15\, ауд. 310
+DTEND:20261202T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 310
+DTSTART:20261202T084500Z
+STATUS:CONFIRMED
+SUMMARY:Кристаллохимия (Лекция)
+UID:26ab8f658437acfd7b75eb59fcc49efe@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Береснева Е.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 423
+DTEND:20261119T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261119T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теория и методика обучения химии (Лабораторная работа)
+UID:a678ab9767546fba0b455c87d00488a3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сазанов А.В.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 418
+DTEND:20261119T083000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 418
+DTSTART:20261119T070000Z
+STATUS:CONFIRMED
+SUMMARY:Хроматографические методы анализа (Лабораторная работа)
+UID:3d7990efb49686f54029be74fe05e51c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 421
+DTEND:20261127T141500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 421
+DTSTART:20261127T124500Z
+STATUS:CONFIRMED
+SUMMARY:Кристаллохимия (Лабораторная работа)
+UID:8bda09547e3df1b03eb70f63ca5ead62@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.
+DTEND:20261228T101500Z
+LAST-MODIFIED:20261219T001729Z
+DTSTART:20261228T084500Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность в области химии (Лабораторная работа)
+UID:464dce703de73233a124b6144d0e4c4b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Зайцев М.А.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 421
+DTEND:20261211T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 421
+DTSTART:20261211T110000Z
+STATUS:CONFIRMED
+SUMMARY:Кристаллохимия (Лабораторная работа)
+UID:df6c955fef02805ac4372c7506045d40@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Береснева Е.В.\nМесто: корп. 15\, ауд. 423
+DTEND:20261226T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261226T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и методика обучения химии (Лекция)
+UID:b4178b044ee20a4625583e6c94f14b29@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Соловьёва Е.С.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 405
 DTEND:20261204T141500Z
-LAST-MODIFIED:20261218T002448Z
+LAST-MODIFIED:20261219T001729Z
 LOCATION:корп. 15\, ауд. 405
 DTSTART:20261204T124500Z
 STATUS:CONFIRMED
 SUMMARY:Фармацевтическая технология (Лабораторная работа)
 UID:d31d1e8f3451c7bee2214e69cb623897@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 423
+DTEND:20261222T123000Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261222T110000Z
+STATUS:CONFIRMED
+SUMMARY:Фармацевтическая технология (Лекция)
+UID:6931ac8f9903dd201b37027429c61bb5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001729Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Береснева Е.В.\nМесто: корп. 15\, ауд. 423
+DTEND:20261209T101500Z
+LAST-MODIFIED:20261219T001729Z
+LOCATION:корп. 15\, ауд. 423
+DTSTART:20261209T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и методика обучения химии (Лекция)
+UID:4e0fa3a957c5cb215982762df3ab3a88@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR

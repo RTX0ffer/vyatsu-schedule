@@ -8,10 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ведерникова Е.В.\nМесто: корп. 19\, ауд. 215
 DTEND:20261204T101500Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 215
 DTSTART:20261204T084500Z
 STATUS:CONFIRMED
@@ -19,10 +19,10 @@ SUMMARY:Психологическая подготовка в спортивн�
 UID:6e907d34d33c2851d6699111c89aa7c7@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 159
 DTEND:20261219T083000Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 159
 DTSTART:20261219T070000Z
 STATUS:CONFIRMED
@@ -30,21 +30,10 @@ SUMMARY:Проектная деятельность (Практическое з
 UID:1cd94c12cefb84773a5b69b9a68f453b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
-DTEND:20261209T123000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 322
-DTSTART:20261209T110000Z
-STATUS:CONFIRMED
-SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
-UID:906a1c0835d055f8d38561ff70740ae8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 322
 DTEND:20261203T083000Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 322
 DTSTART:20261203T070000Z
 STATUS:CONFIRMED
@@ -52,10 +41,10 @@ SUMMARY:Спортивная метрология (Практическое за
 UID:ef16aa9011010032471570faa30cadf8@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 159
 DTEND:20261219T101500Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 159
 DTSTART:20261219T084500Z
 STATUS:CONFIRMED
@@ -63,118 +52,20 @@ SUMMARY:Проектная деятельность (Практическое з
 UID:870f328d06cf9feaf52158fb7065f2c9@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Ведерникова Е.В.
 DTEND:20261125T083000Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 DTSTART:20261125T070000Z
 STATUS:CONFIRMED
 SUMMARY:Психологическая подготовка в спортивной тренировке (Лекция)
 UID:c6c812dfbc5b175ac65f61a7b58b443e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 304
-DTEND:20261215T101500Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 304
-DTSTART:20261215T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:4783d0d6daca2b892d981a814f3e55de@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Ведерникова Е.В.
-DTEND:20261120T083000Z
-LAST-MODIFIED:20261218T002454Z
-DTSTART:20261120T070000Z
-STATUS:CONFIRMED
-SUMMARY:Психологическая подготовка в спортивной тренировке (Лекция)
-UID:52206e2f28c1c7a2c4a8ffd261737abe@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
-DTEND:20261218T123000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 322
-DTSTART:20261218T110000Z
-STATUS:CONFIRMED
-SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
-UID:928ca9c46968f40df33cd82175baf8a3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 159
-DTEND:20261212T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 159
-DTSTART:20261212T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Практическое занятие)
-UID:cdd91f49f8c557961f5eb56bb7ff1e09@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 322
-DTEND:20261203T065000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 322
-DTSTART:20261203T052000Z
-STATUS:CONFIRMED
-SUMMARY:Спортивная метрология (Практическое занятие)
-UID:13673fdee09a8d37dd08272065d750e6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
-DTEND:20261217T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 322
-DTSTART:20261217T070000Z
-STATUS:CONFIRMED
-SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
-UID:2227b0a3decc95d99e9d03e007811ef8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 304
-DTEND:20261208T101500Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 304
-DTSTART:20261208T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:bff40f9339069659ebe4dd491df5a490@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 260
-DTEND:20261126T065000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 260
-DTSTART:20261126T052000Z
-STATUS:CONFIRMED
-SUMMARY:Спортивная метрология (Лекция)
-UID:f19194fc1cc626d839720a9f2937871e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 179
-DTEND:20261214T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 179
-DTSTART:20261214T070000Z
-STATUS:CONFIRMED
-SUMMARY:Спортивная метрология (Лекция)
-UID:edf0ff2d3a71d3de54af6d84806bb397@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 260
 DTEND:20261217T065000Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 260
 DTSTART:20261217T052000Z
 STATUS:CONFIRMED
@@ -182,31 +73,20 @@ SUMMARY:Спортивная метрология (Лекция)
 UID:77c6c67b697076af3f1a2947d07e0f16@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 257
-DTEND:20261127T065000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 257
-DTSTART:20261127T052000Z
-STATUS:CONFIRMED
-SUMMARY:Научно-методическая деятельность (Лекция)
-UID:05bd3001cde3d695618ee1574fbc7b58@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Ведерникова Е.В.
 DTEND:20261204T083000Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 DTSTART:20261204T070000Z
 STATUS:CONFIRMED
 SUMMARY:Психологическая подготовка в спортивной тренировке (Лекция)
 UID:0afba6757c3048708c38c631529ea8f5@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Овсянникова Е.Ю.\nМесто: корп. 19\, ауд. 159
 DTEND:20261201T083000Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 159
 DTSTART:20261201T070000Z
 STATUS:CONFIRMED
@@ -214,87 +94,10 @@ SUMMARY:Плавание (Практическое занятие)
 UID:52f9a3cf948d56206a81242027b599ec@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 304
-DTEND:20261201T101500Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 304
-DTSTART:20261201T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:00fcf9fad40a3deb7af3521da2fb1f94@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 159
-DTEND:20261121T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 159
-DTSTART:20261121T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Практическое занятие)
-UID:1e9f411f77eb92e79c308010a51928f7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Овсянникова Е.Ю.\nМесто: корп. 19\, ауд. 159
-DTEND:20261118T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 159
-DTSTART:20261118T070000Z
-STATUS:CONFIRMED
-SUMMARY:Плавание (Практическое занятие)
-UID:9f7ed69aaef8f3fa73d06b3df612554c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 260
-DTEND:20261218T065000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 260
-DTSTART:20261218T052000Z
-STATUS:CONFIRMED
-SUMMARY:Спортивная метрология (Практическое занятие)
-UID:0c6cabf44330ea69a46abe5bba47683a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 259
-DTEND:20261211T123000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 259
-DTSTART:20261211T110000Z
-STATUS:CONFIRMED
-SUMMARY:Спортивная метрология (Практическое занятие)
-UID:b6f725488024d48e8ab6b662f9f14543@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 159
-DTEND:20261205T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 159
-DTSTART:20261205T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Практическое занятие)
-UID:a80a5ffe26e20a09202a505e037c572e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
-DTEND:20261126T101500Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 322
-DTSTART:20261126T084500Z
-STATUS:CONFIRMED
-SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
-UID:482931a5c73a39feb198507e3bc81dde@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 259
 DTEND:20261127T101500Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 259
 DTSTART:20261127T084500Z
 STATUS:CONFIRMED
@@ -302,208 +105,32 @@ SUMMARY:Спортивная метрология (Практическое за
 UID:2d44d5ce1eda120b3be668ebdf63f3f4@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ведерникова Е.В.\nМесто: корп. 19\, ауд. 180
-DTEND:20261125T101500Z
-LAST-MODIFIED:20261218T002454Z
+DTEND:20261223T101500Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 180
-DTSTART:20261125T084500Z
+DTSTART:20261223T084500Z
 STATUS:CONFIRMED
 SUMMARY:Психологическая подготовка в спортивной тренировке (Практическое занятие)
-UID:13c15ec6b38a0053aa0fd55b62ad10fa@vyatsu.schedule
+UID:12b3df0257350c7c0fd7e16fabe0e329@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кадочникова Н.И.\nМесто: корп. 19\, ауд. 180
-DTEND:20261207T123000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 180
-DTSTART:20261207T110000Z
-STATUS:CONFIRMED
-SUMMARY:Обучение лиц с ОВЗ и особыми образовательными потребностями (Практическое занятие)
-UID:85f5bb2eeb9238d8fc82110b315ec8d0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Овсянникова Е.Ю.\nМесто: корп. 19\, ауд. 159
-DTEND:20261215T083000Z
-LAST-MODIFIED:20261218T002454Z
+DTEND:20261230T083000Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 159
-DTSTART:20261215T070000Z
+DTSTART:20261230T070000Z
 STATUS:CONFIRMED
 SUMMARY:Плавание (Практическое занятие)
-UID:a25bdf10892f931e12751b868eeb35fb@vyatsu.schedule
+UID:3b085e38735dfd050ad9c091bb8d7e73@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
-DTEND:20261127T123000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 322
-DTSTART:20261127T110000Z
-STATUS:CONFIRMED
-SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
-UID:60c4804c931bbb8f8af501bce456f041@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 260
-DTEND:20261119T065000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 260
-DTSTART:20261119T052000Z
-STATUS:CONFIRMED
-SUMMARY:Спортивная метрология (Лекция)
-UID:c03160f8e9ecef29f66c59371df845db@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Овсянникова Е.Ю.\nМесто: корп. 19\, ауд. 159
-DTEND:20261202T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 159
-DTSTART:20261202T070000Z
-STATUS:CONFIRMED
-SUMMARY:Плавание (Практическое занятие)
-UID:9e0b45dc23bf3108356e8180c3336188@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 259
-DTEND:20261211T101500Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 259
-DTSTART:20261211T084500Z
-STATUS:CONFIRMED
-SUMMARY:Спортивная метрология (Лекция)
-UID:166bf27c37a38d6b2914d7104b79e927@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
-DTEND:20261119T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 322
-DTSTART:20261119T070000Z
-STATUS:CONFIRMED
-SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
-UID:b8c3ff1c8fcfa5b73256ffdbbe0c387a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кадочникова Н.И.\nМесто: корп. 19\, ауд. 180
-DTEND:20261207T141500Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 180
-DTSTART:20261207T124500Z
-STATUS:CONFIRMED
-SUMMARY:Обучение лиц с ОВЗ и особыми образовательными потребностями (Практическое занятие)
-UID:83af50f2690f158075051f41960f9a70@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 159
-DTEND:20261128T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 159
-DTSTART:20261128T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Практическое занятие)
-UID:1c6e861275850e7f398634c6707c3374@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 260
-DTEND:20261215T141500Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 260
-DTSTART:20261215T124500Z
-STATUS:CONFIRMED
-SUMMARY:Научно-методическая деятельность (Практическое занятие)
-UID:3c2abf2e9b6604970809392a73e81869@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Овсянникова Е.Ю.\nМесто: корп. 19\, ауд. 159
-DTEND:20261216T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 159
-DTSTART:20261216T070000Z
-STATUS:CONFIRMED
-SUMMARY:Плавание (Практическое занятие)
-UID:cac49733dfc2a5827198d4428bbef431@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
-DTEND:20261126T123000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 322
-DTSTART:20261126T110000Z
-STATUS:CONFIRMED
-SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
-UID:088301dba25d1c2f763c2aca50d961e4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Овсянникова Е.Ю.\nМесто: корп. 19\, ауд. 159
-DTEND:20261208T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 159
-DTSTART:20261208T070000Z
-STATUS:CONFIRMED
-SUMMARY:Плавание (Практическое занятие)
-UID:785bc3c2873e8e49a6646cf774f06962@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 217
-DTEND:20261211T065000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 217
-DTSTART:20261211T052000Z
-STATUS:CONFIRMED
-SUMMARY:Научно-методическая деятельность (Лекция)
-UID:8a49df9aaa900fe9e546d3ce9b94262e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 260
-DTEND:20261201T123000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 260
-DTSTART:20261201T110000Z
-STATUS:CONFIRMED
-SUMMARY:Научно-методическая деятельность (Практическое занятие)
-UID:5e80189ecae5f3947eeb123407bfa461@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 257
-DTEND:20261126T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 257
-DTSTART:20261126T070000Z
-STATUS:CONFIRMED
-SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Лекция)
-UID:46d9e3513edbe9d8df13ea62153b9e44@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
-DTEND:20261119T101500Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 322
-DTSTART:20261119T084500Z
-STATUS:CONFIRMED
-SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
-UID:ac3d587c17b3ae659a1749b85cce8148@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 260
 DTEND:20261215T123000Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 260
 DTSTART:20261215T110000Z
 STATUS:CONFIRMED
@@ -511,21 +138,21 @@ SUMMARY:Научно-методическая деятельность (Прак
 UID:2779f839a98345b821f5616a176b34de@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ведерникова Е.В.\nМесто: корп. 19\, ауд. 215
-DTEND:20261218T101500Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 215
-DTSTART:20261218T084500Z
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 304
+DTEND:20261222T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 304
+DTSTART:20261222T110000Z
 STATUS:CONFIRMED
-SUMMARY:Психологическая подготовка в спортивной тренировке (Практическое занятие)
-UID:c363b9c09b80fec4c24712a827642f6f@vyatsu.schedule
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:5c2835801b89ad16938688b05db988dc@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 260
 DTEND:20261214T065000Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 260
 DTSTART:20261214T052000Z
 STATUS:CONFIRMED
@@ -533,74 +160,31 @@ SUMMARY:Спортивная метрология (Лекция)
 UID:93d21d27c72f899183ebd63c136bc465@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 304
+DTEND:20261229T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 304
+DTSTART:20261229T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:4975d90306499942702985fd024b2158@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Ведерникова Е.В.
 DTEND:20261218T083000Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 DTSTART:20261218T070000Z
 STATUS:CONFIRMED
 SUMMARY:Психологическая подготовка в спортивной тренировке (Лекция)
 UID:df269d1897dfcb9cd1371778036e33b0@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 217
-DTEND:20261211T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 217
-DTSTART:20261211T070000Z
-STATUS:CONFIRMED
-SUMMARY:Научно-методическая деятельность (Практическое занятие)
-UID:aeee216c82f4da094d933aeb9c213fa5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 260
-DTEND:20261201T141500Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 260
-DTSTART:20261201T124500Z
-STATUS:CONFIRMED
-SUMMARY:Научно-методическая деятельность (Практическое занятие)
-UID:f33ce3f972612437bef2b16dc62212ce@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Ведерникова Е.В.
-DTEND:20261209T083000Z
-LAST-MODIFIED:20261218T002454Z
-DTSTART:20261209T070000Z
-STATUS:CONFIRMED
-SUMMARY:Психологическая подготовка в спортивной тренировке (Лекция)
-UID:dd09b31102012d72830b02ebdfb6b0e6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 259
-DTEND:20261120T065000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 259
-DTSTART:20261120T052000Z
-STATUS:CONFIRMED
-SUMMARY:Спортивная метрология (Практическое занятие)
-UID:a318e82fa3c916d3dabd017de53ad053@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 304
-DTEND:20261124T101500Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 304
-DTSTART:20261124T084500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:1a572045fdab586d375ca8ef0e75be45@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
 DTEND:20261217T101500Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 322
 DTSTART:20261217T084500Z
 STATUS:CONFIRMED
@@ -608,21 +192,240 @@ SUMMARY:Технологии спортивной тренировки в изб
 UID:d2edcca418ecea42a2d752ea91bdcae0@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 257
-DTEND:20261127T083000Z
-LAST-MODIFIED:20261218T002454Z
-LOCATION:корп. 19\, ауд. 257
-DTSTART:20261127T070000Z
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ведерникова Е.В.\nМесто: корп. 19\, ауд. 260
+DTEND:20261221T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 260
+DTSTART:20261221T084500Z
 STATUS:CONFIRMED
-SUMMARY:Научно-методическая деятельность (Практическое занятие)
-UID:620dfd5c6f5468ea824229eff178b632@vyatsu.schedule
+SUMMARY:Психологическая подготовка в спортивной тренировке (Практическое занятие)
+UID:1884640882d09afb1060385cd7874ae7@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Овсянникова Е.Ю.\nМесто: корп. 19\, ауд. 159
+DTEND:20261215T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 159
+DTSTART:20261215T070000Z
+STATUS:CONFIRMED
+SUMMARY:Плавание (Практическое занятие)
+UID:a25bdf10892f931e12751b868eeb35fb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 260
+DTEND:20261224T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 260
+DTSTART:20261224T052000Z
+STATUS:CONFIRMED
+SUMMARY:Спортивная метрология (Лекция)
+UID:72d8c242c0ec183144141635e1ab6ec4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 260
+DTEND:20261229T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 260
+DTSTART:20261229T110000Z
+STATUS:CONFIRMED
+SUMMARY:Научно-методическая деятельность (Практическое занятие)
+UID:955f74faabf8c5a6ace97baffe92f679@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Овсянникова Е.Ю.\nМесто: корп. 19\, ауд. 159
+DTEND:20261222T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 159
+DTSTART:20261222T070000Z
+STATUS:CONFIRMED
+SUMMARY:Плавание (Практическое занятие)
+UID:3ea0c373430f42a7f70f307be073e936@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
+DTEND:20261218T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 322
+DTSTART:20261218T110000Z
+STATUS:CONFIRMED
+SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
+UID:928ca9c46968f40df33cd82175baf8a3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Ведерникова Е.В.
+DTEND:20261120T083000Z
+LAST-MODIFIED:20261219T001735Z
+DTSTART:20261120T070000Z
+STATUS:CONFIRMED
+SUMMARY:Психологическая подготовка в спортивной тренировке (Лекция)
+UID:52206e2f28c1c7a2c4a8ffd261737abe@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 322
+DTEND:20261203T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 322
+DTSTART:20261203T052000Z
+STATUS:CONFIRMED
+SUMMARY:Спортивная метрология (Практическое занятие)
+UID:13673fdee09a8d37dd08272065d750e6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
+DTEND:20261217T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 322
+DTSTART:20261217T070000Z
+STATUS:CONFIRMED
+SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
+UID:2227b0a3decc95d99e9d03e007811ef8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
+DTEND:20261224T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 322
+DTSTART:20261224T084500Z
+STATUS:CONFIRMED
+SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
+UID:e06e3e8da689d19ae699559dd8238536@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кадочникова Н.И.\nМесто: корп. 19\, ауд. 180
+DTEND:20261221T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 180
+DTSTART:20261221T110000Z
+STATUS:CONFIRMED
+SUMMARY:Обучение лиц с ОВЗ и особыми образовательными потребностями (Практическое занятие)
+UID:bffd0a1a1bf44e0926a5b95d0b52655c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 159
+DTEND:20261205T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 159
+DTSTART:20261205T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:a80a5ffe26e20a09202a505e037c572e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
+DTEND:20261119T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 322
+DTSTART:20261119T070000Z
+STATUS:CONFIRMED
+SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
+UID:b8c3ff1c8fcfa5b73256ffdbbe0c387a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кадочникова Н.И.\nМесто: корп. 19\, ауд. 180
+DTEND:20261207T141500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 180
+DTSTART:20261207T124500Z
+STATUS:CONFIRMED
+SUMMARY:Обучение лиц с ОВЗ и особыми образовательными потребностями (Практическое занятие)
+UID:83af50f2690f158075051f41960f9a70@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 260
+DTEND:20261215T141500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 260
+DTSTART:20261215T124500Z
+STATUS:CONFIRMED
+SUMMARY:Научно-методическая деятельность (Практическое занятие)
+UID:3c2abf2e9b6604970809392a73e81869@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 159
+DTEND:20261226T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 159
+DTSTART:20261226T084500Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:e6f614a13aa67a5a24dc499717ed22de@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
+DTEND:20261224T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 322
+DTSTART:20261224T070000Z
+STATUS:CONFIRMED
+SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
+UID:b425015e7d8fa63c7e7c2d7b4a243e30@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Овсянникова Е.Ю.\nМесто: корп. 19\, ауд. 159
+DTEND:20261229T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 159
+DTSTART:20261229T070000Z
+STATUS:CONFIRMED
+SUMMARY:Плавание (Практическое занятие)
+UID:c822f2b1633b6e1175b13d86ca663286@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 259
+DTEND:20261225T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 259
+DTSTART:20261225T084500Z
+STATUS:CONFIRMED
+SUMMARY:Спортивная метрология (Практическое занятие)
+UID:6bba7ca908c9d1bf1dd250c4a18bbadc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 304
+DTEND:20261124T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 304
+DTSTART:20261124T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:1a572045fdab586d375ca8ef0e75be45@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 217
+DTEND:20261211T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 217
+DTSTART:20261211T070000Z
+STATUS:CONFIRMED
+SUMMARY:Научно-методическая деятельность (Практическое занятие)
+UID:aeee216c82f4da094d933aeb9c213fa5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ведерникова Е.В.\nМесто: корп. 19\, ауд. 215
 DTEND:20261120T101500Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 215
 DTSTART:20261120T084500Z
 STATUS:CONFIRMED
@@ -630,10 +433,436 @@ SUMMARY:Психологическая подготовка в спортивн�
 UID:cb3d2c5a7a9ce4ecbb244b89b6e8b848@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002454Z
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 260
+DTEND:20261229T141500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 260
+DTSTART:20261229T124500Z
+STATUS:CONFIRMED
+SUMMARY:Научно-методическая деятельность (Практическое занятие)
+UID:ad088e1a737df77ed2cc59fb4ba3b2b7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 260
+DTEND:20261126T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 260
+DTSTART:20261126T052000Z
+STATUS:CONFIRMED
+SUMMARY:Спортивная метрология (Лекция)
+UID:f19194fc1cc626d839720a9f2937871e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 257
+DTEND:20261127T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 257
+DTSTART:20261127T052000Z
+STATUS:CONFIRMED
+SUMMARY:Научно-методическая деятельность (Лекция)
+UID:05bd3001cde3d695618ee1574fbc7b58@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 260
+DTEND:20261218T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 260
+DTSTART:20261218T052000Z
+STATUS:CONFIRMED
+SUMMARY:Спортивная метрология (Практическое занятие)
+UID:0c6cabf44330ea69a46abe5bba47683a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 159
+DTEND:20261226T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 159
+DTSTART:20261226T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:9f3c56ba4da25e0949433be73db94f6e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 257
+DTEND:20261225T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 257
+DTSTART:20261225T070000Z
+STATUS:CONFIRMED
+SUMMARY:Научно-методическая деятельность (Практическое занятие)
+UID:bad84c08d9fd02eae136f60e990395f6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ведерникова Е.В.\nМесто: корп. 19\, ауд. 180
+DTEND:20261125T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 180
+DTSTART:20261125T084500Z
+STATUS:CONFIRMED
+SUMMARY:Психологическая подготовка в спортивной тренировке (Практическое занятие)
+UID:13c15ec6b38a0053aa0fd55b62ad10fa@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 260
+DTEND:20261119T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 260
+DTSTART:20261119T052000Z
+STATUS:CONFIRMED
+SUMMARY:Спортивная метрология (Лекция)
+UID:c03160f8e9ecef29f66c59371df845db@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Овсянникова Е.Ю.\nМесто: корп. 19\, ауд. 159
+DTEND:20261202T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 159
+DTSTART:20261202T070000Z
+STATUS:CONFIRMED
+SUMMARY:Плавание (Практическое занятие)
+UID:9e0b45dc23bf3108356e8180c3336188@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 159
+DTEND:20261128T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 159
+DTSTART:20261128T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:1c6e861275850e7f398634c6707c3374@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Овсянникова Е.Ю.\nМесто: корп. 19\, ауд. 159
+DTEND:20261216T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 159
+DTSTART:20261216T070000Z
+STATUS:CONFIRMED
+SUMMARY:Плавание (Практическое занятие)
+UID:cac49733dfc2a5827198d4428bbef431@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Овсянникова Е.Ю.\nМесто: корп. 19\, ауд. 159
+DTEND:20261208T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 159
+DTSTART:20261208T070000Z
+STATUS:CONFIRMED
+SUMMARY:Плавание (Практическое занятие)
+UID:785bc3c2873e8e49a6646cf774f06962@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 217
+DTEND:20261211T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 217
+DTSTART:20261211T052000Z
+STATUS:CONFIRMED
+SUMMARY:Научно-методическая деятельность (Лекция)
+UID:8a49df9aaa900fe9e546d3ce9b94262e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 257
+DTEND:20261126T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 257
+DTSTART:20261126T070000Z
+STATUS:CONFIRMED
+SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Лекция)
+UID:46d9e3513edbe9d8df13ea62153b9e44@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
+DTEND:20261119T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 322
+DTSTART:20261119T084500Z
+STATUS:CONFIRMED
+SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
+UID:ac3d587c17b3ae659a1749b85cce8148@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 304
+DTEND:20261222T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 304
+DTSTART:20261222T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:7a7f435109ebcdafd8df709425f147c2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Ведерникова Е.В.
+DTEND:20261209T083000Z
+LAST-MODIFIED:20261219T001735Z
+DTSTART:20261209T070000Z
+STATUS:CONFIRMED
+SUMMARY:Психологическая подготовка в спортивной тренировке (Лекция)
+UID:dd09b31102012d72830b02ebdfb6b0e6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 304
+DTEND:20261215T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 304
+DTSTART:20261215T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:4783d0d6daca2b892d981a814f3e55de@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 257
+DTEND:20261127T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 257
+DTSTART:20261127T070000Z
+STATUS:CONFIRMED
+SUMMARY:Научно-методическая деятельность (Практическое занятие)
+UID:620dfd5c6f5468ea824229eff178b632@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кадочникова Н.И.\nМесто: корп. 19\, ауд. 180
+DTEND:20261207T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 180
+DTSTART:20261207T110000Z
+STATUS:CONFIRMED
+SUMMARY:Обучение лиц с ОВЗ и особыми образовательными потребностями (Практическое занятие)
+UID:85f5bb2eeb9238d8fc82110b315ec8d0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Ведерникова Е.В.
+DTEND:20261223T083000Z
+LAST-MODIFIED:20261219T001735Z
+DTSTART:20261223T070000Z
+STATUS:CONFIRMED
+SUMMARY:Психологическая подготовка в спортивной тренировке (Лекция)
+UID:76203f9771c3b671c9d9b35617764c71@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
+DTEND:20261209T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 322
+DTSTART:20261209T110000Z
+STATUS:CONFIRMED
+SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
+UID:906a1c0835d055f8d38561ff70740ae8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Ведерникова Е.В.
+DTEND:20261221T083000Z
+LAST-MODIFIED:20261219T001735Z
+DTSTART:20261221T070000Z
+STATUS:CONFIRMED
+SUMMARY:Психологическая подготовка в спортивной тренировке (Лекция)
+UID:f2bdab5138deec1e379034bbbf36ed84@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 159
+DTEND:20261212T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 159
+DTSTART:20261212T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:cdd91f49f8c557961f5eb56bb7ff1e09@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 304
+DTEND:20261208T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 304
+DTSTART:20261208T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:bff40f9339069659ebe4dd491df5a490@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 179
+DTEND:20261214T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 179
+DTSTART:20261214T070000Z
+STATUS:CONFIRMED
+SUMMARY:Спортивная метрология (Лекция)
+UID:edf0ff2d3a71d3de54af6d84806bb397@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 304
+DTEND:20261201T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 304
+DTSTART:20261201T084500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:00fcf9fad40a3deb7af3521da2fb1f94@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Багина И.С.\nМесто: корп. 19\, ауд. 159
+DTEND:20261121T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 159
+DTSTART:20261121T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Практическое занятие)
+UID:1e9f411f77eb92e79c308010a51928f7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кадочникова Н.И.\nМесто: корп. 19\, ауд. 180
+DTEND:20261221T141500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 180
+DTSTART:20261221T124500Z
+STATUS:CONFIRMED
+SUMMARY:Обучение лиц с ОВЗ и особыми образовательными потребностями (Практическое занятие)
+UID:e35beb3b0b46678d997943024cba1426@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
+DTEND:20261126T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 322
+DTSTART:20261126T084500Z
+STATUS:CONFIRMED
+SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
+UID:482931a5c73a39feb198507e3bc81dde@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
+DTEND:20261127T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 322
+DTSTART:20261127T110000Z
+STATUS:CONFIRMED
+SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
+UID:60c4804c931bbb8f8af501bce456f041@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 259
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 259
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Спортивная метрология (Лекция)
+UID:166bf27c37a38d6b2914d7104b79e927@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вавилов А.Л.\nМесто: корп. 19\, ауд. 322
+DTEND:20261126T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 322
+DTSTART:20261126T110000Z
+STATUS:CONFIRMED
+SUMMARY:Технологии спортивной тренировки в избранном виде спорта (Практическое занятие)
+UID:088301dba25d1c2f763c2aca50d961e4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 260
+DTEND:20261201T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 260
+DTSTART:20261201T110000Z
+STATUS:CONFIRMED
+SUMMARY:Научно-методическая деятельность (Практическое занятие)
+UID:5e80189ecae5f3947eeb123407bfa461@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ведерникова Е.В.\nМесто: корп. 19\, ауд. 215
+DTEND:20261218T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 215
+DTSTART:20261218T084500Z
+STATUS:CONFIRMED
+SUMMARY:Психологическая подготовка в спортивной тренировке (Практическое занятие)
+UID:c363b9c09b80fec4c24712a827642f6f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 260
+DTEND:20261201T141500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 260
+DTSTART:20261201T124500Z
+STATUS:CONFIRMED
+SUMMARY:Научно-методическая деятельность (Практическое занятие)
+UID:f33ce3f972612437bef2b16dc62212ce@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 259
+DTEND:20261120T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 259
+DTSTART:20261120T052000Z
+STATUS:CONFIRMED
+SUMMARY:Спортивная метрология (Практическое занятие)
+UID:a318e82fa3c916d3dabd017de53ad053@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Капустин А.Г.\nМесто: корп. 19\, ауд. 257
+DTEND:20261225T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 257
+DTSTART:20261225T052000Z
+STATUS:CONFIRMED
+SUMMARY:Научно-методическая деятельность (Лекция)
+UID:9a18e04ccaae7804bdb4f214e0ed1ac5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Рябова А.Н.\nМесто: корп. 19\, ауд. 259
+DTEND:20261211T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 19\, ауд. 259
+DTSTART:20261211T110000Z
+STATUS:CONFIRMED
+SUMMARY:Спортивная метрология (Практическое занятие)
+UID:b6f725488024d48e8ab6b662f9f14543@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ведерникова Е.В.\nМесто: корп. 19\, ауд. 180
 DTEND:20261209T101500Z
-LAST-MODIFIED:20261218T002454Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 19\, ауд. 180
 DTSTART:20261209T084500Z
 STATUS:CONFIRMED

@@ -7,4 +7,48 @@ X-WR-CALNAME:ВятГУ ФЛм-2201 (2 подгр.)
 X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+DTSTAMP:20261219T001739Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Валова О.М.\nМесто: корп. 14\, ауд. 311
+DTEND:20261222T155000Z
+LAST-MODIFIED:20261219T001739Z
+LOCATION:корп. 14\, ауд. 311
+DTSTART:20261222T142000Z
+STATUS:CONFIRMED
+SUMMARY:Управление проектной деятельностью (Практическое занятие)
+UID:54a966cdf964d41392ceabd4e5a8248a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001739Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Валова О.М.\nМесто: корп. 14\, ауд. 311
+DTEND:20261222T172500Z
+LAST-MODIFIED:20261219T001739Z
+LOCATION:корп. 14\, ауд. 311
+DTSTART:20261222T155500Z
+STATUS:CONFIRMED
+SUMMARY:Управление проектной деятельностью (Практическое занятие)
+UID:4f30701ecec5710e91d31ee3f2763d4a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001739Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Валова О.М.\nМесто: корп. 14\, ауд. 311
+DTEND:20261225T155000Z
+LAST-MODIFIED:20261219T001739Z
+LOCATION:корп. 14\, ауд. 311
+DTSTART:20261225T142000Z
+STATUS:CONFIRMED
+SUMMARY:Управление проектной деятельностью (Практическое занятие)
+UID:eb173fb8b9d8cb4df772c7c7608efe03@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001739Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Валова О.М.\nМесто: корп. 14\, ауд. 311
+DTEND:20261225T172500Z
+LAST-MODIFIED:20261219T001739Z
+LOCATION:корп. 14\, ауд. 311
+DTSTART:20261225T155500Z
+STATUS:CONFIRMED
+SUMMARY:Управление проектной деятельностью (Практическое занятие)
+UID:3c8f30f154b044b311bf0dfb599ce495@vyatsu.schedule
+END:VEVENT
 END:VCALENDAR

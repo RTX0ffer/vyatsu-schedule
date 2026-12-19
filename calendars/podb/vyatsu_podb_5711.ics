@@ -7,4 +7,26 @@ X-WR-CALNAME:Расписание ВятГУ ПОДб-5711
 X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шихалеев А.Д.\nМесто: корп. 19\, ауд. 178
+DTEND:20261229T083000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 19\, ауд. 178
+DTSTART:20261229T070000Z
+STATUS:CONFIRMED
+SUMMARY:Обеспечение комплексной безопасности детей. Методика обучения (Практическое занятие)
+UID:03bd02592958ff17e903d8ef25782e72@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Шихалеев А.Д.\nМесто: корп. 19\, ауд. 178
+DTEND:20261229T101500Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 19\, ауд. 178
+DTSTART:20261229T084500Z
+STATUS:CONFIRMED
+SUMMARY:Обеспечение комплексной безопасности детей. Методика обучения (Практическое занятие)
+UID:c86723526b84cc03a9304720d45026e5@vyatsu.schedule
+END:VEVENT
 END:VCALENDAR

@@ -7,4 +7,114 @@ X-WR-CALNAME:ВятГУ ПОДб-5707 (2 подгр.)
 X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nМесто: корп. 16\, ауд. 302
+DTEND:20261229T065000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 16\, ауд. 302
+DTSTART:20261229T052000Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютерных сетей (Лабораторная работа)
+UID:229ea5bfdcbd126bd6793e991d984a12@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Широков Д.В.\nМесто: корп. 14\, ауд. 210
+DTEND:20261229T123000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 210
+DTSTART:20261229T110000Z
+STATUS:CONFIRMED
+SUMMARY:Математическая логика и теория алгоритмов (Практическое занятие)
+UID:088ebbdda13ac06be297927f30d6e5ba@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Широков Д.В.\nМесто: корп. 14\, ауд. 210
+DTEND:20261229T141500Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 210
+DTSTART:20261229T124500Z
+STATUS:CONFIRMED
+SUMMARY:Математическая логика и теория алгоритмов (Практическое занятие)
+UID:33ffdadaef08266e4fa5b3a3bc0bd343@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nМесто: корп. 16\, ауд. 302
+DTEND:20261229T083000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 16\, ауд. 302
+DTSTART:20261229T070000Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютерных сетей (Лабораторная работа)
+UID:689cf57bdd2df8225f7c55f0e5053454@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лялин А.В.\nМесто: корп. 14\, ауд. 329
+DTEND:20261228T083000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 329
+DTSTART:20261228T070000Z
+STATUS:CONFIRMED
+SUMMARY:Системы искусственного интеллекта (Лекция)
+UID:48d41598c28b9312c349fdc52030a683@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Ляпунов Д.Ю.\nМесто: корп. 14\, ауд. 334
+DTEND:20261228T101500Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 334
+DTSTART:20261228T084500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютерных сетей (Лекция)
+UID:2b2baae200a028affb1360a736986a3d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Лялин А.В.\nМесто: корп. 16\, ауд. 320
+DTEND:20261230T123000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 16\, ауд. 320
+DTSTART:20261230T110000Z
+STATUS:CONFIRMED
+SUMMARY:Системы искусственного интеллекта (Лабораторная работа)
+UID:b31b71e88224ca3d00a5209292cf4a18@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Лялин А.В.\nМесто: корп. 16\, ауд. 320
+DTEND:20261229T101500Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 16\, ауд. 320
+DTSTART:20261229T084500Z
+STATUS:CONFIRMED
+SUMMARY:Системы искусственного интеллекта (Лабораторная работа)
+UID:8735ea4001510c20c8aa80e55acb6e5a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Лялин А.В.\nМесто: корп. 16\, ауд. 320
+DTEND:20261230T141500Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 16\, ауд. 320
+DTSTART:20261230T124500Z
+STATUS:CONFIRMED
+SUMMARY:Системы искусственного интеллекта (Лабораторная работа)
+UID:a5c215d700459b441763f87f6e6d67f1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лялин А.В.\nМесто: корп. 14\, ауд. 329
+DTEND:20261228T065000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 329
+DTSTART:20261228T052000Z
+STATUS:CONFIRMED
+SUMMARY:Системы искусственного интеллекта (Лекция)
+UID:641d6b47bbe18328b1b0871448f765a4@vyatsu.schedule
+END:VEVENT
 END:VCALENDAR

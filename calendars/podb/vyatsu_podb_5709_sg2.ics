@@ -7,4 +7,37 @@ X-WR-CALNAME:ВятГУ ПОДб-5709 (2 подгр.)
 X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Калинин А.А.\nМесто: корп. 14\, ауд. 319
+DTEND:20261228T083000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 319
+DTSTART:20261228T070000Z
+STATUS:CONFIRMED
+SUMMARY:Современный русский язык (Лекция)
+UID:afb093ffe16f7ac09284a08063730b4e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Калинин А.А.\nМесто: корп. 14\, ауд. 319
+DTEND:20261228T101500Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 319
+DTSTART:20261228T084500Z
+STATUS:CONFIRMED
+SUMMARY:Современный русский язык (Практическое занятие)
+UID:3e74998f3c35a7d063cbbae44adffacf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Черниговский Д.Н.\nМесто: корп. 14\, ауд. 324
+DTEND:20261228T123000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 324
+DTSTART:20261228T110000Z
+STATUS:CONFIRMED
+SUMMARY:История русской литературной критики (Практическое занятие)
+UID:628594700dae98b5c0ddd4c8d64bca22@vyatsu.schedule
+END:VEVENT
 END:VCALENDAR

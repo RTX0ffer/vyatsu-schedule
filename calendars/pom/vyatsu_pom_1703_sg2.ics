@@ -8,10 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
+DTSTAMP:20261219T001738Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Симонова Г.И.\nМесто: корп. 15\, ауд. 430
 DTEND:20261209T141500Z
-LAST-MODIFIED:20261218T002456Z
+LAST-MODIFIED:20261219T001738Z
 LOCATION:корп. 15\, ауд. 430
 DTSTART:20261209T124500Z
 STATUS:CONFIRMED
@@ -19,32 +19,21 @@ SUMMARY:Методология педагогических исследован
 UID:4bd620eba5a6a391270a526dcc3762b0@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 219
-DTEND:20261208T172500Z
-LAST-MODIFIED:20261218T002456Z
-LOCATION:корп. 14\, ауд. 219
-DTSTART:20261208T155500Z
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Толмачева М.И.\nМесто: корп. 14\, ауд. 247
+DTEND:20261229T155000Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 14\, ауд. 247
+DTSTART:20261229T142000Z
 STATUS:CONFIRMED
-SUMMARY:Менеджмент в образовании (Практическое занятие)
-UID:9682475cc5625b207d2eda332315c701@vyatsu.schedule
+SUMMARY:Методика изучения естественных наук в вузе (Практическое занятие)
+UID:e9d23ddbeed4e70689e4314df88bdcd2@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 407
-DTEND:20261214T172500Z
-LAST-MODIFIED:20261218T002456Z
-LOCATION:корп. 2\, ауд. 407
-DTSTART:20261214T155500Z
-STATUS:CONFIRMED
-SUMMARY:Управление педагогическим проектом (Практическое занятие)
-UID:cd2dc5ba1fd749a9a378c681fe65f2f2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
+DTSTAMP:20261219T001738Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 407
 DTEND:20261214T155000Z
-LAST-MODIFIED:20261218T002456Z
+LAST-MODIFIED:20261219T001738Z
 LOCATION:корп. 2\, ауд. 407
 DTSTART:20261214T142000Z
 STATUS:CONFIRMED
@@ -52,32 +41,21 @@ SUMMARY:Управление педагогическим проектом (Ле
 UID:faae2acbac5a7c268f1b44fa142e5e54@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тютюнник С.И.\nМесто: корп. 1\, ауд. 236
-DTEND:20261217T155000Z
-LAST-MODIFIED:20261218T002456Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261217T142000Z
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 211
+DTEND:20261224T172500Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 14\, ауд. 211
+DTSTART:20261224T155500Z
 STATUS:CONFIRMED
-SUMMARY:Иностранный язык в профессиональной деятельности (Практическое занятие)
-UID:7146eb72fc78d3ac454ea6ce080b866c@vyatsu.schedule
+SUMMARY:Менеджмент в образовании (Практическое занятие)
+UID:2284f867d31b1c022e06de8fc1ef983a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сауров Ю.А.\nМесто: корп. 1\, ауд. 222
-DTEND:20261218T155000Z
-LAST-MODIFIED:20261218T002456Z
-LOCATION:корп. 1\, ауд. 222
-DTSTART:20261218T142000Z
-STATUS:CONFIRMED
-SUMMARY:Методология естественнонаучного образования (Лекция)
-UID:42f80b3302f0f2bd9942bafb1a51f93a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
+DTSTAMP:20261219T001738Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Симонова Г.И.\nМесто: корп. 15\, ауд. 430
 DTEND:20261209T155000Z
-LAST-MODIFIED:20261218T002456Z
+LAST-MODIFIED:20261219T001738Z
 LOCATION:корп. 15\, ауд. 430
 DTSTART:20261209T142000Z
 STATUS:CONFIRMED
@@ -85,76 +63,21 @@ SUMMARY:Методология педагогических исследован
 UID:4b6f0fed613d8e339afd564a0823221f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Симонова Г.И.\nМесто: корп. 15\, ауд. 430
-DTEND:20261209T172500Z
-LAST-MODIFIED:20261218T002456Z
-LOCATION:корп. 15\, ауд. 430
-DTSTART:20261209T155500Z
-STATUS:CONFIRMED
-SUMMARY:Методология педагогических исследований (Практическое занятие)
-UID:859b8f3de60ea1e58adc3d6f353fd494@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 211
-DTEND:20261210T172500Z
-LAST-MODIFIED:20261218T002456Z
-LOCATION:корп. 14\, ауд. 211
-DTSTART:20261210T155500Z
-STATUS:CONFIRMED
-SUMMARY:Менеджмент в образовании (Практическое занятие)
-UID:89fdc9d89fd45b05b4f8047f7fee12c8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сауров Ю.А.\nМесто: корп. 1\, ауд. 222
-DTEND:20261211T155000Z
-LAST-MODIFIED:20261218T002456Z
-LOCATION:корп. 1\, ауд. 222
-DTSTART:20261211T142000Z
-STATUS:CONFIRMED
-SUMMARY:Методология естественнонаучного образования (Лекция)
-UID:9bbec881a3cb0d99a450ee3acef24ca1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Толмачева М.И.\nМесто: корп. 14\, ауд. 247
-DTEND:20261215T155000Z
-LAST-MODIFIED:20261218T002456Z
-LOCATION:корп. 14\, ауд. 247
-DTSTART:20261215T142000Z
-STATUS:CONFIRMED
-SUMMARY:Методика изучения естественных наук в вузе (Практическое занятие)
-UID:d01ac1c1278aa74f9d5a1c19295afffa@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
+DTSTAMP:20261219T001738Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 219
-DTEND:20261208T155000Z
-LAST-MODIFIED:20261218T002456Z
+DTEND:20261222T155000Z
+LAST-MODIFIED:20261219T001738Z
 LOCATION:корп. 14\, ауд. 219
-DTSTART:20261208T142000Z
+DTSTART:20261222T142000Z
 STATUS:CONFIRMED
 SUMMARY:Управление педагогическим проектом (Практическое занятие)
-UID:2af0bf38e1d8e07aac79aa76c39dcdde@vyatsu.schedule
+UID:eb4a659c016557bb8a22bb510855d0a4@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тютюнник С.И.\nМесто: корп. 1\, ауд. 236
-DTEND:20261217T172500Z
-LAST-MODIFIED:20261218T002456Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261217T155500Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык в профессиональной деятельности (Практическое занятие)
-UID:bb149ff4d78ecb58252ffe9666cb23f3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
+DTSTAMP:20261219T001738Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сауров Ю.А.\nМесто: корп. 1\, ауд. 222
 DTEND:20261211T172500Z
-LAST-MODIFIED:20261218T002456Z
+LAST-MODIFIED:20261219T001738Z
 LOCATION:корп. 1\, ауд. 222
 DTSTART:20261211T155500Z
 STATUS:CONFIRMED
@@ -162,21 +85,131 @@ SUMMARY:Методология естественнонаучного образ
 UID:a1acfa20f5048a18d537454361302115@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Толмачева М.И.\nМесто: корп. 14\, ауд. 247
-DTEND:20261207T155000Z
-LAST-MODIFIED:20261218T002456Z
-LOCATION:корп. 14\, ауд. 247
-DTSTART:20261207T142000Z
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 407
+DTEND:20261228T155000Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 2\, ауд. 407
+DTSTART:20261228T142000Z
 STATUS:CONFIRMED
-SUMMARY:Методика изучения естественных наук в вузе (Лекция)
-UID:f54597fb989e4f5e2336168574769e06@vyatsu.schedule
+SUMMARY:Управление педагогическим проектом (Лекция)
+UID:779649ff5b8cff8743bbdd501930b151@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 211
+DTEND:20261210T172500Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 14\, ауд. 211
+DTSTART:20261210T155500Z
+STATUS:CONFIRMED
+SUMMARY:Менеджмент в образовании (Практическое занятие)
+UID:89fdc9d89fd45b05b4f8047f7fee12c8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Симонова Г.И.\nМесто: корп. 15\, ауд. 430
+DTEND:20261223T141500Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 15\, ауд. 430
+DTSTART:20261223T124500Z
+STATUS:CONFIRMED
+SUMMARY:Методология педагогических исследований (Лекция)
+UID:607717ddd120bce88f4fdf7651b7b85f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Симонова Г.И.\nМесто: корп. 15\, ауд. 430
+DTEND:20261223T172500Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 15\, ауд. 430
+DTSTART:20261223T155500Z
+STATUS:CONFIRMED
+SUMMARY:Методология педагогических исследований (Практическое занятие)
+UID:9d5132368e00706e0d1cb66615cf8ebd@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тютюнник С.И.\nМесто: корп. 1\, ауд. 236
+DTEND:20261217T155000Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261217T142000Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык в профессиональной деятельности (Практическое занятие)
+UID:7146eb72fc78d3ac454ea6ce080b866c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 219
+DTEND:20261222T172500Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 14\, ауд. 219
+DTSTART:20261222T155500Z
+STATUS:CONFIRMED
+SUMMARY:Менеджмент в образовании (Практическое занятие)
+UID:6c2fa94c0037639d89bfdc708a0e5ef3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Симонова Г.И.\nМесто: корп. 15\, ауд. 430
+DTEND:20261209T172500Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 15\, ауд. 430
+DTSTART:20261209T155500Z
+STATUS:CONFIRMED
+SUMMARY:Методология педагогических исследований (Практическое занятие)
+UID:859b8f3de60ea1e58adc3d6f353fd494@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сауров Ю.А.\nМесто: корп. 1\, ауд. 222
+DTEND:20261225T155000Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 1\, ауд. 222
+DTSTART:20261225T142000Z
+STATUS:CONFIRMED
+SUMMARY:Методология естественнонаучного образования (Лекция)
+UID:a4de5027146e8bba6d6edb6ed6888af5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Толмачева М.И.\nМесто: корп. 14\, ауд. 247
+DTEND:20261215T155000Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 14\, ауд. 247
+DTSTART:20261215T142000Z
+STATUS:CONFIRMED
+SUMMARY:Методика изучения естественных наук в вузе (Практическое занятие)
+UID:d01ac1c1278aa74f9d5a1c19295afffa@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Симонова Г.И.\nМесто: корп. 15\, ауд. 430
+DTEND:20261223T155000Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 15\, ауд. 430
+DTSTART:20261223T142000Z
+STATUS:CONFIRMED
+SUMMARY:Методология педагогических исследований (Практическое занятие)
+UID:328f1ac9348c08e0f4034e0f3839c3bb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Толмачева М.И.\nМесто: корп. 14\, ауд. 247
+DTEND:20261221T155000Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 14\, ауд. 247
+DTSTART:20261221T142000Z
+STATUS:CONFIRMED
+SUMMARY:Методика изучения естественных наук в вузе (Лекция)
+UID:94e08a5dd5d9a08355802a6a93d3fd6a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Толмачева М.И.\nМесто: корп. 14\, ауд. 247
 DTEND:20261207T172500Z
-LAST-MODIFIED:20261218T002456Z
+LAST-MODIFIED:20261219T001738Z
 LOCATION:корп. 14\, ауд. 247
 DTSTART:20261207T155500Z
 STATUS:CONFIRMED
@@ -184,10 +217,76 @@ SUMMARY:Методика изучения естественных наук в �
 UID:af3b2541403d9e80067827330512c4c9@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 211
+DTEND:20261224T155000Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 14\, ауд. 211
+DTSTART:20261224T142000Z
+STATUS:CONFIRMED
+SUMMARY:Менеджмент в образовании (Практическое занятие)
+UID:ad0600817bc4324079321096347c4a32@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 407
+DTEND:20261228T172500Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 2\, ауд. 407
+DTSTART:20261228T155500Z
+STATUS:CONFIRMED
+SUMMARY:Управление педагогическим проектом (Практическое занятие)
+UID:cc339480bf35b4d36fd93817829842ef@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сауров Ю.А.\nМесто: корп. 1\, ауд. 222
+DTEND:20261211T155000Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 1\, ауд. 222
+DTSTART:20261211T142000Z
+STATUS:CONFIRMED
+SUMMARY:Методология естественнонаучного образования (Лекция)
+UID:9bbec881a3cb0d99a450ee3acef24ca1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 219
+DTEND:20261208T155000Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 14\, ауд. 219
+DTSTART:20261208T142000Z
+STATUS:CONFIRMED
+SUMMARY:Управление педагогическим проектом (Практическое занятие)
+UID:2af0bf38e1d8e07aac79aa76c39dcdde@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сауров Ю.А.\nМесто: корп. 1\, ауд. 222
+DTEND:20261218T172500Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 1\, ауд. 222
+DTSTART:20261218T155500Z
+STATUS:CONFIRMED
+SUMMARY:Методология естественнонаучного образования (Практическое занятие)
+UID:b71de676cfb459f3cff7aadc49a56a15@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Толмачева М.И.\nМесто: корп. 14\, ауд. 247
+DTEND:20261207T155000Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 14\, ауд. 247
+DTSTART:20261207T142000Z
+STATUS:CONFIRMED
+SUMMARY:Методика изучения естественных наук в вузе (Лекция)
+UID:f54597fb989e4f5e2336168574769e06@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 211
 DTEND:20261210T155000Z
-LAST-MODIFIED:20261218T002456Z
+LAST-MODIFIED:20261219T001738Z
 LOCATION:корп. 14\, ауд. 211
 DTSTART:20261210T142000Z
 STATUS:CONFIRMED
@@ -195,14 +294,69 @@ SUMMARY:Менеджмент в образовании (Практическое
 UID:50468e55746ed7c8b20089ba9a39a077@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002456Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сауров Ю.А.\nМесто: корп. 1\, ауд. 222
-DTEND:20261218T172500Z
-LAST-MODIFIED:20261218T002456Z
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 14\, ауд. 219
+DTEND:20261208T172500Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 14\, ауд. 219
+DTSTART:20261208T155500Z
+STATUS:CONFIRMED
+SUMMARY:Менеджмент в образовании (Практическое занятие)
+UID:9682475cc5625b207d2eda332315c701@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Набоких А.А.\nМесто: корп. 2\, ауд. 407
+DTEND:20261214T172500Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 2\, ауд. 407
+DTSTART:20261214T155500Z
+STATUS:CONFIRMED
+SUMMARY:Управление педагогическим проектом (Практическое занятие)
+UID:cd2dc5ba1fd749a9a378c681fe65f2f2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сауров Ю.А.\nМесто: корп. 1\, ауд. 222
+DTEND:20261218T155000Z
+LAST-MODIFIED:20261219T001738Z
 LOCATION:корп. 1\, ауд. 222
-DTSTART:20261218T155500Z
+DTSTART:20261218T142000Z
+STATUS:CONFIRMED
+SUMMARY:Методология естественнонаучного образования (Лекция)
+UID:42f80b3302f0f2bd9942bafb1a51f93a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сауров Ю.А.\nМесто: корп. 1\, ауд. 222
+DTEND:20261225T172500Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 1\, ауд. 222
+DTSTART:20261225T155500Z
 STATUS:CONFIRMED
 SUMMARY:Методология естественнонаучного образования (Практическое занятие)
-UID:b71de676cfb459f3cff7aadc49a56a15@vyatsu.schedule
+UID:93068eac735dd86897964372c40fa548@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тютюнник С.И.\nМесто: корп. 1\, ауд. 236
+DTEND:20261217T172500Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261217T155500Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык в профессиональной деятельности (Практическое занятие)
+UID:bb149ff4d78ecb58252ffe9666cb23f3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001738Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Толмачева М.И.\nМесто: корп. 14\, ауд. 247
+DTEND:20261221T172500Z
+LAST-MODIFIED:20261219T001738Z
+LOCATION:корп. 14\, ауд. 247
+DTSTART:20261221T155500Z
+STATUS:CONFIRMED
+SUMMARY:Методика изучения естественных наук в вузе (Практическое занятие)
+UID:831e01d24b99e1acffadf2e4973ab33a@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR

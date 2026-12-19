@@ -8,10 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зонов А.В.\nМесто: корп. 1\, ауд. 529
 DTEND:20261208T123000Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 1\, ауд. 529
 DTSTART:20261208T110000Z
 STATUS:CONFIRMED
@@ -19,32 +19,10 @@ SUMMARY:Безопасность жизнедеятельности (Практ�
 UID:9483fe428949b6a276511430d005f3a4@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 211
-DTEND:20261210T123000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 211
-DTSTART:20261210T110000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Практическое занятие)
-UID:e1cfb2905aba82b50c278997d81ccf90@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Липовченко А.Н.\nМесто: корп. 17\, ауд. 456
-DTEND:20261128T101500Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 17\, ауд. 456
-DTSTART:20261128T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Практическое занятие)
-UID:c48feb5c065cfd1e1b59851e43a1638c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Банников И.К.\nМесто: корп. 1\, ауд. 236
 DTEND:20261216T083000Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 1\, ауд. 236
 DTSTART:20261216T070000Z
 STATUS:CONFIRMED
@@ -52,31 +30,20 @@ SUMMARY:Интернет-коммуникации (Лекция)
 UID:6e9b7fc4cebf60e6a0fe2a3dc7833783@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Банников И.К.\nМесто: корп. 1\, ауд. 236
-DTEND:20261202T101500Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261202T084500Z
-STATUS:CONFIRMED
-SUMMARY:Интернет-коммуникации (Практическое занятие)
-UID:4e9473dab45af74d7e6ed934e4b968d1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Кузьмина М.В.
 DTEND:20261215T101500Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 DTSTART:20261215T084500Z
 STATUS:CONFIRMED
 SUMMARY:Цифровые технологии в профессиональной деятельности (Лекция)
 UID:7cece90d58ca62b16438c121d5c84998@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 338
 DTEND:20261126T065000Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 338
 DTSTART:20261126T052000Z
 STATUS:CONFIRMED
@@ -84,10 +51,10 @@ SUMMARY:История России (Лекция)
 UID:baf5de98f23536fa2914e7e8c61d8b5c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Булдакова Ю.В.\nМесто: корп. 14\, ауд. 311
 DTEND:20261125T123000Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 311
 DTSTART:20261125T110000Z
 STATUS:CONFIRMED
@@ -95,54 +62,10 @@ SUMMARY:Язык и стиль современных средств массо�
 UID:b93c336294819c206bc320c24b46e62b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасова А.А.\nПодгруппа: 1\nМесто: корп. 19\, ауд. 206
-DTEND:20261201T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 19\, ауд. 206
-DTSTART:20261201T070000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:8a1b516726955848b2990037b5706d7d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Городилова Т.С.\nМесто: корп. 14\, ауд. 338
-DTEND:20261201T123000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 338
-DTSTART:20261201T110000Z
-STATUS:CONFIRMED
-SUMMARY:Философия (Практическое занятие)
-UID:e3bee4ea58692a15aedc3ccc08509475@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зонов А.В.\nМесто: корп. 1\, ауд. 529
-DTEND:20261208T141500Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 1\, ауд. 529
-DTSTART:20261208T124500Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
-UID:03c9903c9e38626d3a327b81c4e2234c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Банников И.К.\nМесто: корп. 14\, ауд. 334
-DTEND:20261207T065000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 334
-DTSTART:20261207T052000Z
-STATUS:CONFIRMED
-SUMMARY:Интернет-коммуникации (Лекция)
-UID:cca3de2df03a357671e2859ffb53fd93@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Липовченко А.Н.\nМесто: корп. 14\, ауд. 209
 DTEND:20261212T065000Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 209
 DTSTART:20261212T052000Z
 STATUS:CONFIRMED
@@ -150,21 +73,21 @@ SUMMARY:Основы композиции\, рисунка\, живописи в
 UID:8e1648967282922b103ba53effc7341c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Маслова А.Г.\nМесто: корп. 14\, ауд. 329
-DTEND:20261214T101500Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 329
-DTSTART:20261214T084500Z
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Липовченко А.Н.\nМесто: корп. 14\, ауд. 209
+DTEND:20261226T065000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 209
+DTSTART:20261226T052000Z
 STATUS:CONFIRMED
-SUMMARY:Теория и история литературы (Лекция)
-UID:ce736cb7b2dfb7bfcf7b4adaff8faced@vyatsu.schedule
+SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Лекция)
+UID:20a18b58b7fd39be7124b3cca7442850@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Городилова Т.С.\nМесто: корп. 14\, ауд. 338
 DTEND:20261215T123000Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 338
 DTSTART:20261215T110000Z
 STATUS:CONFIRMED
@@ -172,21 +95,32 @@ SUMMARY:Философия (Практическое занятие)
 UID:8eba9b585ccd50adb78c859b3f9300ea@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мешенина Н.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 108
-DTEND:20261208T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 108
-DTSTART:20261208T070000Z
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Банников И.К.\nМесто: корп. 14\, ауд. 334
+DTEND:20261207T065000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 334
+DTSTART:20261207T052000Z
 STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:00ac5232b09305391f3b42f2f1ec4173@vyatsu.schedule
+SUMMARY:Интернет-коммуникации (Лекция)
+UID:cca3de2df03a357671e2859ffb53fd93@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Маслова А.Г.\nМесто: корп. 14\, ауд. 329
+DTEND:20261214T101500Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 329
+DTSTART:20261214T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и история литературы (Лекция)
+UID:ce736cb7b2dfb7bfcf7b4adaff8faced@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зонов А.В.\nМесто: корп. 1\, ауд. 529
 DTEND:20261124T141500Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 1\, ауд. 529
 DTSTART:20261124T124500Z
 STATUS:CONFIRMED
@@ -194,31 +128,10 @@ SUMMARY:Безопасность жизнедеятельности (Практ�
 UID:90d6f971ab36f3032b3f1a26dc90ee5d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Синцова А.К.\nМесто: корп. 14\, ауд. 114
-DTEND:20261126T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 114
-DTSTART:20261126T070000Z
-STATUS:CONFIRMED
-SUMMARY:Экономика (Практическое занятие)
-UID:f7354e55ab46bc6d6ae794c3aa73d2c4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Кузьмина М.В.
-DTEND:20261201T101500Z
-LAST-MODIFIED:20261218T002452Z
-DTSTART:20261201T084500Z
-STATUS:CONFIRMED
-SUMMARY:Цифровые технологии в профессиональной деятельности (Лекция)
-UID:937639d246905caad0cf0541c00093f0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кузьмина М.В.\nМесто: корп. 16\, ауд. 302
 DTEND:20261215T141500Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 16\, ауд. 302
 DTSTART:20261215T124500Z
 STATUS:CONFIRMED
@@ -226,43 +139,21 @@ SUMMARY:Цифровые технологии в профессионально�
 UID:0d6af65996f56646879ba9f1b61770eb@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Липовченко А.Н.\nМесто: корп. 17\, ауд. 456
-DTEND:20261212T101500Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 17\, ауд. 456
-DTSTART:20261212T084500Z
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Городилова Т.С.\nМесто: корп. 14\, ауд. 324
+DTEND:20261223T101500Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 324
+DTSTART:20261223T084500Z
 STATUS:CONFIRMED
-SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Практическое занятие)
-UID:cbc1418acd8ece4074fe69e8305da910@vyatsu.schedule
+SUMMARY:Философия (Практическое занятие)
+UID:4bdc34e954e0b83d4da8ae6c3a285754@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 211
-DTEND:20261217T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 211
-DTSTART:20261217T070000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Практическое занятие)
-UID:6a503f18560b6ce91b7d688ff4552d45@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Банников И.К.\nМесто: корп. 1\, ауд. 236
-DTEND:20261202T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261202T070000Z
-STATUS:CONFIRMED
-SUMMARY:Интернет-коммуникации (Лекция)
-UID:2c4a93b712cf854f4626d8fd981201a9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Маслова А.Г.\nМесто: корп. 14\, ауд. 329
 DTEND:20261207T123000Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 329
 DTSTART:20261207T110000Z
 STATUS:CONFIRMED
@@ -270,10 +161,10 @@ SUMMARY:Теория и история литературы (Лекция)
 UID:12f4d43de7e2b3b91d9afd1788c7d853@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кузьмина М.В.\nМесто: корп. 16\, ауд. 302
 DTEND:20261201T141500Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 16\, ауд. 302
 DTSTART:20261201T124500Z
 STATUS:CONFIRMED
@@ -281,43 +172,10 @@ SUMMARY:Цифровые технологии в профессионально�
 UID:da3288e2c7406b1ca420df7441b90e5b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Синцова А.К.\nМесто: корп. 14\, ауд. 334
-DTEND:20261130T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 334
-DTSTART:20261130T070000Z
-STATUS:CONFIRMED
-SUMMARY:Экономика (Практическое занятие)
-UID:ad434bef8515723c014ec6aa6aa12fc7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Маслова А.Г.\nМесто: корп. 14\, ауд. 328
-DTEND:20261123T101500Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 328
-DTSTART:20261123T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория и история литературы (Практическое занятие)
-UID:642595c0100a1b42b4c0eabc22e9c07e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 211
-DTEND:20261203T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 211
-DTSTART:20261203T070000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Практическое занятие)
-UID:9835660b077c71bce3c93fea96b196d9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Булдакова Ю.В.\nМесто: корп. 14\, ауд. 329
 DTEND:20261124T101500Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 329
 DTSTART:20261124T084500Z
 STATUS:CONFIRMED
@@ -325,65 +183,10 @@ SUMMARY:Язык и стиль современных средств массо�
 UID:e775333dc05ef81c1988e03be822b8dd@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Маслова А.Г.\nМесто: корп. 14\, ауд. 328
-DTEND:20261207T101500Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 328
-DTSTART:20261207T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория и история литературы (Практическое занятие)
-UID:3be5f8b733eeb414ac7841ede4d51296@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 338
-DTEND:20261210T065000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 338
-DTSTART:20261210T052000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:be8959ac0478d7d55e7b7fcc9f6a85ad@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Булдакова Ю.В.\nМесто: корп. 14\, ауд. 311
-DTEND:20261209T123000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 311
-DTSTART:20261209T110000Z
-STATUS:CONFIRMED
-SUMMARY:Язык и стиль современных средств массовой коммуникации (Практическое занятие)
-UID:e8dc67d93f838ccdb9fc17a17349a8fe@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Булдакова Ю.В.\nМесто: корп. 14\, ауд. 329
-DTEND:20261208T101500Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 329
-DTSTART:20261208T084500Z
-STATUS:CONFIRMED
-SUMMARY:Язык и стиль современных средств массовой коммуникации (Лекция)
-UID:901a7814ba5c20707c2b42779b5cc71b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 338
-DTEND:20261203T065000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 338
-DTSTART:20261203T052000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:28f88217fbea43143cce3ab4f64a2a4e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Синцова А.К.\nМесто: корп. 14\, ауд. 334
 DTEND:20261214T083000Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 334
 DTSTART:20261214T070000Z
 STATUS:CONFIRMED
@@ -391,21 +194,21 @@ SUMMARY:Экономика (Практическое занятие)
 UID:623695c089617135ef45ad0baf74fb84@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Липовченко А.Н.\nМесто: корп. 14\, ауд. 209
-DTEND:20261128T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 209
-DTSTART:20261128T070000Z
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Липовченко А.Н.\nМесто: корп. 17\, ауд. 456
+DTEND:20261226T123000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 17\, ауд. 456
+DTSTART:20261226T110000Z
 STATUS:CONFIRMED
-SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Лекция)
-UID:daf44eda02ed3f2e653ff264e1c9ff72@vyatsu.schedule
+SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Практическое занятие)
+UID:a0836b09bb523b4a5dff63fcc9cbd07b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Липовченко А.Н.\nМесто: корп. 14\, ауд. 209
 DTEND:20261128T065000Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 209
 DTSTART:20261128T052000Z
 STATUS:CONFIRMED
@@ -413,32 +216,10 @@ SUMMARY:Основы композиции\, рисунка\, живописи в
 UID:ad22b2426597ec70dbe0ab31177fb38a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Липовченко А.Н.\nМесто: корп. 17\, ауд. 456
-DTEND:20261212T123000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 17\, ауд. 456
-DTSTART:20261212T110000Z
-STATUS:CONFIRMED
-SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Практическое занятие)
-UID:4521ec34c39f1bdf6c93ed3548f58f03@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Банников И.К.\nМесто: корп. 14\, ауд. 334
-DTEND:20261123T065000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 334
-DTSTART:20261123T052000Z
-STATUS:CONFIRMED
-SUMMARY:Интернет-коммуникации (Лекция)
-UID:e13d90914a14b1b766d9b35789591c95@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зонов А.В.\nМесто: корп. 1\, ауд. 529
 DTEND:20261124T123000Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 1\, ауд. 529
 DTSTART:20261124T110000Z
 STATUS:CONFIRMED
@@ -446,65 +227,21 @@ SUMMARY:Безопасность жизнедеятельности (Практ�
 UID:9325d0d8f1f050bd9680e76233ed45c0@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мешенина Н.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 108
-DTEND:20261124T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 108
-DTSTART:20261124T070000Z
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зонов А.В.\nМесто: корп. 1\, ауд. 529
+DTEND:20261222T141500Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 1\, ауд. 529
+DTSTART:20261222T124500Z
 STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:4c64df7d157f9956cb1ddc3ba53a04a6@vyatsu.schedule
+SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
+UID:49fff1e0fbb09dfb0cb7f496be13ea13@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Липовченко А.Н.\nМесто: корп. 14\, ауд. 209
-DTEND:20261212T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 209
-DTSTART:20261212T070000Z
-STATUS:CONFIRMED
-SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Лекция)
-UID:85e550ec2cd2215b57989000438081a5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 211
-DTEND:20261119T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 211
-DTSTART:20261119T070000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Практическое занятие)
-UID:d287decad640ac90ce8a82ab4574f180@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасова А.А.\nПодгруппа: 1\nМесто: корп. 19\, ауд. 206
-DTEND:20261208T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 19\, ауд. 206
-DTSTART:20261208T070000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:9b029837f4b4819759c8b2abf2ff0ce2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасова А.А.\nПодгруппа: 1\nМесто: корп. 19\, ауд. 206
-DTEND:20261124T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 19\, ауд. 206
-DTSTART:20261124T070000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:435de91b9daad43fa44caf8433309f52@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Банников И.К.\nМесто: корп. 1\, ауд. 236
 DTEND:20261216T101500Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 1\, ауд. 236
 DTSTART:20261216T084500Z
 STATUS:CONFIRMED
@@ -512,10 +249,21 @@ SUMMARY:Интернет-коммуникации (Практическое за
 UID:faf504534e78647cab174175fe133b8d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зонов А.В.\nМесто: корп. 1\, ауд. 529
+DTEND:20261222T123000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 1\, ауд. 529
+DTSTART:20261222T110000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
+UID:93927eae1bfd5c8dc3a2aa91de714ceb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Маслова А.Г.\nМесто: корп. 14\, ауд. 329
 DTEND:20261123T123000Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 329
 DTSTART:20261123T110000Z
 STATUS:CONFIRMED
@@ -523,10 +271,10 @@ SUMMARY:Теория и история литературы (Лекция)
 UID:89cf2554266f1788a5ea81ac51e24206@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Городилова Т.С.\nМесто: корп. 14\, ауд. 324
 DTEND:20261125T101500Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 324
 DTSTART:20261125T084500Z
 STATUS:CONFIRMED
@@ -534,54 +282,21 @@ SUMMARY:Философия (Практическое занятие)
 UID:89d3435404e2446af13c9abbe128424e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 338
-DTEND:20261217T065000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 338
-DTSTART:20261217T052000Z
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Банников И.К.\nМесто: корп. 14\, ауд. 334
+DTEND:20261221T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 334
+DTSTART:20261221T070000Z
 STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:e54bd4557e26d25e5ed870098f142cae@vyatsu.schedule
+SUMMARY:Интернет-коммуникации (Практическое занятие)
+UID:ec0fca989b8ae9f9c9a97654be483462@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 338
-DTEND:20261119T065000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 338
-DTSTART:20261119T052000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:8b2f896f4348166c2aa8b197063d3592@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасова А.А.\nПодгруппа: 1\nМесто: корп. 19\, ауд. 206
-DTEND:20261215T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 19\, ауд. 206
-DTSTART:20261215T070000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:88afaf6f0a98e3f8f9381a09ca24a036@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Липовченко А.Н.\nМесто: корп. 17\, ауд. 456
-DTEND:20261128T123000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 17\, ауд. 456
-DTSTART:20261128T110000Z
-STATUS:CONFIRMED
-SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Практическое занятие)
-UID:f334190d2e8308a612878295a38da6f9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Синцова А.К.\nМесто: корп. 14\, ауд. 114
 DTEND:20261210T083000Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 114
 DTSTART:20261210T070000Z
 STATUS:CONFIRMED
@@ -589,10 +304,10 @@ SUMMARY:Экономика (Практическое занятие)
 UID:50bde53e8c45d3cf4a79b1011df5e321@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Маслова А.Г.\nМесто: корп. 14\, ауд. 329
 DTEND:20261130T101500Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 329
 DTSTART:20261130T084500Z
 STATUS:CONFIRMED
@@ -600,21 +315,10 @@ SUMMARY:Теория и история литературы (Лекция)
 UID:7044a72ec37c46c9f3b14e1ebb504f40@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мешенина Н.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 108
-DTEND:20261215T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 108
-DTSTART:20261215T070000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:f8760a454dae438199916313212ea478@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мешенина Н.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 108
 DTEND:20261201T083000Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 108
 DTSTART:20261201T070000Z
 STATUS:CONFIRMED
@@ -622,32 +326,142 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:0b3918321a1e76d3646e417107cc13df@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Банников И.К.\nМесто: корп. 14\, ауд. 334
-DTEND:20261207T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 334
-DTSTART:20261207T070000Z
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 211
+DTEND:20261210T123000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 211
+DTSTART:20261210T110000Z
 STATUS:CONFIRMED
-SUMMARY:Интернет-коммуникации (Практическое занятие)
-UID:eb5142f5cb2fbc36168d16053312c75c@vyatsu.schedule
+SUMMARY:История России (Практическое занятие)
+UID:e1cfb2905aba82b50c278997d81ccf90@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Банников И.К.\nМесто: корп. 14\, ауд. 334
-DTEND:20261123T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 14\, ауд. 334
-DTSTART:20261123T070000Z
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мешенина Н.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 108
+DTEND:20261222T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 108
+DTSTART:20261222T070000Z
 STATUS:CONFIRMED
-SUMMARY:Интернет-коммуникации (Практическое занятие)
-UID:062170d2b0a93da409bfef5da06ce14f@vyatsu.schedule
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:9f1cca1ce64bd2e42ea5570971276919@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зонов А.В.\nМесто: корп. 1\, ауд. 529
+DTEND:20261208T141500Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 1\, ауд. 529
+DTSTART:20261208T124500Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
+UID:03c9903c9e38626d3a327b81c4e2234c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Липовченко А.Н.\nМесто: корп. 14\, ауд. 209
+DTEND:20261226T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 209
+DTSTART:20261226T070000Z
+STATUS:CONFIRMED
+SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Лекция)
+UID:31fe008b0a4b16727073a109ad7866b4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мешенина Н.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 108
+DTEND:20261208T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 108
+DTSTART:20261208T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:00ac5232b09305391f3b42f2f1ec4173@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 211
+DTEND:20261217T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 211
+DTSTART:20261217T070000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Практическое занятие)
+UID:6a503f18560b6ce91b7d688ff4552d45@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Булдакова Ю.В.\nМесто: корп. 14\, ауд. 311
+DTEND:20261209T123000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 311
+DTSTART:20261209T110000Z
+STATUS:CONFIRMED
+SUMMARY:Язык и стиль современных средств массовой коммуникации (Практическое занятие)
+UID:e8dc67d93f838ccdb9fc17a17349a8fe@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Булдакова Ю.В.\nМесто: корп. 14\, ауд. 329
+DTEND:20261208T101500Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 329
+DTSTART:20261208T084500Z
+STATUS:CONFIRMED
+SUMMARY:Язык и стиль современных средств массовой коммуникации (Лекция)
+UID:901a7814ba5c20707c2b42779b5cc71b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 338
+DTEND:20261203T065000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 338
+DTSTART:20261203T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:28f88217fbea43143cce3ab4f64a2a4e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Банников И.К.\nМесто: корп. 14\, ауд. 334
+DTEND:20261123T065000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 334
+DTSTART:20261123T052000Z
+STATUS:CONFIRMED
+SUMMARY:Интернет-коммуникации (Лекция)
+UID:e13d90914a14b1b766d9b35789591c95@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасова А.А.\nПодгруппа: 1\nМесто: корп. 19\, ауд. 206
+DTEND:20261215T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 19\, ауд. 206
+DTSTART:20261215T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:88afaf6f0a98e3f8f9381a09ca24a036@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Липовченко А.Н.\nМесто: корп. 17\, ауд. 456
+DTEND:20261128T123000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 17\, ауд. 456
+DTSTART:20261128T110000Z
+STATUS:CONFIRMED
+SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Практическое занятие)
+UID:f334190d2e8308a612878295a38da6f9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Городилова Т.С.\nМесто: корп. 14\, ауд. 324
 DTEND:20261209T101500Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 14\, ауд. 324
 DTSTART:20261209T084500Z
 STATUS:CONFIRMED
@@ -655,35 +469,418 @@ SUMMARY:Философия (Практическое занятие)
 UID:3f0be1a171451a9a5798f4eb8355f33a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Липовченко А.Н.\nМесто: корп. 17\, ауд. 456
+DTEND:20261226T101500Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 17\, ауд. 456
+DTSTART:20261226T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Практическое занятие)
+UID:12feb7823acc5a84633eb78d9270557e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 338
+DTEND:20261224T065000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 338
+DTSTART:20261224T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:ba308ba67e3c62a4e1320bb4f9de8b22@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Липовченко А.Н.\nМесто: корп. 17\, ауд. 456
+DTEND:20261128T101500Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 17\, ауд. 456
+DTSTART:20261128T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Практическое занятие)
+UID:c48feb5c065cfd1e1b59851e43a1638c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасова А.А.\nПодгруппа: 1\nМесто: корп. 19\, ауд. 206
+DTEND:20261222T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 19\, ауд. 206
+DTSTART:20261222T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:737fafefe292ac58fcaa5ad74680e142@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кузьмина М.В.
+DTEND:20261201T101500Z
+LAST-MODIFIED:20261219T001733Z
+DTSTART:20261201T084500Z
+STATUS:CONFIRMED
+SUMMARY:Цифровые технологии в профессиональной деятельности (Лекция)
+UID:937639d246905caad0cf0541c00093f0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Липовченко А.Н.\nМесто: корп. 17\, ауд. 456
+DTEND:20261212T101500Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 17\, ауд. 456
+DTSTART:20261212T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Практическое занятие)
+UID:cbc1418acd8ece4074fe69e8305da910@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Синцова А.К.\nМесто: корп. 14\, ауд. 334
+DTEND:20261130T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 334
+DTSTART:20261130T070000Z
+STATUS:CONFIRMED
+SUMMARY:Экономика (Практическое занятие)
+UID:ad434bef8515723c014ec6aa6aa12fc7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 211
+DTEND:20261203T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 211
+DTSTART:20261203T070000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Практическое занятие)
+UID:9835660b077c71bce3c93fea96b196d9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 338
+DTEND:20261210T065000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 338
+DTSTART:20261210T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:be8959ac0478d7d55e7b7fcc9f6a85ad@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Маслова А.Г.\nМесто: корп. 14\, ауд. 328
+DTEND:20261221T101500Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 328
+DTSTART:20261221T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и история литературы (Практическое занятие)
+UID:6a232d8298cc223470d13cd476fd841d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Городилова Т.С.\nМесто: корп. 14\, ауд. 338
+DTEND:20261229T123000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 338
+DTSTART:20261229T110000Z
+STATUS:CONFIRMED
+SUMMARY:Философия (Практическое занятие)
+UID:d5aeb360f422d5eed93cf48992d67465@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кузьмина М.В.
+DTEND:20261229T101500Z
+LAST-MODIFIED:20261219T001733Z
+DTSTART:20261229T084500Z
+STATUS:CONFIRMED
+SUMMARY:Цифровые технологии в профессиональной деятельности (Лекция)
+UID:7f0a09a93bd5ff4c8859eb59777bb1c3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 211
+DTEND:20261119T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 211
+DTSTART:20261119T070000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Практическое занятие)
+UID:d287decad640ac90ce8a82ab4574f180@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасова А.А.\nПодгруппа: 1\nМесто: корп. 19\, ауд. 206
+DTEND:20261124T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 19\, ауд. 206
+DTSTART:20261124T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:435de91b9daad43fa44caf8433309f52@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 338
+DTEND:20261217T065000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 338
+DTSTART:20261217T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:e54bd4557e26d25e5ed870098f142cae@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Банников И.К.\nМесто: корп. 14\, ауд. 334
+DTEND:20261221T065000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 334
+DTSTART:20261221T052000Z
+STATUS:CONFIRMED
+SUMMARY:Интернет-коммуникации (Лекция)
+UID:c4fa3ef60153b3fbe33dc719b29f2446@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Банников И.К.\nМесто: корп. 14\, ауд. 334
+DTEND:20261207T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 334
+DTSTART:20261207T070000Z
+STATUS:CONFIRMED
+SUMMARY:Интернет-коммуникации (Практическое занятие)
+UID:eb5142f5cb2fbc36168d16053312c75c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Кузьмина М.В.
 DTEND:20261210T101500Z
-LAST-MODIFIED:20261218T002452Z
+LAST-MODIFIED:20261219T001733Z
 DTSTART:20261210T084500Z
 STATUS:CONFIRMED
 SUMMARY:Цифровые технологии в профессиональной деятельности (Лекция)
 UID:ecf075f7df57645cd518184243876532@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Банников И.К.\nМесто: корп. 1\, ауд. 236
-DTEND:20261118T083000Z
-LAST-MODIFIED:20261218T002452Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261118T070000Z
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасова А.А.\nПодгруппа: 1\nМесто: корп. 19\, ауд. 206
+DTEND:20261208T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 19\, ауд. 206
+DTSTART:20261208T070000Z
 STATUS:CONFIRMED
-SUMMARY:Интернет-коммуникации (Лекция)
-UID:75bfe364572322f312ce3c9c9e17ce00@vyatsu.schedule
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:9b029837f4b4819759c8b2abf2ff0ce2@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002452Z
+DTSTAMP:20261219T001733Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Банников И.К.\nМесто: корп. 1\, ауд. 236
-DTEND:20261118T101500Z
-LAST-MODIFIED:20261218T002452Z
+DTEND:20261202T101500Z
+LAST-MODIFIED:20261219T001733Z
 LOCATION:корп. 1\, ауд. 236
-DTSTART:20261118T084500Z
+DTSTART:20261202T084500Z
 STATUS:CONFIRMED
 SUMMARY:Интернет-коммуникации (Практическое занятие)
-UID:9ab8bcfdf06b8ab732069115d6d1791d@vyatsu.schedule
+UID:4e9473dab45af74d7e6ed934e4b968d1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мешенина Н.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 108
+DTEND:20261229T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 108
+DTSTART:20261229T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:30570268e9886d038201ab25451a66e8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Городилова Т.С.\nМесто: корп. 14\, ауд. 338
+DTEND:20261201T123000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 338
+DTSTART:20261201T110000Z
+STATUS:CONFIRMED
+SUMMARY:Философия (Практическое занятие)
+UID:e3bee4ea58692a15aedc3ccc08509475@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасова А.А.\nПодгруппа: 1\nМесто: корп. 19\, ауд. 206
+DTEND:20261201T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 19\, ауд. 206
+DTSTART:20261201T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:8a1b516726955848b2990037b5706d7d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Синцова А.К.\nМесто: корп. 14\, ауд. 114
+DTEND:20261126T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 114
+DTSTART:20261126T070000Z
+STATUS:CONFIRMED
+SUMMARY:Экономика (Практическое занятие)
+UID:f7354e55ab46bc6d6ae794c3aa73d2c4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Банников И.К.\nМесто: корп. 1\, ауд. 236
+DTEND:20261202T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261202T070000Z
+STATUS:CONFIRMED
+SUMMARY:Интернет-коммуникации (Лекция)
+UID:2c4a93b712cf854f4626d8fd981201a9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Маслова А.Г.\nМесто: корп. 14\, ауд. 328
+DTEND:20261123T101500Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 328
+DTSTART:20261123T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и история литературы (Практическое занятие)
+UID:642595c0100a1b42b4c0eabc22e9c07e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Маслова А.Г.\nМесто: корп. 14\, ауд. 328
+DTEND:20261207T101500Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 328
+DTSTART:20261207T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и история литературы (Практическое занятие)
+UID:3be5f8b733eeb414ac7841ede4d51296@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Липовченко А.Н.\nМесто: корп. 14\, ауд. 209
+DTEND:20261128T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 209
+DTSTART:20261128T070000Z
+STATUS:CONFIRMED
+SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Лекция)
+UID:daf44eda02ed3f2e653ff264e1c9ff72@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Липовченко А.Н.\nМесто: корп. 17\, ауд. 456
+DTEND:20261212T123000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 17\, ауд. 456
+DTSTART:20261212T110000Z
+STATUS:CONFIRMED
+SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Практическое занятие)
+UID:4521ec34c39f1bdf6c93ed3548f58f03@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мешенина Н.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 108
+DTEND:20261124T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 108
+DTSTART:20261124T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:4c64df7d157f9956cb1ddc3ba53a04a6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тарасова А.А.\nПодгруппа: 1\nМесто: корп. 19\, ауд. 206
+DTEND:20261229T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 19\, ауд. 206
+DTSTART:20261229T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:b396cd9b959c3019a72694f7b5f14179@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Липовченко А.Н.\nМесто: корп. 14\, ауд. 209
+DTEND:20261212T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 209
+DTSTART:20261212T070000Z
+STATUS:CONFIRMED
+SUMMARY:Основы композиции\, рисунка\, живописи в рекламе (Лекция)
+UID:85e550ec2cd2215b57989000438081a5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кузьмина М.В.\nМесто: корп. 16\, ауд. 302
+DTEND:20261229T141500Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 16\, ауд. 302
+DTSTART:20261229T124500Z
+STATUS:CONFIRMED
+SUMMARY:Цифровые технологии в профессиональной деятельности (Практическое занятие)
+UID:3379765bd52b1d9e3d4aa77a9bdcc7e4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Маслова А.Г.\nМесто: корп. 14\, ауд. 329
+DTEND:20261221T123000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 329
+DTSTART:20261221T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теория и история литературы (Лекция)
+UID:04d73cf924022ee68c34043c0af0eeb0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Тарасов К.Н.\nМесто: корп. 14\, ауд. 338
+DTEND:20261119T065000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 338
+DTSTART:20261119T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:8b2f896f4348166c2aa8b197063d3592@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мешенина Н.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 108
+DTEND:20261215T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 108
+DTSTART:20261215T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:f8760a454dae438199916313212ea478@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Маслова А.Г.\nМесто: корп. 14\, ауд. 329
+DTEND:20261228T101500Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 329
+DTSTART:20261228T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и история литературы (Лекция)
+UID:3fbabd74bb0ca5505caa7d3249a7f971@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001733Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Банников И.К.\nМесто: корп. 14\, ауд. 334
+DTEND:20261123T083000Z
+LAST-MODIFIED:20261219T001733Z
+LOCATION:корп. 14\, ауд. 334
+DTSTART:20261123T070000Z
+STATUS:CONFIRMED
+SUMMARY:Интернет-коммуникации (Практическое занятие)
+UID:062170d2b0a93da409bfef5da06ce14f@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR

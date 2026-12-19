@@ -8,10 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Симонов М.В.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 205
 DTEND:20261119T123000Z
-LAST-MODIFIED:20261218T002453Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 205
 DTSTART:20261119T110000Z
 STATUS:CONFIRMED
@@ -19,87 +19,21 @@ SUMMARY:Технология машиностроения (Лабораторн�
 UID:9f80309b44f0d5f64faf190a7264af9d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
-DTEND:20261120T065000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 211
-DTSTART:20261120T052000Z
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Смертин С.А.\nМесто: корп. 10\, ауд. 207
+DTEND:20261223T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 207
+DTSTART:20261223T052000Z
 STATUS:CONFIRMED
-SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лабораторная работа)
-UID:b876dcbbfc873ea5c623ddc90a372cf1@vyatsu.schedule
+SUMMARY:Программирование станков с числовым программным управлением (Практическое занятие)
+UID:07dc6273aa10bd9559be8f100258fa3c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Маринин Е.А.\nМесто: корп. 10\, ауд. 205
-DTEND:20261216T065000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 205
-DTSTART:20261216T052000Z
-STATUS:CONFIRMED
-SUMMARY:Электрофизические и электрохимические методы обработки материалов (Практическое занятие)
-UID:0d4097d468b5c1b2d87323186c0a7a38@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Маринин Е.А.\nМесто: корп. 10\, ауд. 205
-DTEND:20261118T065000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 205
-DTSTART:20261118T052000Z
-STATUS:CONFIRMED
-SUMMARY:Электрофизические и электрохимические методы обработки материалов (Практическое занятие)
-UID:fc60df0386d46941e4fbecf1db05dfa5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Симонов М.В.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 205
-DTEND:20261203T141500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 205
-DTSTART:20261203T124500Z
-STATUS:CONFIRMED
-SUMMARY:Технология машиностроения (Лабораторная работа)
-UID:6fa2b8e874ec3f8f3ff71b359aa7bdc9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
-DTEND:20261204T065000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 211
-DTSTART:20261204T052000Z
-STATUS:CONFIRMED
-SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лабораторная работа)
-UID:3df4535d94bbb776f34bc812956bdbd7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Маринин Е.А.\nМесто: корп. 10\, ауд. 205
-DTEND:20261202T065000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 205
-DTSTART:20261202T052000Z
-STATUS:CONFIRMED
-SUMMARY:Электрофизические и электрохимические методы обработки материалов (Практическое занятие)
-UID:5f1455d2b4844eb838fb8069543bd36e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вылегжанин А.Ю.\nМесто: корп. 10\, ауд. 203
-DTEND:20261128T101500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 203
-DTSTART:20261128T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы технологии машиностроения (Практическое занятие)
-UID:c9083eadde75c216bf7e5ab40ac9dbf8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
 DTEND:20261120T083000Z
-LAST-MODIFIED:20261218T002453Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 211
 DTSTART:20261120T070000Z
 STATUS:CONFIRMED
@@ -107,21 +41,21 @@ SUMMARY:Электрофизические и электрохимические
 UID:b8462723c889a93835bc61c7d051b89b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смертин С.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 207
-DTEND:20261217T101500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 207
-DTSTART:20261217T084500Z
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Смертин С.А.\nМесто: корп. 10\, ауд. 218
+DTEND:20261228T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261228T070000Z
 STATUS:CONFIRMED
-SUMMARY:Программирование станков с числовым программным управлением (Лабораторная работа)
-UID:700e9dc7220c2bb6f20bc4a8575630b6@vyatsu.schedule
+SUMMARY:Программирование станков с числовым программным управлением (Лекция)
+UID:92b279f1896df089e806a2b40990807a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
 DTEND:20261123T141500Z
-LAST-MODIFIED:20261218T002453Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 215
 DTSTART:20261123T124500Z
 STATUS:CONFIRMED
@@ -129,120 +63,21 @@ SUMMARY:Автоматизированное проектирование сре
 UID:cd1be32a2155b77591b4ebb3355f44cf@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смертин С.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 207
-DTEND:20261119T101500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 207
-DTSTART:20261119T084500Z
-STATUS:CONFIRMED
-SUMMARY:Программирование станков с числовым программным управлением (Лабораторная работа)
-UID:7c57a8bbf97ee3880564f87691615855@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 218
-DTEND:20261210T101500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 218
-DTSTART:20261210T084500Z
-STATUS:CONFIRMED
-SUMMARY:Автоматизированное проектирование средств технологического оснащения (Лекция)
-UID:5881dc5776904aa14b161403553b1017@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Устюжанинов П.Л.\nМесто: корп. 10\, ауд. 203
-DTEND:20261128T083000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 203
-DTSTART:20261128T070000Z
-STATUS:CONFIRMED
-SUMMARY:Технологическая оснастка (Практическое занятие)
-UID:4654818b52211bfca931bb2185b09c71@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Устюжанинов П.Л.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
-DTEND:20261207T155000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 211
-DTSTART:20261207T142000Z
-STATUS:CONFIRMED
-SUMMARY:Технологическая оснастка (Лабораторная работа)
-UID:566a1a2100c59a6c474ef624b530d209@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Томилов Д.Р.\nМесто: корп. 1\, ауд. 515
-DTEND:20261219T065000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 1\, ауд. 515
-DTSTART:20261219T052000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
-UID:a495285343fa557d350a4d9592692075@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Симонов М.В.\nМесто: корп. 10\, ауд. 218
-DTEND:20261214T101500Z
-LAST-MODIFIED:20261218T002453Z
+DTEND:20261228T101500Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 218
-DTSTART:20261214T084500Z
+DTSTART:20261228T084500Z
 STATUS:CONFIRMED
 SUMMARY:Технология машиностроения (Лекция)
-UID:cfaaeb681975463f26b8d57539ed72df@vyatsu.schedule
+UID:d264c912b17d896570c5ee3087db72ac@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Симонов М.В.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 205
-DTEND:20261119T141500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 205
-DTSTART:20261119T124500Z
-STATUS:CONFIRMED
-SUMMARY:Технология машиностроения (Лабораторная работа)
-UID:9c2e08cd42aeae92873dafa25dc62b25@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смертин С.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 207
-DTEND:20261119T083000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 207
-DTSTART:20261119T070000Z
-STATUS:CONFIRMED
-SUMMARY:Программирование станков с числовым программным управлением (Лабораторная работа)
-UID:11b43b6b60e7bbf69562c8c0d30e306c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вылегжанин А.Ю.\nМесто: корп. 10\, ауд. 203
-DTEND:20261212T101500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 203
-DTSTART:20261212T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы технологии машиностроения (Практическое занятие)
-UID:4382b437ef9f829b42c4a3743a0c41ed@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
-DTEND:20261218T083000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 211
-DTSTART:20261218T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лабораторная работа)
-UID:577cba01f09e9c0f5e50363adf98310f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смертин С.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 207
 DTEND:20261203T101500Z
-LAST-MODIFIED:20261218T002453Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 207
 DTSTART:20261203T084500Z
 STATUS:CONFIRMED
@@ -250,32 +85,10 @@ SUMMARY:Программирование станков с числовым пр
 UID:a2a774d3ea2372bf55ac8c134b9b8a3b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 218
-DTEND:20261126T101500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 218
-DTSTART:20261126T084500Z
-STATUS:CONFIRMED
-SUMMARY:Автоматизированное проектирование средств технологического оснащения (Лекция)
-UID:245b972fae1574d1e60e28bfc8f9bda3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Устюжанинов П.Л.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
-DTEND:20261123T172500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 211
-DTSTART:20261123T155500Z
-STATUS:CONFIRMED
-SUMMARY:Технологическая оснастка (Лабораторная работа)
-UID:a7a3e4ac3793724918346c02d613a247@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Устюжанинов П.Л.\nМесто: корп. 10\, ауд. 203
 DTEND:20261212T083000Z
-LAST-MODIFIED:20261218T002453Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 203
 DTSTART:20261212T070000Z
 STATUS:CONFIRMED
@@ -283,43 +96,10 @@ SUMMARY:Технологическая оснастка (Практическо�
 UID:fe4543cc70293fb76bfdf7181b035262@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Томилов Д.Р.\nМесто: корп. 1\, ауд. 515
-DTEND:20261121T065000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 1\, ауд. 515
-DTSTART:20261121T052000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
-UID:b44b946f6d0437b71c7b9bfe2b2e90e3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Устюжанинов П.Л.\nМесто: корп. 10\, ауд. 203
-DTEND:20261208T155000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 203
-DTSTART:20261208T142000Z
-STATUS:CONFIRMED
-SUMMARY:Технологическая оснастка (Лекция)
-UID:dd4adc56721f86f4726a1beeca64db1f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Томилов Д.Р.\nМесто: корп. 1\, ауд. 515
-DTEND:20261205T065000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 1\, ауд. 515
-DTSTART:20261205T052000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
-UID:bd579544d48aebad84e816ee753cc5b4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Смертин С.А.\nМесто: корп. 10\, ауд. 218
 DTEND:20261130T083000Z
-LAST-MODIFIED:20261218T002453Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 218
 DTSTART:20261130T070000Z
 STATUS:CONFIRMED
@@ -327,76 +107,21 @@ SUMMARY:Программирование станков с числовым пр
 UID:ca26764bf1e867d5fa6ffcdda802c712@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смертин С.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 207
-DTEND:20261203T083000Z
-LAST-MODIFIED:20261218T002453Z
+DTEND:20261229T065000Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 207
-DTSTART:20261203T070000Z
+DTSTART:20261229T052000Z
 STATUS:CONFIRMED
 SUMMARY:Программирование станков с числовым программным управлением (Лабораторная работа)
-UID:421b73b7b86a77761aade38ddec19911@vyatsu.schedule
+UID:cd7465379f6b27e60a8501fc1aac0e0b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
-DTEND:20261207T123000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 215
-DTSTART:20261207T110000Z
-STATUS:CONFIRMED
-SUMMARY:Автоматизированное проектирование средств технологического оснащения (Лабораторная работа)
-UID:03442ff13aa912d6a4eea7014ca732d1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Апатов К.Ю.\nМесто: корп. 10\, ауд. 205
-DTEND:20261209T101500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 205
-DTSTART:20261209T084500Z
-STATUS:CONFIRMED
-SUMMARY:Автоматизация производственных процессов в машиностроении (Практическое занятие)
-UID:770266f1855ff8e00448eff4fa56dc36@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Кувалдин Ю.И.\nМесто: корп. 10\, ауд. 214
-DTEND:20261212T065000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 214
-DTSTART:20261212T052000Z
-STATUS:CONFIRMED
-SUMMARY:Основы технологии машиностроения (Лекция)
-UID:0611361360666115d4d6ffb6896b2774@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
-DTEND:20261204T083000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 211
-DTSTART:20261204T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лабораторная работа)
-UID:7a8cd4eeda7468137ecb243edec7ace7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Томилов Д.Р.\nМесто: корп. 1\, ауд. 515
-DTEND:20261121T083000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 1\, ауд. 515
-DTSTART:20261121T070000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
-UID:e95032d9b5f23d6d9dbc38c4fb2633ca@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 211
 DTEND:20261202T083000Z
-LAST-MODIFIED:20261218T002453Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 211
 DTSTART:20261202T070000Z
 STATUS:CONFIRMED
@@ -404,98 +129,21 @@ SUMMARY:Автоматизированное проектирование сре
 UID:2986a4930676d5766e2827b30ed65d8f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Симонов М.В.\nМесто: корп. 10\, ауд. 218
-DTEND:20261130T101500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 218
-DTSTART:20261130T084500Z
-STATUS:CONFIRMED
-SUMMARY:Технология машиностроения (Лекция)
-UID:58d84dcd752cbd5d632d70ba2ee66f16@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Симонов М.В.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 205
-DTEND:20261203T123000Z
-LAST-MODIFIED:20261218T002453Z
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Маринин Е.А.\nМесто: корп. 10\, ауд. 205
+DTEND:20261230T065000Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 205
-DTSTART:20261203T110000Z
+DTSTART:20261230T052000Z
 STATUS:CONFIRMED
-SUMMARY:Технология машиностроения (Лабораторная работа)
-UID:b4aab336d1f58987f1eddd8cd595590a@vyatsu.schedule
+SUMMARY:Электрофизические и электрохимические методы обработки материалов (Практическое занятие)
+UID:e2a6f30999812dde4df9b4708228b460@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Смертин С.А.\nМесто: корп. 10\, ауд. 207
-DTEND:20261125T083000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 207
-DTSTART:20261125T070000Z
-STATUS:CONFIRMED
-SUMMARY:Программирование станков с числовым программным управлением (Практическое занятие)
-UID:2462366676ef0b56e2f527cf3e0d6c47@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Томилов Д.Р.\nМесто: корп. 1\, ауд. 515
-DTEND:20261205T083000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 1\, ауд. 515
-DTSTART:20261205T070000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
-UID:c3a227924aec1812d70f188d3ba77247@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Симонов М.В.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 205
-DTEND:20261217T123000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 205
-DTSTART:20261217T110000Z
-STATUS:CONFIRMED
-SUMMARY:Технология машиностроения (Лабораторная работа)
-UID:42ca95bf6efbc5d4dced307fe7a471b2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Смертин С.А.\nМесто: корп. 10\, ауд. 207
-DTEND:20261209T083000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 207
-DTSTART:20261209T070000Z
-STATUS:CONFIRMED
-SUMMARY:Программирование станков с числовым программным управлением (Практическое занятие)
-UID:516ff46b37b8c29ed7358a36619827dc@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Томилов Д.Р.\nМесто: корп. 1\, ауд. 515
-DTEND:20261219T083000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 1\, ауд. 515
-DTSTART:20261219T070000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
-UID:6d1eb641ac545418442ae0d3c1630013@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
-DTEND:20261207T141500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 215
-DTSTART:20261207T124500Z
-STATUS:CONFIRMED
-SUMMARY:Автоматизированное проектирование средств технологического оснащения (Лабораторная работа)
-UID:2504d72ba98c714dc1b9f9efe454da10@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Апатов К.Ю.\nМесто: корп. 10\, ауд. 203
 DTEND:20261208T141500Z
-LAST-MODIFIED:20261218T002453Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 203
 DTSTART:20261208T124500Z
 STATUS:CONFIRMED
@@ -503,43 +151,21 @@ SUMMARY:Автоматизация производственных процес
 UID:61835105e3ae21f8060570761b32af9a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Устюжанинов П.Л.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
-DTEND:20261123T155000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 211
-DTSTART:20261123T142000Z
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 218
+DTEND:20261224T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261224T084500Z
 STATUS:CONFIRMED
-SUMMARY:Технологическая оснастка (Лабораторная работа)
-UID:ff369c2f049ac0c8374b0358e159439c@vyatsu.schedule
+SUMMARY:Автоматизированное проектирование средств технологического оснащения (Лекция)
+UID:11630b909c75513d12a78e5f843a8871@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
-DTEND:20261218T065000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 211
-DTSTART:20261218T052000Z
-STATUS:CONFIRMED
-SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лабораторная работа)
-UID:9199c4fc237ca088790e49be2467fa5b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Кувалдин Ю.И.\nМесто: корп. 10\, ауд. 214
-DTEND:20261128T065000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 214
-DTSTART:20261128T052000Z
-STATUS:CONFIRMED
-SUMMARY:Основы технологии машиностроения (Лекция)
-UID:86bf12346193aaa1a516d11f5d39a9f1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Устюжанинов П.Л.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
 DTEND:20261207T172500Z
-LAST-MODIFIED:20261218T002453Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 211
 DTSTART:20261207T155500Z
 STATUS:CONFIRMED
@@ -547,98 +173,10 @@ SUMMARY:Технологическая оснастка (Лабораторна�
 UID:98240360fbe5dc48408c5d16f9279cff@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смертин С.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 207
-DTEND:20261217T083000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 207
-DTSTART:20261217T070000Z
-STATUS:CONFIRMED
-SUMMARY:Программирование станков с числовым программным управлением (Лабораторная работа)
-UID:9979d068b2d7bff66215a627a720c849@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Маринин Е.А.\nМесто: корп. 10\, ауд. 218
-DTEND:20261126T123000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 218
-DTSTART:20261126T110000Z
-STATUS:CONFIRMED
-SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лекция)
-UID:70b76984bbff4394f9f3e59210e9c983@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Смертин С.А.\nМесто: корп. 10\, ауд. 218
-DTEND:20261214T083000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 218
-DTSTART:20261214T070000Z
-STATUS:CONFIRMED
-SUMMARY:Программирование станков с числовым программным управлением (Лекция)
-UID:53d2e41d2e6f704b1c27e99ac935f96d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Апатов К.Ю.\nМесто: корп. 10\, ауд. 205
-DTEND:20261125T101500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 205
-DTSTART:20261125T084500Z
-STATUS:CONFIRMED
-SUMMARY:Автоматизация производственных процессов в машиностроении (Практическое занятие)
-UID:743899adac76ba2345763137b413df7b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Апатов К.Ю.\nМесто: корп. 10\, ауд. 203
-DTEND:20261124T141500Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 203
-DTSTART:20261124T124500Z
-STATUS:CONFIRMED
-SUMMARY:Автоматизация производственных процессов в машиностроении (Лекция)
-UID:756278d5de6880e0d3f117c151c8c12d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Устюжанинов П.Л.\nМесто: корп. 10\, ауд. 203
-DTEND:20261124T155000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 203
-DTSTART:20261124T142000Z
-STATUS:CONFIRMED
-SUMMARY:Технологическая оснастка (Лекция)
-UID:447bde6f78c08792ac4e3c7122caa32a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 211
-DTEND:20261216T083000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 211
-DTSTART:20261216T070000Z
-STATUS:CONFIRMED
-SUMMARY:Автоматизированное проектирование средств технологического оснащения (Практическое занятие)
-UID:4312f976b6fa76ee869a41254560ceee@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 211
-DTEND:20261118T083000Z
-LAST-MODIFIED:20261218T002453Z
-LOCATION:корп. 10\, ауд. 211
-DTSTART:20261118T070000Z
-STATUS:CONFIRMED
-SUMMARY:Автоматизированное проектирование средств технологического оснащения (Практическое занятие)
-UID:1825ebcf97310dd4dacae4d9f2d1a606@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Симонов М.В.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 205
 DTEND:20261217T141500Z
-LAST-MODIFIED:20261218T002453Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 205
 DTSTART:20261217T124500Z
 STATUS:CONFIRMED
@@ -646,10 +184,32 @@ SUMMARY:Технология машиностроения (Лабораторн�
 UID:761ce320d7db114b8206f7e58fd679ce@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
+DTEND:20261221T141500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 215
+DTSTART:20261221T124500Z
+STATUS:CONFIRMED
+SUMMARY:Автоматизированное проектирование средств технологического оснащения (Лабораторная работа)
+UID:8767ffc108c6aa24dbe348b01fcae20a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Смертин С.А.\nМесто: корп. 10\, ауд. 218
+DTEND:20261214T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261214T070000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование станков с числовым программным управлением (Лекция)
+UID:53d2e41d2e6f704b1c27e99ac935f96d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
 DTEND:20261123T123000Z
-LAST-MODIFIED:20261218T002453Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 215
 DTSTART:20261123T110000Z
 STATUS:CONFIRMED
@@ -657,14 +217,652 @@ SUMMARY:Автоматизированное проектирование сре
 UID:c48d2255e518f2dd2c7def22b2e0bc4b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002453Z
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Симонов М.В.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 205
+DTEND:20261203T141500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 205
+DTSTART:20261203T124500Z
+STATUS:CONFIRMED
+SUMMARY:Технология машиностроения (Лабораторная работа)
+UID:6fa2b8e874ec3f8f3ff71b359aa7bdc9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вылегжанин А.Ю.\nМесто: корп. 10\, ауд. 203
+DTEND:20261128T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 203
+DTSTART:20261128T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы технологии машиностроения (Практическое занятие)
+UID:c9083eadde75c216bf7e5ab40ac9dbf8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смертин С.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 207
+DTEND:20261119T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 207
+DTSTART:20261119T084500Z
+STATUS:CONFIRMED
+SUMMARY:Программирование станков с числовым программным управлением (Лабораторная работа)
+UID:7c57a8bbf97ee3880564f87691615855@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 218
+DTEND:20261210T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261210T084500Z
+STATUS:CONFIRMED
+SUMMARY:Автоматизированное проектирование средств технологического оснащения (Лекция)
+UID:5881dc5776904aa14b161403553b1017@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Устюжанинов П.Л.\nМесто: корп. 10\, ауд. 203
+DTEND:20261128T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 203
+DTSTART:20261128T070000Z
+STATUS:CONFIRMED
+SUMMARY:Технологическая оснастка (Практическое занятие)
+UID:4654818b52211bfca931bb2185b09c71@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Устюжанинов П.Л.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
+DTEND:20261207T155000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 211
+DTSTART:20261207T142000Z
+STATUS:CONFIRMED
+SUMMARY:Технологическая оснастка (Лабораторная работа)
+UID:566a1a2100c59a6c474ef624b530d209@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Томилов Д.Р.\nМесто: корп. 1\, ауд. 515
+DTEND:20261219T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 1\, ауд. 515
+DTSTART:20261219T052000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
+UID:a495285343fa557d350a4d9592692075@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смертин С.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 207
+DTEND:20261119T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 207
+DTSTART:20261119T070000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование станков с числовым программным управлением (Лабораторная работа)
+UID:11b43b6b60e7bbf69562c8c0d30e306c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
+DTEND:20261218T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 211
+DTSTART:20261218T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лабораторная работа)
+UID:577cba01f09e9c0f5e50363adf98310f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Устюжанинов П.Л.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
+DTEND:20261123T172500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 211
+DTSTART:20261123T155500Z
+STATUS:CONFIRMED
+SUMMARY:Технологическая оснастка (Лабораторная работа)
+UID:a7a3e4ac3793724918346c02d613a247@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Устюжанинов П.Л.\nМесто: корп. 10\, ауд. 203
+DTEND:20261208T155000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 203
+DTSTART:20261208T142000Z
+STATUS:CONFIRMED
+SUMMARY:Технологическая оснастка (Лекция)
+UID:dd4adc56721f86f4726a1beeca64db1f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Апатов К.Ю.\nМесто: корп. 10\, ауд. 205
+DTEND:20261209T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 205
+DTSTART:20261209T084500Z
+STATUS:CONFIRMED
+SUMMARY:Автоматизация производственных процессов в машиностроении (Практическое занятие)
+UID:770266f1855ff8e00448eff4fa56dc36@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
+DTEND:20261204T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 211
+DTSTART:20261204T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лабораторная работа)
+UID:7a8cd4eeda7468137ecb243edec7ace7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Симонов М.В.\nМесто: корп. 10\, ауд. 218
+DTEND:20261130T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261130T084500Z
+STATUS:CONFIRMED
+SUMMARY:Технология машиностроения (Лекция)
+UID:58d84dcd752cbd5d632d70ba2ee66f16@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Симонов М.В.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 205
+DTEND:20261203T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 205
+DTSTART:20261203T110000Z
+STATUS:CONFIRMED
+SUMMARY:Технология машиностроения (Лабораторная работа)
+UID:b4aab336d1f58987f1eddd8cd595590a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Симонов М.В.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 205
+DTEND:20261217T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 205
+DTSTART:20261217T110000Z
+STATUS:CONFIRMED
+SUMMARY:Технология машиностроения (Лабораторная работа)
+UID:42ca95bf6efbc5d4dced307fe7a471b2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Томилов Д.Р.\nМесто: корп. 1\, ауд. 515
+DTEND:20261219T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 1\, ауд. 515
+DTSTART:20261219T070000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
+UID:6d1eb641ac545418442ae0d3c1630013@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
+DTEND:20261207T141500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 215
+DTSTART:20261207T124500Z
+STATUS:CONFIRMED
+SUMMARY:Автоматизированное проектирование средств технологического оснащения (Лабораторная работа)
+UID:2504d72ba98c714dc1b9f9efe454da10@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Устюжанинов П.Л.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
+DTEND:20261123T155000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 211
+DTSTART:20261123T142000Z
+STATUS:CONFIRMED
+SUMMARY:Технологическая оснастка (Лабораторная работа)
+UID:ff369c2f049ac0c8374b0358e159439c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смертин С.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 207
+DTEND:20261217T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 207
+DTSTART:20261217T070000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование станков с числовым программным управлением (Лабораторная работа)
+UID:9979d068b2d7bff66215a627a720c849@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Маринин Е.А.\nМесто: корп. 10\, ауд. 218
+DTEND:20261126T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261126T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лекция)
+UID:70b76984bbff4394f9f3e59210e9c983@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Апатов К.Ю.\nМесто: корп. 10\, ауд. 205
+DTEND:20261125T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 205
+DTSTART:20261125T084500Z
+STATUS:CONFIRMED
+SUMMARY:Автоматизация производственных процессов в машиностроении (Практическое занятие)
+UID:743899adac76ba2345763137b413df7b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Устюжанинов П.Л.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
+DTEND:20261221T172500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 211
+DTSTART:20261221T155500Z
+STATUS:CONFIRMED
+SUMMARY:Технологическая оснастка (Лабораторная работа)
+UID:cf8630d420e79f3a5bec2e49bcc37c06@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Апатов К.Ю.\nМесто: корп. 10\, ауд. 205
+DTEND:20261223T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 205
+DTSTART:20261223T084500Z
+STATUS:CONFIRMED
+SUMMARY:Автоматизация производственных процессов в машиностроении (Практическое занятие)
+UID:9b2120721627d0caac16734f22d7fbcf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Маринин Е.А.\nМесто: корп. 10\, ауд. 218
 DTEND:20261210T123000Z
-LAST-MODIFIED:20261218T002453Z
+LAST-MODIFIED:20261219T001735Z
 LOCATION:корп. 10\, ауд. 218
 DTSTART:20261210T110000Z
 STATUS:CONFIRMED
 SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лекция)
 UID:8781f8e2658d1c529724a3f98bf8f867@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Маринин Е.А.\nМесто: корп. 10\, ауд. 205
+DTEND:20261216T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 205
+DTSTART:20261216T052000Z
+STATUS:CONFIRMED
+SUMMARY:Электрофизические и электрохимические методы обработки материалов (Практическое занятие)
+UID:0d4097d468b5c1b2d87323186c0a7a38@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
+DTEND:20261120T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 211
+DTSTART:20261120T052000Z
+STATUS:CONFIRMED
+SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лабораторная работа)
+UID:b876dcbbfc873ea5c623ddc90a372cf1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
+DTEND:20261204T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 211
+DTSTART:20261204T052000Z
+STATUS:CONFIRMED
+SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лабораторная работа)
+UID:3df4535d94bbb776f34bc812956bdbd7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Устюжанинов П.Л.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
+DTEND:20261221T155000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 211
+DTSTART:20261221T142000Z
+STATUS:CONFIRMED
+SUMMARY:Технологическая оснастка (Лабораторная работа)
+UID:7901c60bc31bcba62203524675065289@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смертин С.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 207
+DTEND:20261217T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 207
+DTSTART:20261217T084500Z
+STATUS:CONFIRMED
+SUMMARY:Программирование станков с числовым программным управлением (Лабораторная работа)
+UID:700e9dc7220c2bb6f20bc4a8575630b6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Симонов М.В.\nМесто: корп. 10\, ауд. 218
+DTEND:20261214T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261214T084500Z
+STATUS:CONFIRMED
+SUMMARY:Технология машиностроения (Лекция)
+UID:cfaaeb681975463f26b8d57539ed72df@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
+DTEND:20261207T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 215
+DTSTART:20261207T110000Z
+STATUS:CONFIRMED
+SUMMARY:Автоматизированное проектирование средств технологического оснащения (Лабораторная работа)
+UID:03442ff13aa912d6a4eea7014ca732d1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Апатов К.Ю.\nМесто: корп. 10\, ауд. 203
+DTEND:20261222T141500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 203
+DTSTART:20261222T124500Z
+STATUS:CONFIRMED
+SUMMARY:Автоматизация производственных процессов в машиностроении (Лекция)
+UID:157bf0d4d5ec2ca02384002145f4d336@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Томилов Д.Р.\nМесто: корп. 1\, ауд. 515
+DTEND:20261121T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 1\, ауд. 515
+DTSTART:20261121T070000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
+UID:e95032d9b5f23d6d9dbc38c4fb2633ca@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Смертин С.А.\nМесто: корп. 10\, ауд. 207
+DTEND:20261125T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 207
+DTSTART:20261125T070000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование станков с числовым программным управлением (Практическое занятие)
+UID:2462366676ef0b56e2f527cf3e0d6c47@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кувалдин Ю.И.\nМесто: корп. 10\, ауд. 214
+DTEND:20261226T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 214
+DTSTART:20261226T052000Z
+STATUS:CONFIRMED
+SUMMARY:Основы технологии машиностроения (Лекция)
+UID:4ab05acbadc51c406006c2a2e97f7465@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вылегжанин А.Ю.\nМесто: корп. 10\, ауд. 203
+DTEND:20261226T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 203
+DTSTART:20261226T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы технологии машиностроения (Практическое занятие)
+UID:c364340cb8994220f29b58cbfe013256@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Устюжанинов П.Л.\nМесто: корп. 10\, ауд. 203
+DTEND:20261124T155000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 203
+DTSTART:20261124T142000Z
+STATUS:CONFIRMED
+SUMMARY:Технологическая оснастка (Лекция)
+UID:447bde6f78c08792ac4e3c7122caa32a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Устюжанинов П.Л.\nМесто: корп. 10\, ауд. 203
+DTEND:20261226T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 203
+DTSTART:20261226T070000Z
+STATUS:CONFIRMED
+SUMMARY:Технологическая оснастка (Практическое занятие)
+UID:bbed17eadd6e3aa21fd3a7a68563b7bf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 211
+DTEND:20261230T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 211
+DTSTART:20261230T070000Z
+STATUS:CONFIRMED
+SUMMARY:Автоматизированное проектирование средств технологического оснащения (Практическое занятие)
+UID:0d69056e1a8f11fc04bccebe5fb5c817@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Маринин Е.А.\nМесто: корп. 10\, ауд. 205
+DTEND:20261202T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 205
+DTSTART:20261202T052000Z
+STATUS:CONFIRMED
+SUMMARY:Электрофизические и электрохимические методы обработки материалов (Практическое занятие)
+UID:5f1455d2b4844eb838fb8069543bd36e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Устюжанинов П.Л.\nМесто: корп. 10\, ауд. 203
+DTEND:20261222T155000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 203
+DTSTART:20261222T142000Z
+STATUS:CONFIRMED
+SUMMARY:Технологическая оснастка (Лекция)
+UID:768ea7a98cb3f5b659db3be69f78be46@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Смертин С.А.\nМесто: корп. 10\, ауд. 207
+DTEND:20261223T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 207
+DTSTART:20261223T070000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование станков с числовым программным управлением (Практическое занятие)
+UID:fa438f697bb45ace316c3091072336f7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Симонов М.В.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 205
+DTEND:20261119T141500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 205
+DTSTART:20261119T124500Z
+STATUS:CONFIRMED
+SUMMARY:Технология машиностроения (Лабораторная работа)
+UID:9c2e08cd42aeae92873dafa25dc62b25@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вылегжанин А.Ю.\nМесто: корп. 10\, ауд. 203
+DTEND:20261212T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 203
+DTSTART:20261212T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы технологии машиностроения (Практическое занятие)
+UID:4382b437ef9f829b42c4a3743a0c41ed@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 218
+DTEND:20261126T101500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261126T084500Z
+STATUS:CONFIRMED
+SUMMARY:Автоматизированное проектирование средств технологического оснащения (Лекция)
+UID:245b972fae1574d1e60e28bfc8f9bda3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Томилов Д.Р.\nМесто: корп. 1\, ауд. 515
+DTEND:20261121T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 1\, ауд. 515
+DTSTART:20261121T052000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
+UID:b44b946f6d0437b71c7b9bfe2b2e90e3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Томилов Д.Р.\nМесто: корп. 1\, ауд. 515
+DTEND:20261205T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 1\, ауд. 515
+DTSTART:20261205T052000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
+UID:bd579544d48aebad84e816ee753cc5b4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кувалдин Ю.И.\nМесто: корп. 10\, ауд. 214
+DTEND:20261212T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 214
+DTSTART:20261212T052000Z
+STATUS:CONFIRMED
+SUMMARY:Основы технологии машиностроения (Лекция)
+UID:0611361360666115d4d6ffb6896b2774@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смертин С.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 207
+DTEND:20261203T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 207
+DTSTART:20261203T070000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование станков с числовым программным управлением (Лабораторная работа)
+UID:421b73b7b86a77761aade38ddec19911@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Томилов Д.Р.\nМесто: корп. 1\, ауд. 515
+DTEND:20261205T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 1\, ауд. 515
+DTSTART:20261205T070000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность жизнедеятельности (Практическое занятие)
+UID:c3a227924aec1812d70f188d3ba77247@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Смертин С.А.\nМесто: корп. 10\, ауд. 207
+DTEND:20261209T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 207
+DTSTART:20261209T070000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование станков с числовым программным управлением (Практическое занятие)
+UID:516ff46b37b8c29ed7358a36619827dc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Сергеев Д.Г.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
+DTEND:20261221T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 215
+DTSTART:20261221T110000Z
+STATUS:CONFIRMED
+SUMMARY:Автоматизированное проектирование средств технологического оснащения (Лабораторная работа)
+UID:c233f49ab4f8e1a8a46e092a6c1c354d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 211
+DTEND:20261218T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 211
+DTSTART:20261218T052000Z
+STATUS:CONFIRMED
+SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лабораторная работа)
+UID:9199c4fc237ca088790e49be2467fa5b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кувалдин Ю.И.\nМесто: корп. 10\, ауд. 214
+DTEND:20261128T065000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 214
+DTSTART:20261128T052000Z
+STATUS:CONFIRMED
+SUMMARY:Основы технологии машиностроения (Лекция)
+UID:86bf12346193aaa1a516d11f5d39a9f1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Маринин Е.А.\nМесто: корп. 10\, ауд. 218
+DTEND:20261224T123000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 218
+DTSTART:20261224T110000Z
+STATUS:CONFIRMED
+SUMMARY:Электрофизические и электрохимические методы обработки материалов (Лекция)
+UID:f21b156f2ffe81a2020822afac1637b1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смертин С.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 207
+DTEND:20261229T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 207
+DTSTART:20261229T070000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование станков с числовым программным управлением (Лабораторная работа)
+UID:d92e9d12959f8d638787d7d1c06b0382@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Апатов К.Ю.\nМесто: корп. 10\, ауд. 203
+DTEND:20261124T141500Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 203
+DTSTART:20261124T124500Z
+STATUS:CONFIRMED
+SUMMARY:Автоматизация производственных процессов в машиностроении (Лекция)
+UID:756278d5de6880e0d3f117c151c8c12d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001735Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сергеев Д.Г.\nМесто: корп. 10\, ауд. 211
+DTEND:20261216T083000Z
+LAST-MODIFIED:20261219T001735Z
+LOCATION:корп. 10\, ауд. 211
+DTSTART:20261216T070000Z
+STATUS:CONFIRMED
+SUMMARY:Автоматизированное проектирование средств технологического оснащения (Практическое занятие)
+UID:4312f976b6fa76ee869a41254560ceee@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR

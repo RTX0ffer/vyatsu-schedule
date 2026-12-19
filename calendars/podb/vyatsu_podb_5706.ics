@@ -7,4 +7,103 @@ X-WR-CALNAME:Расписание ВятГУ ПОДб-5706
 X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Смольняк И.В.\nМесто: корп. 14\, ауд. 219
+DTEND:20261228T123000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 219
+DTSTART:20261228T110000Z
+STATUS:CONFIRMED
+SUMMARY:История международных отношений (Лекция)
+UID:41f37cff747e9f3d34f9635a84387e14@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 14\, ауд. 219
+DTEND:20261229T083000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 219
+DTSTART:20261229T070000Z
+STATUS:CONFIRMED
+SUMMARY:Новая и новейшая история стран Азии и Африки (Лекция)
+UID:9879f925d1c3d92a7b749e50679051af@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Чучкалов А.В.\nМесто: корп. 14\, ауд. 219
+DTEND:20261229T101500Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 219
+DTSTART:20261229T084500Z
+STATUS:CONFIRMED
+SUMMARY:Новая и новейшая история стран Азии и Африки (Практическое занятие)
+UID:43a793e0b6d4f2321cdd1be3b08b7198@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 14\, ауд. 331
+DTEND:20261228T083000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 331
+DTSTART:20261228T070000Z
+STATUS:CONFIRMED
+SUMMARY:Новая и новейшая история стран Азии и Африки (Лекция)
+UID:3077eaa8ac1ad0c6a78ee3b87acfa7ff@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чучкалов А.В.\nМесто: корп. 14\, ауд. 219
+DTEND:20261229T065000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 219
+DTSTART:20261229T052000Z
+STATUS:CONFIRMED
+SUMMARY:Новая и новейшая история стран Азии и Африки (Лекция)
+UID:75f8306f0ce8999b158e79287ec99e95@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Чучкалов А.В.\nМесто: корп. 14\, ауд. 209
+DTEND:20261230T083000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 209
+DTSTART:20261230T070000Z
+STATUS:CONFIRMED
+SUMMARY:Новая и новейшая история стран Азии и Африки (Практическое занятие)
+UID:57cde6c8243bb64eb1001263eb541513@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Смольняк И.В.\nМесто: корп. 14\, ауд. 219
+DTEND:20261228T141500Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 219
+DTSTART:20261228T124500Z
+STATUS:CONFIRMED
+SUMMARY:История международных отношений (Практическое занятие)
+UID:a102a0b8bd1486c58a9bd92d9adb3838@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Чучкалов А.В.\nМесто: корп. 14\, ауд. 209
+DTEND:20261230T065000Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 209
+DTSTART:20261230T052000Z
+STATUS:CONFIRMED
+SUMMARY:Новая и новейшая история стран Азии и Африки (Практическое занятие)
+UID:e6502bda6c577a246d3e882dfab6c6ed@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001728Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Чучкалов А.В.\nМесто: корп. 14\, ауд. 331
+DTEND:20261228T101500Z
+LAST-MODIFIED:20261219T001728Z
+LOCATION:корп. 14\, ауд. 331
+DTSTART:20261228T084500Z
+STATUS:CONFIRMED
+SUMMARY:Новая и новейшая история стран Азии и Африки (Практическое занятие)
+UID:d2a985b60c1d9e6204ee923bebea4be1@vyatsu.schedule
+END:VEVENT
 END:VCALENDAR

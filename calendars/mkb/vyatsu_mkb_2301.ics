@@ -8,32 +8,21 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 204
-DTEND:20261217T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 204
-DTSTART:20261217T084500Z
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 207
+DTEND:20261224T083000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 207
+DTSTART:20261224T070000Z
 STATUS:CONFIRMED
 SUMMARY:Математический анализ (Практическое занятие)
-UID:37d289667e98d3210e9b3a3cd888e27f@vyatsu.schedule
+UID:edfb91e2b4bf87e5bde899371c80ed46@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 140
-DTEND:20261128T083000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 140
-DTSTART:20261128T070000Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
-UID:a6dc122dbcbde17946ff32eeb56a9898@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 302
 DTEND:20261121T083000Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 302
 DTSTART:20261121T070000Z
 STATUS:CONFIRMED
@@ -41,10 +30,10 @@ SUMMARY:Архитектура компьютера и компьютерных 
 UID:a50a09030923ca2c7472b56d9735cb0b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 2\nМесто: корп. 16\, ауд. 320
 DTEND:20261130T141500Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 320
 DTSTART:20261130T124500Z
 STATUS:CONFIRMED
@@ -52,65 +41,10 @@ SUMMARY:Архитектура компьютера и компьютерных 
 UID:98f1f24b71be8a03b60f25e2a43a99aa@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 319
-DTEND:20261212T123000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 319
-DTSTART:20261212T110000Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
-UID:424eb6233a7261e9fb04da52e24359da@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 16\, ауд. 217
-DTEND:20261209T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 217
-DTSTART:20261209T084500Z
-STATUS:CONFIRMED
-SUMMARY:Алгебра (Практическое занятие)
-UID:728b084c2bd400a97329ba9fce2b53b0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 133
-DTEND:20261214T123000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 133
-DTSTART:20261214T110000Z
-STATUS:CONFIRMED
-SUMMARY:Программирование на Python (Лабораторная работа)
-UID:dad47e3e8593026f3a31e3391ccba11e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 2\nМесто: корп. 16\, ауд. 320
-DTEND:20261214T123000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 320
-DTSTART:20261214T110000Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
-UID:4c0eb472924c498f9174109fa60f3a02@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 119а
-DTEND:20261124T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 119а
-DTSTART:20261124T084500Z
-STATUS:CONFIRMED
-SUMMARY:Аналитическая геометрия (Практическое занятие)
-UID:19313e65b09202b3ed052a12f563669b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Киселева Н.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
 DTEND:20261208T141500Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 14\, ауд. 106
 DTSTART:20261208T124500Z
 STATUS:CONFIRMED
@@ -118,10 +52,10 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:21b7ee4a126a0a6628a688889616c273@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 130
 DTEND:20261201T083000Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 14\, ауд. 130
 DTSTART:20261201T070000Z
 STATUS:CONFIRMED
@@ -129,54 +63,21 @@ SUMMARY:Программирование на Python (Лабораторная �
 UID:74e14aa1f027aedc62edb5a6cb11d25d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Ляпунов Д.Ю.\nМесто: корп. 16\, ауд. 322
-DTEND:20261208T123000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 322
-DTSTART:20261208T110000Z
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 302
+DTEND:20261225T083000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 302
+DTSTART:20261225T070000Z
 STATUS:CONFIRMED
-SUMMARY:Архитектура компьютера и компьютерных сетей (Лекция)
-UID:add96652bc18e5e3a630407a4f6adb79@vyatsu.schedule
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
+UID:60e434b265e2e07e31d85058102aec17@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 2\, ауд. 300
-DTEND:20261216T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 2\, ауд. 300
-DTSTART:20261216T084500Z
-STATUS:CONFIRMED
-SUMMARY:Алгебра (Практическое занятие)
-UID:62a31113f039405833de6d1197530608@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Загребина Л.А.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 115
-DTEND:20261208T141500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 115
-DTSTART:20261208T124500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:335d5aa50eefcb7bb478bb1b4de42792@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 217
-DTEND:20261209T065000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 217
-DTSTART:20261209T052000Z
-STATUS:CONFIRMED
-SUMMARY:Математический анализ (Лекция)
-UID:fef32a16558ca72d33cb6ef6e79eeda5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 2\nМесто: корп. 16\, ауд. 320
 DTEND:20261214T141500Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 320
 DTSTART:20261214T124500Z
 STATUS:CONFIRMED
@@ -184,10 +85,10 @@ SUMMARY:Архитектура компьютера и компьютерных 
 UID:95a51a38bafcafa1f0518686a7fa5783@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 2\, ауд. 300
 DTEND:20261202T101500Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 2\, ауд. 300
 DTSTART:20261202T084500Z
 STATUS:CONFIRMED
@@ -195,43 +96,32 @@ SUMMARY:Алгебра (Практическое занятие)
 UID:89bcca11f953d83bb20d95c76ef182d1@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 130
-DTEND:20261215T083000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 130
-DTSTART:20261215T070000Z
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 133
+DTEND:20261225T065000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 133
+DTSTART:20261225T052000Z
 STATUS:CONFIRMED
 SUMMARY:Программирование на Python (Лабораторная работа)
-UID:53042bf0ea088a5a34b3baf7fbb65b75@vyatsu.schedule
+UID:f5c6268b4b530cec9bef21beadc4f4f6@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Мамаева Е.А.\nМесто: корп. 14\, ауд. 140
-DTEND:20261207T141500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 140
-DTSTART:20261207T124500Z
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 217
+DTEND:20261225T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261225T110000Z
 STATUS:CONFIRMED
-SUMMARY:Теория и программирование баз данных (Лабораторная работа)
-UID:0ffddf6696c067e0328684a3d238beb5@vyatsu.schedule
+SUMMARY:Аналитическая геометрия (Практическое занятие)
+UID:87841759eae9a0c6fa2eab4b24d044cb@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Мамаева Е.А.\nМесто: корп. 16\, ауд. 318
-DTEND:20261207T123000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 318
-DTSTART:20261207T110000Z
-STATUS:CONFIRMED
-SUMMARY:Теория и программирование баз данных (Лекция)
-UID:2b43bb6ee10807c9a51d8975fedf71d6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Киселева Н.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
 DTEND:20261124T141500Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 14\, ауд. 106
 DTSTART:20261124T124500Z
 STATUS:CONFIRMED
@@ -239,21 +129,10 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:2e88f88578f06a29560fe18b831aca5b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Загребина Л.А.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 115
-DTEND:20261201T141500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 115
-DTSTART:20261201T124500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:49f3e319301b708e6aeb59c8008d5f91@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 119а
 DTEND:20261208T083000Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 119а
 DTSTART:20261208T070000Z
 STATUS:CONFIRMED
@@ -261,10 +140,10 @@ SUMMARY:Аналитическая геометрия (Лекция)
 UID:f4b82aa0b30800e5222fbc2c968cb9df@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 16\, ауд. 204
 DTEND:20261119T065000Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 204
 DTSTART:20261119T052000Z
 STATUS:CONFIRMED
@@ -272,21 +151,10 @@ SUMMARY:Алгебра (Практическое занятие)
 UID:3f89543aadad4e3d3a70dc41e21d10b4@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кушова И.А.\nМесто: корп. 16\, ауд. 217
-DTEND:20261130T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 217
-DTSTART:20261130T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы российского законодательства (Практическое занятие)
-UID:8e2669df5bf60118ecf2d41928c89041@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 133
 DTEND:20261130T123000Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 14\, ауд. 133
 DTSTART:20261130T110000Z
 STATUS:CONFIRMED
@@ -294,10 +162,21 @@ SUMMARY:Программирование на Python (Лабораторная �
 UID:d4340fe19661fd0a445ee79aa4158789@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 130
+DTEND:20261229T083000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 130
+DTSTART:20261229T070000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование на Python (Лабораторная работа)
+UID:815feafe99db885ac4cd6212e368f47d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Мамаева Е.А.\nМесто: корп. 14\, ауд. 140
 DTEND:20261123T141500Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 14\, ауд. 140
 DTSTART:20261123T124500Z
 STATUS:CONFIRMED
@@ -305,76 +184,21 @@ SUMMARY:Теория и программирование баз данных (Л
 UID:df90bb22471f0a33235c0eab8b0f4d96@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 2\nМесто: корп. 16\, ауд. 320
-DTEND:20261130T123000Z
-LAST-MODIFIED:20261218T002450Z
+DTEND:20261228T123000Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 320
-DTSTART:20261130T110000Z
+DTSTART:20261228T110000Z
 STATUS:CONFIRMED
 SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
-UID:7fc2b1f105d5a421fab39f519e1b3e96@vyatsu.schedule
+UID:db3d2215c80114b0be61aa74fae44df7@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 2\, ауд. 300
-DTEND:20261118T083000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 2\, ауд. 300
-DTSTART:20261118T070000Z
-STATUS:CONFIRMED
-SUMMARY:Алгебра (Лекция)
-UID:00c72e7dfaaa81c901890845e722a0aa@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Мамаева Е.А.\nМесто: корп. 16\, ауд. 318
-DTEND:20261123T123000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 318
-DTSTART:20261123T110000Z
-STATUS:CONFIRMED
-SUMMARY:Теория и программирование баз данных (Лекция)
-UID:f3a3d68414626023b9fdb9ce3a7d62ea@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 133
-DTEND:20261127T065000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 133
-DTSTART:20261127T052000Z
-STATUS:CONFIRMED
-SUMMARY:Программирование на Python (Лабораторная работа)
-UID:74114c5eb80335fd1fa0afa1cbde3ea2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 204
-DTEND:20261201T123000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 204
-DTSTART:20261201T110000Z
-STATUS:CONFIRMED
-SUMMARY:Аналитическая геометрия (Практическое занятие)
-UID:6c472d2631a04276858e986e3dedd7ee@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кушова И.А.\nМесто: корп. 16\, ауд. 217
-DTEND:20261214T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 217
-DTSTART:20261214T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы российского законодательства (Практическое занятие)
-UID:d4dd80dc0f742f51b4bbc57468582704@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 204
 DTEND:20261215T101500Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 204
 DTSTART:20261215T084500Z
 STATUS:CONFIRMED
@@ -382,21 +206,10 @@ SUMMARY:Аналитическая геометрия (Лекция)
 UID:bd5576590ef7bc1f0f3cbc8ff1de08f7@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 119а
-DTEND:20261124T083000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 119а
-DTSTART:20261124T070000Z
-STATUS:CONFIRMED
-SUMMARY:Аналитическая геометрия (Лекция)
-UID:81ef98157f9afc2e11a97eee5dc7ecf7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Киселева Н.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
 DTEND:20261201T141500Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 14\, ауд. 106
 DTSTART:20261201T124500Z
 STATUS:CONFIRMED
@@ -404,43 +217,10 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:6bfa91ece9385a843846d340a0dece8e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 2\, ауд. 300
-DTEND:20261202T083000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 2\, ауд. 300
-DTSTART:20261202T070000Z
-STATUS:CONFIRMED
-SUMMARY:Алгебра (Лекция)
-UID:f01a1447ad938c41c138f0ebb7cd9687@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Загребина Л.А.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 115
-DTEND:20261215T141500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 115
-DTSTART:20261215T124500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:f7088750fe8e5d5b533db1983ad3a5c7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 16\, ауд. 217
-DTEND:20261209T083000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 217
-DTSTART:20261209T070000Z
-STATUS:CONFIRMED
-SUMMARY:Алгебра (Лекция)
-UID:46fade4aaa09974d7f246ff29d739f00@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 302
 DTEND:20261127T101500Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 302
 DTSTART:20261127T084500Z
 STATUS:CONFIRMED
@@ -448,65 +228,10 @@ SUMMARY:Архитектура компьютера и компьютерных 
 UID:1202f29902ba1bc8b31b435be488e534@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 2\, ауд. 300
-DTEND:20261118T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 2\, ауд. 300
-DTSTART:20261118T084500Z
-STATUS:CONFIRMED
-SUMMARY:Алгебра (Практическое занятие)
-UID:d8314535bbc131487e3074ce69e172ea@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 2\, ауд. 206
-DTEND:20261118T065000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 2\, ауд. 206
-DTSTART:20261118T052000Z
-STATUS:CONFIRMED
-SUMMARY:Алгебра (Практическое занятие)
-UID:6287d7149ae0298d77bc6c6db4cb097d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 16\, ауд. 204
-DTEND:20261203T065000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 204
-DTSTART:20261203T052000Z
-STATUS:CONFIRMED
-SUMMARY:Алгебра (Практическое занятие)
-UID:a5a46e3f8a9e0101cadf83b41775c573@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 302
-DTEND:20261211T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 302
-DTSTART:20261211T084500Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
-UID:7a2d916e82b38016d07704dec9e421f3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 302
-DTEND:20261211T083000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 302
-DTSTART:20261211T070000Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
-UID:960ac1df4a73b456cfc1af0979f280a0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Ляпунов Д.Ю.\nМесто: корп. 16\, ауд. 322
 DTEND:20261124T123000Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 322
 DTSTART:20261124T110000Z
 STATUS:CONFIRMED
@@ -514,65 +239,10 @@ SUMMARY:Архитектура компьютера и компьютерных 
 UID:ea3bc5f72c71af43e4b7fd25a2fe1b3a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 204
-DTEND:20261201T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 204
-DTSTART:20261201T084500Z
-STATUS:CONFIRMED
-SUMMARY:Аналитическая геометрия (Лекция)
-UID:74f800a9e553d77aa23fd2f8903f844b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Киселева Н.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
-DTEND:20261215T141500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 106
-DTSTART:20261215T124500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:83c7f49566d8bb4b66f442149ad11287@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Загребина Л.А.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 115
-DTEND:20261124T141500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 115
-DTSTART:20261124T124500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:f642e6d25a563d913d59939a7eef3ed0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 204
-DTEND:20261215T123000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 204
-DTSTART:20261215T110000Z
-STATUS:CONFIRMED
-SUMMARY:Аналитическая геометрия (Практическое занятие)
-UID:94f1c0052e9b425c4f5d8cb2321c0a15@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 16\, ауд. 204
-DTEND:20261217T065000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 204
-DTSTART:20261217T052000Z
-STATUS:CONFIRMED
-SUMMARY:Алгебра (Практическое занятие)
-UID:42a8a8001010e4295c669d7639e7e96b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 204
 DTEND:20261203T083000Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 204
 DTSTART:20261203T070000Z
 STATUS:CONFIRMED
@@ -580,32 +250,21 @@ SUMMARY:Математический анализ (Лекция)
 UID:09a5e62b21de4efede1acb7669d3161d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 217
-DTEND:20261211T123000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 217
-DTSTART:20261211T110000Z
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 136
+DTEND:20261226T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 136
+DTSTART:20261226T110000Z
 STATUS:CONFIRMED
-SUMMARY:Аналитическая геометрия (Практическое занятие)
-UID:04ac9dcd3ff041bfb71084714f4e5391@vyatsu.schedule
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
+UID:0ea1030d612300453f0b64e6dfa713f6@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 207
-DTEND:20261210T123000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 207
-DTSTART:20261210T110000Z
-STATUS:CONFIRMED
-SUMMARY:Математический анализ (Практическое занятие)
-UID:5738a416acdc21c5ae02b65db8e80260@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 2\, ауд. 300
 DTEND:20261216T083000Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 2\, ауд. 300
 DTSTART:20261216T070000Z
 STATUS:CONFIRMED
@@ -613,32 +272,21 @@ SUMMARY:Алгебра (Лекция)
 UID:f581781c9f69d3b2dd44c2eb7d68215d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 130
-DTEND:20261127T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 130
-DTSTART:20261127T084500Z
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 204
+DTEND:20261229T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 204
+DTSTART:20261229T084500Z
 STATUS:CONFIRMED
-SUMMARY:Программирование на Python (Лабораторная работа)
-UID:f034031b50e4174bfdc55037c532cd83@vyatsu.schedule
+SUMMARY:Аналитическая геометрия (Лекция)
+UID:332983cabd4f3f49c0857ddea8e8620e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 207
-DTEND:20261210T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 207
-DTSTART:20261210T084500Z
-STATUS:CONFIRMED
-SUMMARY:Математический анализ (Практическое занятие)
-UID:7b7905ff11d26395d1157993efdc597c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 204
 DTEND:20261203T101500Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 204
 DTSTART:20261203T084500Z
 STATUS:CONFIRMED
@@ -646,43 +294,10 @@ SUMMARY:Математический анализ (Практическое за
 UID:935799397c13af122d23cfb303b21d05@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 217
-DTEND:20261214T083000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 217
-DTSTART:20261214T070000Z
-STATUS:CONFIRMED
-SUMMARY:Математический анализ (Лекция)
-UID:cbfd9b8b56e0ea7d682423edbf17ff8d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 319
-DTEND:20261212T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 319
-DTSTART:20261212T084500Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
-UID:2b5bd45100e644752a5d9b802adfa801@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 130
-DTEND:20261211T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 130
-DTSTART:20261211T084500Z
-STATUS:CONFIRMED
-SUMMARY:Программирование на Python (Лабораторная работа)
-UID:b41ba3eb555b03f231ef4db3a777ad8e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 302
 DTEND:20261121T101500Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 302
 DTSTART:20261121T084500Z
 STATUS:CONFIRMED
@@ -690,54 +305,10 @@ SUMMARY:Архитектура компьютера и компьютерных 
 UID:8fcc4c0cbda964632c1318ce3dfb5dfd@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 217
-DTEND:20261125T065000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 217
-DTSTART:20261125T052000Z
-STATUS:CONFIRMED
-SUMMARY:Математический анализ (Лекция)
-UID:e020a1d705f4209e7264b61f172a9087@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 207
-DTEND:20261126T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 207
-DTSTART:20261126T084500Z
-STATUS:CONFIRMED
-SUMMARY:Математический анализ (Практическое занятие)
-UID:15b93a519710b2aef64fe9d7e414f4b8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 217
-DTEND:20261127T123000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 217
-DTSTART:20261127T110000Z
-STATUS:CONFIRMED
-SUMMARY:Аналитическая геометрия (Практическое занятие)
-UID:61789c5bd404a3d4bf171d3172d67611@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 16\, ауд. 207
-DTEND:20261210T141500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 16\, ауд. 207
-DTSTART:20261210T124500Z
-STATUS:CONFIRMED
-SUMMARY:Алгебра (Практическое занятие)
-UID:81a514b40a04cfd4a2c8cadb835973b6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 302
 DTEND:20261127T083000Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 302
 DTSTART:20261127T070000Z
 STATUS:CONFIRMED
@@ -745,10 +316,10 @@ SUMMARY:Архитектура компьютера и компьютерных 
 UID:5188ad8fd22ae32354618561db7dc624@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 119а
 DTEND:20261208T101500Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 119а
 DTSTART:20261208T084500Z
 STATUS:CONFIRMED
@@ -756,32 +327,21 @@ SUMMARY:Аналитическая геометрия (Практическое 
 UID:0f79b01c61e5f440db4acde428d84dac@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 140
-DTEND:20261128T101500Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 140
-DTSTART:20261128T084500Z
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 204
+DTEND:20261217T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 204
+DTSTART:20261217T084500Z
 STATUS:CONFIRMED
-SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
-UID:e1ec3ff82dd27c60d7532fdd62929788@vyatsu.schedule
+SUMMARY:Математический анализ (Практическое занятие)
+UID:37d289667e98d3210e9b3a3cd888e27f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 133
-DTEND:20261211T065000Z
-LAST-MODIFIED:20261218T002450Z
-LOCATION:корп. 14\, ауд. 133
-DTSTART:20261211T052000Z
-STATUS:CONFIRMED
-SUMMARY:Программирование на Python (Лабораторная работа)
-UID:134012c01b841e8bae6f2af4d4e559d2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 207
 DTEND:20261126T123000Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 207
 DTSTART:20261126T110000Z
 STATUS:CONFIRMED
@@ -789,14 +349,751 @@ SUMMARY:Математический анализ (Практическое за
 UID:78b2a3beb067ec325db63cb08600aa17@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261218T002450Z
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кушова И.А.\nМесто: корп. 16\, ауд. 217
+DTEND:20261228T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261228T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы российского законодательства (Практическое занятие)
+UID:ebe2f66aba0095428aaaa88b4f57a106@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 133
+DTEND:20261214T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 133
+DTSTART:20261214T110000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование на Python (Лабораторная работа)
+UID:dad47e3e8593026f3a31e3391ccba11e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 119а
+DTEND:20261124T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 119а
+DTSTART:20261124T084500Z
+STATUS:CONFIRMED
+SUMMARY:Аналитическая геометрия (Практическое занятие)
+UID:19313e65b09202b3ed052a12f563669b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 217
+DTEND:20261209T065000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261209T052000Z
+STATUS:CONFIRMED
+SUMMARY:Математический анализ (Лекция)
+UID:fef32a16558ca72d33cb6ef6e79eeda5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 136
+DTEND:20261226T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 136
+DTSTART:20261226T084500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
+UID:f02fd46cea589cad9eeba4e5edbe30f6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 16\, ауд. 217
+DTEND:20261223T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261223T084500Z
+STATUS:CONFIRMED
+SUMMARY:Алгебра (Практическое занятие)
+UID:ace4d34ab31c1d13e4333ccfb9c34c58@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Мамаева Е.А.\nМесто: корп. 16\, ауд. 318
+DTEND:20261123T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 318
+DTSTART:20261123T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теория и программирование баз данных (Лекция)
+UID:f3a3d68414626023b9fdb9ce3a7d62ea@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 119а
+DTEND:20261124T083000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 119а
+DTSTART:20261124T070000Z
+STATUS:CONFIRMED
+SUMMARY:Аналитическая геометрия (Лекция)
+UID:81ef98157f9afc2e11a97eee5dc7ecf7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 16\, ауд. 217
+DTEND:20261209T083000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261209T070000Z
+STATUS:CONFIRMED
+SUMMARY:Алгебра (Лекция)
+UID:46fade4aaa09974d7f246ff29d739f00@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 16\, ауд. 204
+DTEND:20261203T065000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 204
+DTSTART:20261203T052000Z
+STATUS:CONFIRMED
+SUMMARY:Алгебра (Практическое занятие)
+UID:a5a46e3f8a9e0101cadf83b41775c573@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 302
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 302
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
+UID:7a2d916e82b38016d07704dec9e421f3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 2\nМесто: корп. 16\, ауд. 320
+DTEND:20261228T141500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 320
+DTSTART:20261228T124500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
+UID:f297f43fc8723ccfe1d0386aa6877548@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 302
+DTEND:20261211T083000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 302
+DTSTART:20261211T070000Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
+UID:960ac1df4a73b456cfc1af0979f280a0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 204
+DTEND:20261201T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 204
+DTSTART:20261201T084500Z
+STATUS:CONFIRMED
+SUMMARY:Аналитическая геометрия (Лекция)
+UID:74f800a9e553d77aa23fd2f8903f844b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Ляпунов Д.Ю.\nМесто: корп. 16\, ауд. 322
+DTEND:20261222T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 322
+DTSTART:20261222T110000Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лекция)
+UID:240747d6dd064c5bdd16356d2049189b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 16\, ауд. 204
+DTEND:20261217T065000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 204
+DTSTART:20261217T052000Z
+STATUS:CONFIRMED
+SUMMARY:Алгебра (Практическое занятие)
+UID:42a8a8001010e4295c669d7639e7e96b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 207
+DTEND:20261224T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 207
+DTSTART:20261224T084500Z
+STATUS:CONFIRMED
+SUMMARY:Математический анализ (Практическое занятие)
+UID:4a94c2170845062b059634dad46ba0f2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 207
+DTEND:20261210T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 207
+DTSTART:20261210T110000Z
+STATUS:CONFIRMED
+SUMMARY:Математический анализ (Практическое занятие)
+UID:5738a416acdc21c5ae02b65db8e80260@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 130
+DTEND:20261127T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 130
+DTSTART:20261127T084500Z
+STATUS:CONFIRMED
+SUMMARY:Программирование на Python (Лабораторная работа)
+UID:f034031b50e4174bfdc55037c532cd83@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 207
+DTEND:20261210T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 207
+DTSTART:20261210T084500Z
+STATUS:CONFIRMED
+SUMMARY:Математический анализ (Практическое занятие)
+UID:7b7905ff11d26395d1157993efdc597c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 319
+DTEND:20261212T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 319
+DTSTART:20261212T084500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
+UID:2b5bd45100e644752a5d9b802adfa801@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 207
+DTEND:20261126T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 207
+DTSTART:20261126T084500Z
+STATUS:CONFIRMED
+SUMMARY:Математический анализ (Практическое занятие)
+UID:15b93a519710b2aef64fe9d7e414f4b8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 16\, ауд. 207
+DTEND:20261210T141500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 207
+DTSTART:20261210T124500Z
+STATUS:CONFIRMED
+SUMMARY:Алгебра (Практическое занятие)
+UID:81a514b40a04cfd4a2c8cadb835973b6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 16\, ауд. 217
+DTEND:20261223T083000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261223T070000Z
+STATUS:CONFIRMED
+SUMMARY:Алгебра (Лекция)
+UID:33476348c7dfb0af83749e5e264d6d50@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 302
+DTEND:20261225T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 302
+DTSTART:20261225T084500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
+UID:b7ba9b6f2911d019d7786b383a1ee2dc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 140
+DTEND:20261128T083000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 140
+DTSTART:20261128T070000Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
+UID:a6dc122dbcbde17946ff32eeb56a9898@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 16\, ауд. 217
+DTEND:20261209T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261209T084500Z
+STATUS:CONFIRMED
+SUMMARY:Алгебра (Практическое занятие)
+UID:728b084c2bd400a97329ba9fce2b53b0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 2\, ауд. 300
+DTEND:20261216T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 2\, ауд. 300
+DTSTART:20261216T084500Z
+STATUS:CONFIRMED
+SUMMARY:Алгебра (Практическое занятие)
+UID:62a31113f039405833de6d1197530608@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Загребина Л.А.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 115
+DTEND:20261208T141500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 115
+DTSTART:20261208T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:335d5aa50eefcb7bb478bb1b4de42792@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Мамаева Е.А.\nМесто: корп. 14\, ауд. 140
+DTEND:20261207T141500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 140
+DTSTART:20261207T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и программирование баз данных (Лабораторная работа)
+UID:0ffddf6696c067e0328684a3d238beb5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Мамаева Е.А.\nМесто: корп. 16\, ауд. 318
+DTEND:20261207T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 318
+DTSTART:20261207T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теория и программирование баз данных (Лекция)
+UID:2b43bb6ee10807c9a51d8975fedf71d6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кушова И.А.\nМесто: корп. 16\, ауд. 217
+DTEND:20261130T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261130T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы российского законодательства (Практическое занятие)
+UID:8e2669df5bf60118ecf2d41928c89041@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 133
+DTEND:20261127T065000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 133
+DTSTART:20261127T052000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование на Python (Лабораторная работа)
+UID:74114c5eb80335fd1fa0afa1cbde3ea2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 119а
+DTEND:20261222T083000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 119а
+DTSTART:20261222T070000Z
+STATUS:CONFIRMED
+SUMMARY:Аналитическая геометрия (Лекция)
+UID:344fc67f13025ddaaf795a7e17316a14@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Загребина Л.А.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 115
+DTEND:20261215T141500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 115
+DTSTART:20261215T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:f7088750fe8e5d5b533db1983ad3a5c7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Загребина Л.А.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 115
+DTEND:20261229T141500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 115
+DTSTART:20261229T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:cc063e4f2f676495edeb26ff6f403b27@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Киселева Н.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
+DTEND:20261215T141500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 106
+DTSTART:20261215T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:83c7f49566d8bb4b66f442149ad11287@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Загребина Л.А.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 115
+DTEND:20261124T141500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 115
+DTSTART:20261124T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:f642e6d25a563d913d59939a7eef3ed0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 130
+DTEND:20261225T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 130
+DTSTART:20261225T084500Z
+STATUS:CONFIRMED
+SUMMARY:Программирование на Python (Лабораторная работа)
+UID:a0a369f1527c1b45f350173ca343e008@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 2\, ауд. 300
+DTEND:20261230T083000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 2\, ауд. 300
+DTSTART:20261230T070000Z
+STATUS:CONFIRMED
+SUMMARY:Алгебра (Лекция)
+UID:5a6dce4810de9817000215aa98c18c49@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Мамаева Е.А.\nМесто: корп. 14\, ауд. 314
+DTEND:20261221T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 314
+DTSTART:20261221T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теория и программирование баз данных (Лекция)
+UID:89f8ea4051bea31215070d29cf5066ca@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 130
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 130
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Программирование на Python (Лабораторная работа)
+UID:b41ba3eb555b03f231ef4db3a777ad8e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 217
+DTEND:20261125T065000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261125T052000Z
+STATUS:CONFIRMED
+SUMMARY:Математический анализ (Лекция)
+UID:e020a1d705f4209e7264b61f172a9087@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 217
+DTEND:20261127T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261127T110000Z
+STATUS:CONFIRMED
+SUMMARY:Аналитическая геометрия (Практическое занятие)
+UID:61789c5bd404a3d4bf171d3172d67611@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 217
+DTEND:20261214T083000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261214T070000Z
+STATUS:CONFIRMED
+SUMMARY:Математический анализ (Лекция)
+UID:cbfd9b8b56e0ea7d682423edbf17ff8d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 140
+DTEND:20261128T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 140
+DTSTART:20261128T084500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
+UID:e1ec3ff82dd27c60d7532fdd62929788@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 204
 DTEND:20261217T083000Z
-LAST-MODIFIED:20261218T002450Z
+LAST-MODIFIED:20261219T001731Z
 LOCATION:корп. 16\, ауд. 204
 DTSTART:20261217T070000Z
 STATUS:CONFIRMED
 SUMMARY:Математический анализ (Лекция)
 UID:8bdf0264cc5bfc563aaf1daef4e366ee@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 1\nМесто: корп. 16\, ауд. 319
+DTEND:20261212T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 319
+DTSTART:20261212T110000Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
+UID:424eb6233a7261e9fb04da52e24359da@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 2\nМесто: корп. 16\, ауд. 320
+DTEND:20261214T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 320
+DTSTART:20261214T110000Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
+UID:4c0eb472924c498f9174109fa60f3a02@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Ляпунов Д.Ю.\nМесто: корп. 16\, ауд. 322
+DTEND:20261208T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 322
+DTSTART:20261208T110000Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лекция)
+UID:add96652bc18e5e3a630407a4f6adb79@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Мамаева Е.А.\nМесто: корп. 14\, ауд. 140
+DTEND:20261221T141500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 140
+DTSTART:20261221T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория и программирование баз данных (Лабораторная работа)
+UID:7675632ef04fe576eb89d160626d24a8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 130
+DTEND:20261215T083000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 130
+DTSTART:20261215T070000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование на Python (Лабораторная работа)
+UID:53042bf0ea088a5a34b3baf7fbb65b75@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 204
+DTEND:20261229T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 204
+DTSTART:20261229T110000Z
+STATUS:CONFIRMED
+SUMMARY:Аналитическая геометрия (Практическое занятие)
+UID:7a3a30bc3af5cdd02a41f8a40901f2aa@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Загребина Л.А.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 115
+DTEND:20261201T141500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 115
+DTSTART:20261201T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:49f3e319301b708e6aeb59c8008d5f91@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 204
+DTEND:20261201T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 204
+DTSTART:20261201T110000Z
+STATUS:CONFIRMED
+SUMMARY:Аналитическая геометрия (Практическое занятие)
+UID:6c472d2631a04276858e986e3dedd7ee@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ляпунов Д.Ю.\nПодгруппа: 2\nМесто: корп. 16\, ауд. 320
+DTEND:20261130T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 320
+DTSTART:20261130T110000Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура компьютера и компьютерных сетей (Лабораторная работа)
+UID:7fc2b1f105d5a421fab39f519e1b3e96@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Загребина Л.А.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 115
+DTEND:20261222T141500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 115
+DTSTART:20261222T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:a15ea9b03f6be90d9a12be9019fe04e7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Трефилова Е.С.\nМесто: корп. 16\, ауд. 217
+DTEND:20261223T065000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261223T052000Z
+STATUS:CONFIRMED
+SUMMARY:Математический анализ (Лекция)
+UID:59fc5fe00bf78a00f9aad5f25819f0bf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 2\, ауд. 300
+DTEND:20261202T083000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 2\, ауд. 300
+DTSTART:20261202T070000Z
+STATUS:CONFIRMED
+SUMMARY:Алгебра (Лекция)
+UID:f01a1447ad938c41c138f0ebb7cd9687@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 119а
+DTEND:20261222T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 119а
+DTSTART:20261222T084500Z
+STATUS:CONFIRMED
+SUMMARY:Аналитическая геометрия (Практическое занятие)
+UID:b40e21a495d52922d41aa72f13d03cb1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 204
+DTEND:20261215T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 204
+DTSTART:20261215T110000Z
+STATUS:CONFIRMED
+SUMMARY:Аналитическая геометрия (Практическое занятие)
+UID:94f1c0052e9b425c4f5d8cb2321c0a15@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Тимшина Л.В.\nМесто: корп. 16\, ауд. 217
+DTEND:20261211T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261211T110000Z
+STATUS:CONFIRMED
+SUMMARY:Аналитическая геометрия (Практическое занятие)
+UID:04ac9dcd3ff041bfb71084714f4e5391@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лубягина Е.Н.\nМесто: корп. 2\, ауд. 300
+DTEND:20261230T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 2\, ауд. 300
+DTSTART:20261230T084500Z
+STATUS:CONFIRMED
+SUMMARY:Алгебра (Практическое занятие)
+UID:b4547478dc4f9da36c5f447d0ab81e08@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 133
+DTEND:20261228T123000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 133
+DTSTART:20261228T110000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование на Python (Лабораторная работа)
+UID:00fa3fce8ee19dcd81ba8207005c63da@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Киселева Н.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
+DTEND:20261229T141500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 106
+DTSTART:20261229T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:6c6cb7665ddd2c40dfb0d9885659c805@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Киселева Н.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 106
+DTEND:20261222T141500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 106
+DTSTART:20261222T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:adf156472c0c6ee73c9cc1aea05e8c87@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кушова И.А.\nМесто: корп. 16\, ауд. 217
+DTEND:20261214T101500Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 16\, ауд. 217
+DTSTART:20261214T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы российского законодательства (Практическое занятие)
+UID:d4dd80dc0f742f51b4bbc57468582704@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261219T001731Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Разова Е.В.\nПодгруппа: 1\nМесто: корп. 14\, ауд. 133
+DTEND:20261211T065000Z
+LAST-MODIFIED:20261219T001731Z
+LOCATION:корп. 14\, ауд. 133
+DTSTART:20261211T052000Z
+STATUS:CONFIRMED
+SUMMARY:Программирование на Python (Лабораторная работа)
+UID:134012c01b841e8bae6f2af4d4e559d2@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR
