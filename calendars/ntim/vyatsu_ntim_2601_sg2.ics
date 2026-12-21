@@ -7,26 +7,4 @@ X-WR-CALNAME:ВятГУ НТИм-2601 (2 подгр.)
 X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-DTSTAMP:20261219T235217Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 405
-DTEND:20261120T155000Z
-LAST-MODIFIED:20261219T235217Z
-LOCATION:корп. 6\, ауд. 405
-DTSTART:20261120T142000Z
-STATUS:CONFIRMED
-SUMMARY:Экспертиза инновационных наукоемких проектов (Практическое занятие)
-UID:92959ae9b326b7eb375c74093ce4788d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261219T235217Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Юркин Ю.В.\nМесто: корп. 6\, ауд. 405
-DTEND:20261120T172500Z
-LAST-MODIFIED:20261219T235217Z
-LOCATION:корп. 6\, ауд. 405
-DTSTART:20261120T155500Z
-STATUS:CONFIRMED
-SUMMARY:Экспертиза инновационных наукоемких проектов (Практическое занятие)
-UID:7141530c190b41dbb509f9bf5a42622c@vyatsu.schedule
-END:VEVENT
 END:VCALENDAR
