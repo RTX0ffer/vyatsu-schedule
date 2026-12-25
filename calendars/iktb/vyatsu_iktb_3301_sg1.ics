@@ -8,10 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
 DTEND:20261209T123000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 205
 DTSTART:20261209T110000Z
 STATUS:CONFIRMED
@@ -19,10 +19,10 @@ SUMMARY:Теория информации и кодирования (Лабор�
 UID:1b83e2496e742a6bcbda46f62771d753@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Прозоров Д.Е.\nМесто: корп. 3\, ауд. 102
 DTEND:20261215T123000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261215T110000Z
 STATUS:CONFIRMED
@@ -30,362 +30,10 @@ SUMMARY:Основы анализа данных (Лекция)
 UID:98dff52e0efbd3ab0a6a190e6391215a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
-DTEND:20261210T155000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 9\, ауд. 115
-DTSTART:20261210T142000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:886e964fcdd148331039f2ff0f74d03f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.\nМесто: корп. 3\, ауд. 102
-DTEND:20261224T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261224T070000Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Лекция)
-UID:ecc7c0f95ed71dd5679cfa19395d3b43@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261125T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261125T110000Z
-STATUS:CONFIRMED
-SUMMARY:Теория информации и кодирования (Лабораторная работа)
-UID:f55d026925a03816482707ac73da95f2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Суворов Г.В.\nМесто: корп. 1\, ауд. 516
-DTEND:20261212T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261212T084500Z
-STATUS:CONFIRMED
-SUMMARY:Философия (Практическое занятие)
-UID:2ec21ea3d721b8a0f9e11ceecd54d666@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
-DTEND:20261209T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 206
-DTSTART:20261209T052000Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
-UID:a0f14a8b9d467f1d5c60e69f5b16ad66@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смирнов Ю.А.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261204T155000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261204T142000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность операционных систем (Лабораторная работа)
-UID:26caf35334442ca4287d471ff30d3194@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261222T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261222T070000Z
-STATUS:CONFIRMED
-SUMMARY:Цифровые системы передачи и направляющие среды (Лабораторная работа)
-UID:f174b5671733a582cf13c73db18709e1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смирнов Ю.А.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261218T155000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261218T142000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность операционных систем (Лабораторная работа)
-UID:44479e481d4b9a7ecaeb3d03d4bc137d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 2\, ауд. 203
-DTEND:20261225T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 203
-DTSTART:20261225T052000Z
-STATUS:CONFIRMED
-SUMMARY:Теория электросвязи (Практическое занятие)
-UID:4cb18d1e330abb756b271f2ed46022ca@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Прозоров Д.Е.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261124T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261124T110000Z
-STATUS:CONFIRMED
-SUMMARY:Основы анализа данных (Лабораторная работа)
-UID:4d3c478a1d4ac57bfe1015884302a9be@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
-DTEND:20261126T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261126T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория информации и кодирования (Лекция)
-UID:b95035efba93b97bdfcac7c5ad3dc5c7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nМесто: корп. 3\, ауд. 105
-DTEND:20261204T141500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 105
-DTSTART:20261204T124500Z
-STATUS:CONFIRMED
-SUMMARY:Цифровые системы передачи и направляющие среды (Практическое занятие)
-UID:66e8e35159aa351e28ffce18810c5cfd@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261124T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261124T084500Z
-STATUS:CONFIRMED
-SUMMARY:Цифровые системы передачи и направляющие среды (Лабораторная работа)
-UID:46eb94dd850a7a4c117edb3b8cdd8360@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
-DTEND:20261224T155000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 9\, ауд. 115
-DTSTART:20261224T142000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:5378a05ecd2f5d3dd705130ddc7e37eb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
-DTEND:20261210T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261210T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория информации и кодирования (Лекция)
-UID:a7bcd5e806cc03ecb256e9a36f628bee@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
-DTEND:20261210T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261210T110000Z
-STATUS:CONFIRMED
-SUMMARY:Теория информации и кодирования (Практическое занятие)
-UID:23299ed4a234704de7bf43700f60b44a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Прозоров Д.Е.\nМесто: корп. 3\, ауд. 102
-DTEND:20261201T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261201T110000Z
-STATUS:CONFIRMED
-SUMMARY:Основы анализа данных (Лекция)
-UID:a007be448c96f788f01e36d190f32d01@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Прозоров Д.Е.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261124T141500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261124T124500Z
-STATUS:CONFIRMED
-SUMMARY:Основы анализа данных (Лабораторная работа)
-UID:fd95c41d240ad3328ebe89e3aebb9868@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261208T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261208T070000Z
-STATUS:CONFIRMED
-SUMMARY:Цифровые системы передачи и направляющие среды (Лабораторная работа)
-UID:a5d9ae04380bc2618f7b18e4da2ce5d6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Прозоров Д.Е.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261222T141500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261222T124500Z
-STATUS:CONFIRMED
-SUMMARY:Основы анализа данных (Лабораторная работа)
-UID:82765daa228ab46e7199dec3868705bc@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Прозоров Д.Е.\nМесто: корп. 3\, ауд. 102
-DTEND:20261229T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261229T110000Z
-STATUS:CONFIRMED
-SUMMARY:Основы анализа данных (Лекция)
-UID:4baf0ea47fa3d4a96b932d15fa0359ca@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261223T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261223T110000Z
-STATUS:CONFIRMED
-SUMMARY:Теория информации и кодирования (Лабораторная работа)
-UID:85c4a5d551348b56c1179dfeebbefe7f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
-DTEND:20261209T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 206
-DTSTART:20261209T070000Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
-UID:b3e44945b40e44a776fbd6e3976665d7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261208T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261208T084500Z
-STATUS:CONFIRMED
-SUMMARY:Цифровые системы передачи и направляющие среды (Лабораторная работа)
-UID:6cb7a59bb7224bcb5749d1a3147ea001@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 2\, ауд. 203
-DTEND:20261127T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 203
-DTSTART:20261127T052000Z
-STATUS:CONFIRMED
-SUMMARY:Теория электросвязи (Практическое занятие)
-UID:5577ecc67162d0ede8b65291ae92484c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nМесто: корп. 3\, ауд. 105
-DTEND:20261218T141500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 105
-DTSTART:20261218T124500Z
-STATUS:CONFIRMED
-SUMMARY:Цифровые системы передачи и направляющие среды (Практическое занятие)
-UID:93d9c980fbf69536016e846126334b70@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Суворов Г.В.\nМесто: корп. 3\, ауд. 105
-DTEND:20261230T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 105
-DTSTART:20261230T070000Z
-STATUS:CONFIRMED
-SUMMARY:Философия (Практическое занятие)
-UID:472a807598d354c20fe344589c4cc8ba@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
-DTEND:20261127T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204а
-DTSTART:20261127T084500Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
-UID:de52f6c431b36d368737fb7cb3e33cf4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261125T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261125T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория информации и кодирования (Лабораторная работа)
-UID:0fb254dbc263dfa4ff2a2f549d15f4cf@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 2\, ауд. 203
-DTEND:20261211T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 203
-DTSTART:20261211T052000Z
-STATUS:CONFIRMED
-SUMMARY:Теория электросвязи (Практическое занятие)
-UID:c04f43a402b54a8eee7905f0389942c9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 203
-DTEND:20261201T155000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 203
-DTSTART:20261201T142000Z
-STATUS:CONFIRMED
-SUMMARY:Теория электросвязи (Лабораторная работа)
-UID:e7cfc564d6ab9ccf23c0efb3f5107100@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
-DTEND:20261225T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261225T110000Z
-STATUS:CONFIRMED
-SUMMARY:Сети и системы передачи информации (Практическое занятие)
-UID:cc27612bbedfaf8da460d0fa2960552c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Метелев А.П.\nМесто: корп. 3\, ауд. 102
 DTEND:20261216T101500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261216T084500Z
 STATUS:CONFIRMED
@@ -393,10 +41,10 @@ SUMMARY:Цифровые системы передачи и направляющ
 UID:d06da9f1926a95c282b48a19872c2a6d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Метелев А.П.\nМесто: корп. 3\, ауд. 102
 DTEND:20261230T101500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261230T084500Z
 STATUS:CONFIRMED
@@ -404,219 +52,54 @@ SUMMARY:Цифровые системы передачи и направляющ
 UID:e291b4f4a23734e9d273f67cfc98be21@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
-DTEND:20261211T141500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261211T124500Z
-STATUS:CONFIRMED
-SUMMARY:Сети и системы передачи информации (Лекция)
-UID:5aa681b1480580fe9a0cfab8b6664390@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
-DTEND:20261125T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 206
-DTSTART:20261125T052000Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
-UID:7a6a394dc6b2e017d305acedda8afa55@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
-DTEND:20261211T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261211T110000Z
-STATUS:CONFIRMED
-SUMMARY:Сети и системы передачи информации (Практическое занятие)
-UID:c6ae3a977283aa09c6479ca59d6c47f1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 203
-DTEND:20261229T155000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 203
-DTSTART:20261229T142000Z
-STATUS:CONFIRMED
-SUMMARY:Теория электросвязи (Лабораторная работа)
-UID:b5249cad47d769c4d2cbf66f5519e4cf@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
-DTEND:20261126T155000Z
-LAST-MODIFIED:20261224T011742Z
+DTEND:20261224T155000Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 9\, ауд. 115
-DTSTART:20261126T142000Z
+DTSTART:20261224T142000Z
 STATUS:CONFIRMED
 SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:962adad6228be63e8c70bacde0193875@vyatsu.schedule
+UID:5378a05ecd2f5d3dd705130ddc7e37eb@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
-DTEND:20261228T141500Z
-LAST-MODIFIED:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
+DTEND:20261210T101500Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 102
-DTSTART:20261228T124500Z
+DTSTART:20261210T084500Z
 STATUS:CONFIRMED
-SUMMARY:Теория электросвязи (Лекция)
-UID:dd6e520d0e73190441ff1cccaf8c6c8a@vyatsu.schedule
+SUMMARY:Теория информации и кодирования (Лекция)
+UID:a7bcd5e806cc03ecb256e9a36f628bee@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
-DTEND:20261130T141500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261130T124500Z
-STATUS:CONFIRMED
-SUMMARY:Теория электросвязи (Лекция)
-UID:a34b6a33b62f1d2c70e09048126efaff@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смирнов Ю.А.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261218T172500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261218T155500Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность операционных систем (Лабораторная работа)
-UID:58d3ec49cef492f01a5a9d5337ac2209@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
-DTEND:20261126T123000Z
-LAST-MODIFIED:20261224T011742Z
+DTEND:20261210T123000Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 102
-DTSTART:20261126T110000Z
+DTSTART:20261210T110000Z
 STATUS:CONFIRMED
 SUMMARY:Теория информации и кодирования (Практическое занятие)
-UID:da55a239473eae9c4d768eba58e9cfa7@vyatsu.schedule
+UID:23299ed4a234704de7bf43700f60b44a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
-DTEND:20261225T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204а
-DTSTART:20261225T070000Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
-UID:141831142e69ef230a05debcf59cf145@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261209T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261209T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория информации и кодирования (Лабораторная работа)
-UID:893a34681bb7910cf7165528907d6c71@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
-DTEND:20261203T155000Z
-LAST-MODIFIED:20261224T011742Z
+DTEND:20261210T155000Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 9\, ауд. 115
-DTSTART:20261203T142000Z
+DTSTART:20261210T142000Z
 STATUS:CONFIRMED
 SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:9c92c87077826a89ce62740b30f306ab@vyatsu.schedule
+UID:886e964fcdd148331039f2ff0f74d03f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261222T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261222T084500Z
-STATUS:CONFIRMED
-SUMMARY:Цифровые системы передачи и направляющие среды (Лабораторная работа)
-UID:79189b2b9f0c94c57f7c5b08447f7d5b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Суворов Г.В.\nМесто: корп. 3\, ауд. 105
-DTEND:20261216T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 105
-DTSTART:20261216T070000Z
-STATUS:CONFIRMED
-SUMMARY:Философия (Практическое занятие)
-UID:717030bee5558df12d0ac269727b0e08@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.\nМесто: корп. 3\, ауд. 102
-DTEND:20261126T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 102
-DTSTART:20261126T070000Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Лекция)
-UID:de9dd6746e4ac52b1ba3ad6c509dc3b9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 203
-DTEND:20261215T141500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 203
-DTSTART:20261215T124500Z
-STATUS:CONFIRMED
-SUMMARY:Теория электросвязи (Лабораторная работа)
-UID:c560062358058b77d8d0b6d6a98b30ab@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
-DTEND:20261225T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204а
-DTSTART:20261225T084500Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
-UID:62bb9faa923cbbe8c4bfb80754cb93d9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
-DTEND:20261211T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204а
-DTSTART:20261211T084500Z
-STATUS:CONFIRMED
-SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
-UID:1849fd7ec682246a7d6824592b3916c4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Прозоров Д.Е.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261208T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261208T110000Z
-STATUS:CONFIRMED
-SUMMARY:Основы анализа данных (Лабораторная работа)
-UID:61b1eb39ed2b7629ca5be89175d2677f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Суворов Г.В.\nМесто: корп. 1\, ауд. 516
 DTEND:20261212T123000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 1\, ауд. 516
 DTSTART:20261212T110000Z
 STATUS:CONFIRMED
@@ -624,10 +107,21 @@ SUMMARY:Философия (Практическое занятие)
 UID:d14e58674e42d60a04497d08e6cc192c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
+DTEND:20261211T141500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261211T124500Z
+STATUS:CONFIRMED
+SUMMARY:Сети и системы передачи информации (Лекция)
+UID:5aa681b1480580fe9a0cfab8b6664390@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Прозоров Д.Е.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
 DTEND:20261208T141500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 205
 DTSTART:20261208T124500Z
 STATUS:CONFIRMED
@@ -635,10 +129,10 @@ SUMMARY:Основы анализа данных (Лабораторная ра�
 UID:aaa050860d5f2b6dff9d9085fc1840b3@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
 DTEND:20261224T101500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261224T084500Z
 STATUS:CONFIRMED
@@ -646,10 +140,10 @@ SUMMARY:Теория информации и кодирования (Лекци�
 UID:90987f86b4227b9e7ad5175dc6c58427@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
 DTEND:20261225T141500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261225T124500Z
 STATUS:CONFIRMED
@@ -657,10 +151,32 @@ SUMMARY:Сети и системы передачи информации (Лек
 UID:0bb6fe475a7581e225a25c5796be4d6b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Прозоров Д.Е.\nМесто: корп. 3\, ауд. 102
+DTEND:20261201T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261201T110000Z
+STATUS:CONFIRMED
+SUMMARY:Основы анализа данных (Лекция)
+UID:a007be448c96f788f01e36d190f32d01@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261125T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261125T052000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
+UID:7a6a394dc6b2e017d305acedda8afa55@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Прозоров Д.Е.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
 DTEND:20261222T123000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 205
 DTSTART:20261222T110000Z
 STATUS:CONFIRMED
@@ -668,10 +184,10 @@ SUMMARY:Основы анализа данных (Лабораторная ра�
 UID:2d35d04f0a4bd59147055869d17f9378@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Суворов Г.В.\nМесто: корп. 3\, ауд. 105
 DTEND:20261202T083000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 105
 DTSTART:20261202T070000Z
 STATUS:CONFIRMED
@@ -679,10 +195,10 @@ SUMMARY:Философия (Практическое занятие)
 UID:3d287e18ba1b810b695322bca6c6de50@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
 DTEND:20261127T083000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 204а
 DTSTART:20261127T070000Z
 STATUS:CONFIRMED
@@ -690,21 +206,109 @@ SUMMARY:Аппаратные средства вычислительной те�
 UID:f734075a390b81a13c51f65cbd86be6d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 203
-DTEND:20261229T141500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 203
-DTSTART:20261229T124500Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
+DTEND:20261211T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261211T110000Z
 STATUS:CONFIRMED
-SUMMARY:Теория электросвязи (Лабораторная работа)
-UID:59cd40373d0cc5b221ea915dbfcf1e8b@vyatsu.schedule
+SUMMARY:Сети и системы передачи информации (Практическое занятие)
+UID:c6ae3a977283aa09c6479ca59d6c47f1@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
+DTEND:20261126T155000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261126T142000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:962adad6228be63e8c70bacde0193875@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
+DTEND:20261125T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261125T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Лабораторная работа)
+UID:f55d026925a03816482707ac73da95f2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.\nМесто: корп. 3\, ауд. 102
+DTEND:20261224T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261224T070000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Лекция)
+UID:ecc7c0f95ed71dd5679cfa19395d3b43@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
+DTEND:20261228T141500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261228T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория электросвязи (Лекция)
+UID:dd6e520d0e73190441ff1cccaf8c6c8a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 203
+DTEND:20261229T155000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 203
+DTSTART:20261229T142000Z
+STATUS:CONFIRMED
+SUMMARY:Теория электросвязи (Лабораторная работа)
+UID:b5249cad47d769c4d2cbf66f5519e4cf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
+DTEND:20261130T141500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261130T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория электросвязи (Лекция)
+UID:a34b6a33b62f1d2c70e09048126efaff@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
+DTEND:20261208T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261208T070000Z
+STATUS:CONFIRMED
+SUMMARY:Цифровые системы передачи и направляющие среды (Лабораторная работа)
+UID:a5d9ae04380bc2618f7b18e4da2ce5d6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Суворов Г.В.\nМесто: корп. 1\, ауд. 516
+DTEND:20261212T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 1\, ауд. 516
+DTSTART:20261212T084500Z
+STATUS:CONFIRMED
+SUMMARY:Философия (Практическое занятие)
+UID:2ec21ea3d721b8a0f9e11ceecd54d666@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
 DTEND:20261125T083000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 206
 DTSTART:20261125T070000Z
 STATUS:CONFIRMED
@@ -712,21 +316,98 @@ SUMMARY:Аппаратные средства вычислительной те�
 UID:3ed268cb0e0cde76f1b846838e92e5c6@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
-DTEND:20261124T083000Z
-LAST-MODIFIED:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смирнов Ю.А.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
+DTEND:20261218T172500Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 205
-DTSTART:20261124T070000Z
+DTSTART:20261218T155500Z
 STATUS:CONFIRMED
-SUMMARY:Цифровые системы передачи и направляющие среды (Лабораторная работа)
-UID:662d3feda95592268a76b5cac8124a98@vyatsu.schedule
+SUMMARY:Безопасность операционных систем (Лабораторная работа)
+UID:58d3ec49cef492f01a5a9d5337ac2209@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Прозоров Д.Е.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
+DTEND:20261222T141500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261222T124500Z
+STATUS:CONFIRMED
+SUMMARY:Основы анализа данных (Лабораторная работа)
+UID:82765daa228ab46e7199dec3868705bc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
+DTEND:20261126T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261126T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Практическое занятие)
+UID:da55a239473eae9c4d768eba58e9cfa7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261209T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261209T052000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
+UID:a0f14a8b9d467f1d5c60e69f5b16ad66@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
+DTEND:20261225T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204а
+DTSTART:20261225T070000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
+UID:141831142e69ef230a05debcf59cf145@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 203
+DTEND:20261229T141500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 203
+DTSTART:20261229T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория электросвязи (Лабораторная работа)
+UID:59cd40373d0cc5b221ea915dbfcf1e8b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Прозоров Д.Е.\nМесто: корп. 3\, ауд. 102
+DTEND:20261229T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261229T110000Z
+STATUS:CONFIRMED
+SUMMARY:Основы анализа данных (Лекция)
+UID:4baf0ea47fa3d4a96b932d15fa0359ca@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
+DTEND:20261223T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261223T110000Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Лабораторная работа)
+UID:85c4a5d551348b56c1179dfeebbefe7f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
 DTEND:20261224T123000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261224T110000Z
 STATUS:CONFIRMED
@@ -734,10 +415,21 @@ SUMMARY:Теория информации и кодирования (Практ�
 UID:70b30a158922ee9f34aa653b7809f107@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
+DTEND:20261209T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261209T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Лабораторная работа)
+UID:893a34681bb7910cf7165528907d6c71@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
 DTEND:20261214T141500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261214T124500Z
 STATUS:CONFIRMED
@@ -745,10 +437,10 @@ SUMMARY:Теория электросвязи (Лекция)
 UID:818d32e062bb63f9319a4d8e562444e2@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Метелев А.П.\nМесто: корп. 3\, ауд. 102
 DTEND:20261202T101500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261202T084500Z
 STATUS:CONFIRMED
@@ -756,10 +448,10 @@ SUMMARY:Цифровые системы передачи и направляющ
 UID:cf3269289d5df6eca4cce22bf213a52b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смирнов Ю.А.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
 DTEND:20261204T172500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 205
 DTSTART:20261204T155500Z
 STATUS:CONFIRMED
@@ -767,10 +459,10 @@ SUMMARY:Безопасность операционных систем (Лабо
 UID:076e25d703b203d605b134e10f52bb61@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
 DTEND:20261223T083000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 206
 DTSTART:20261223T070000Z
 STATUS:CONFIRMED
@@ -778,10 +470,32 @@ SUMMARY:Аппаратные средства вычислительной те�
 UID:d98ab96ea9bba32ef97db655fb8fd297@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
+DTEND:20261203T155000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 9\, ауд. 115
+DTSTART:20261203T142000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:9c92c87077826a89ce62740b30f306ab@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
+DTEND:20261209T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 206
+DTSTART:20261209T070000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Практическое занятие)
+UID:b3e44945b40e44a776fbd6e3976665d7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Ромашов А.Ю.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 115
 DTEND:20261217T155000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 9\, ауд. 115
 DTSTART:20261217T142000Z
 STATUS:CONFIRMED
@@ -789,10 +503,21 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:3793989af76e3b77fb53e01fcbfb4c5e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
+DTEND:20261222T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261222T084500Z
+STATUS:CONFIRMED
+SUMMARY:Цифровые системы передачи и направляющие среды (Лабораторная работа)
+UID:79189b2b9f0c94c57f7c5b08447f7d5b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 206
 DTEND:20261223T065000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 206
 DTSTART:20261223T052000Z
 STATUS:CONFIRMED
@@ -800,10 +525,153 @@ SUMMARY:Аппаратные средства вычислительной те�
 UID:57c3bfbef785d1b42d00e7684315059e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смирнов Ю.А.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
+DTEND:20261204T155000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261204T142000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность операционных систем (Лабораторная работа)
+UID:26caf35334442ca4287d471ff30d3194@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Суворов Г.В.\nМесто: корп. 3\, ауд. 105
+DTEND:20261216T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 105
+DTSTART:20261216T070000Z
+STATUS:CONFIRMED
+SUMMARY:Философия (Практическое занятие)
+UID:717030bee5558df12d0ac269727b0e08@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
+DTEND:20261222T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261222T070000Z
+STATUS:CONFIRMED
+SUMMARY:Цифровые системы передачи и направляющие среды (Лабораторная работа)
+UID:f174b5671733a582cf13c73db18709e1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Смирнов Ю.А.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
+DTEND:20261218T155000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261218T142000Z
+STATUS:CONFIRMED
+SUMMARY:Безопасность операционных систем (Лабораторная работа)
+UID:44479e481d4b9a7ecaeb3d03d4bc137d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.\nМесто: корп. 3\, ауд. 102
+DTEND:20261126T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261126T070000Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Лекция)
+UID:de9dd6746e4ac52b1ba3ad6c509dc3b9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Метелев А.П.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
+DTEND:20261208T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261208T084500Z
+STATUS:CONFIRMED
+SUMMARY:Цифровые системы передачи и направляющие среды (Лабораторная работа)
+UID:6cb7a59bb7224bcb5749d1a3147ea001@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 2\, ауд. 203
+DTEND:20261127T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 203
+DTSTART:20261127T052000Z
+STATUS:CONFIRMED
+SUMMARY:Теория электросвязи (Практическое занятие)
+UID:5577ecc67162d0ede8b65291ae92484c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nМесто: корп. 3\, ауд. 105
+DTEND:20261204T141500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 105
+DTSTART:20261204T124500Z
+STATUS:CONFIRMED
+SUMMARY:Цифровые системы передачи и направляющие среды (Практическое занятие)
+UID:66e8e35159aa351e28ffce18810c5cfd@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Медведева Е.В.\nМесто: корп. 3\, ауд. 102
+DTEND:20261126T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261126T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Лекция)
+UID:b95035efba93b97bdfcac7c5ad3dc5c7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Метелев А.П.\nМесто: корп. 3\, ауд. 105
+DTEND:20261218T141500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 105
+DTSTART:20261218T124500Z
+STATUS:CONFIRMED
+SUMMARY:Цифровые системы передачи и направляющие среды (Практическое занятие)
+UID:93d9c980fbf69536016e846126334b70@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 203
+DTEND:20261215T141500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 203
+DTSTART:20261215T124500Z
+STATUS:CONFIRMED
+SUMMARY:Теория электросвязи (Лабораторная работа)
+UID:c560062358058b77d8d0b6d6a98b30ab@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 2\, ауд. 203
+DTEND:20261225T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 203
+DTSTART:20261225T052000Z
+STATUS:CONFIRMED
+SUMMARY:Теория электросвязи (Практическое занятие)
+UID:4cb18d1e330abb756b271f2ed46022ca@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
+DTEND:20261225T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204а
+DTSTART:20261225T084500Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
+UID:62bb9faa923cbbe8c4bfb80754cb93d9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Харина Н.Л.\nМесто: корп. 3\, ауд. 102
 DTEND:20261210T083000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261210T070000Z
 STATUS:CONFIRMED
@@ -811,10 +679,10 @@ SUMMARY:Аппаратные средства вычислительной те�
 UID:7706f85193417287987de1adb967adfc@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
 DTEND:20261127T123000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261127T110000Z
 STATUS:CONFIRMED
@@ -822,10 +690,21 @@ SUMMARY:Сети и системы передачи информации (Пра
 UID:fc652675f0c5acba429f5e28d32a7c61@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Суворов Г.В.\nМесто: корп. 3\, ауд. 105
+DTEND:20261230T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 105
+DTSTART:20261230T070000Z
+STATUS:CONFIRMED
+SUMMARY:Философия (Практическое занятие)
+UID:472a807598d354c20fe344589c4cc8ba@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
 DTEND:20261211T083000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 204а
 DTSTART:20261211T070000Z
 STATUS:CONFIRMED
@@ -833,10 +712,65 @@ SUMMARY:Аппаратные средства вычислительной те�
 UID:398e19ae03b2d4a3fd795db4b23306ba@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
+DTEND:20261127T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204а
+DTSTART:20261127T084500Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
+UID:de52f6c431b36d368737fb7cb3e33cf4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Харина Н.Л.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 204а
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204а
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Аппаратные средства вычислительной техники (Лабораторная работа)
+UID:1849fd7ec682246a7d6824592b3916c4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
+DTEND:20261125T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261125T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория информации и кодирования (Лабораторная работа)
+UID:0fb254dbc263dfa4ff2a2f549d15f4cf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Прозоров Д.Е.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
+DTEND:20261208T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261208T110000Z
+STATUS:CONFIRMED
+SUMMARY:Основы анализа данных (Лабораторная работа)
+UID:61b1eb39ed2b7629ca5be89175d2677f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 2\, ауд. 203
+DTEND:20261211T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 203
+DTSTART:20261211T052000Z
+STATUS:CONFIRMED
+SUMMARY:Теория электросвязи (Практическое занятие)
+UID:c04f43a402b54a8eee7905f0389942c9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 203
 DTEND:20261215T155000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 203
 DTSTART:20261215T142000Z
 STATUS:CONFIRMED
@@ -844,10 +778,32 @@ SUMMARY:Теория электросвязи (Лабораторная рабо
 UID:c2c82c754bd2ecedc586900b6e6db7b3@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 203
+DTEND:20261201T155000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 203
+DTSTART:20261201T142000Z
+STATUS:CONFIRMED
+SUMMARY:Теория электросвязи (Лабораторная работа)
+UID:e7cfc564d6ab9ccf23c0efb3f5107100@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
+DTEND:20261225T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 102
+DTSTART:20261225T110000Z
+STATUS:CONFIRMED
+SUMMARY:Сети и системы передачи информации (Практическое занятие)
+UID:cc27612bbedfaf8da460d0fa2960552c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Вахрушев В.Ю.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 203
 DTEND:20261201T141500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 203
 DTSTART:20261201T124500Z
 STATUS:CONFIRMED
@@ -855,10 +811,10 @@ SUMMARY:Теория электросвязи (Лабораторная рабо
 UID:ad97f0630703d29000938ab549d5c25d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Лесников В.А.\nМесто: корп. 3\, ауд. 102
 DTEND:20261127T141500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 102
 DTSTART:20261127T124500Z
 STATUS:CONFIRMED
@@ -866,10 +822,10 @@ SUMMARY:Сети и системы передачи информации (Лек
 UID:527f943048cbc2aec7bff90bc046ce0a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Медведева Е.В.\nПодгруппа: 1\nМесто: корп. 3\, ауд. 205
 DTEND:20261223T101500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 205
 DTSTART:20261223T084500Z
 STATUS:CONFIRMED

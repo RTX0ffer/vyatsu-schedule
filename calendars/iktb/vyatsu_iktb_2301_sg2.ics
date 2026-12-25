@@ -8,296 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Наумович Т.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
-DTEND:20261207T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261207T084500Z
-STATUS:CONFIRMED
-SUMMARY:Языки программирования (Лабораторная работа)
-UID:dea54a7f3170f26cf602eaaf32b28bce@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Трубин И.С.\nМесто: корп. 2\, ауд. 409
-DTEND:20261222T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261222T052000Z
-STATUS:CONFIRMED
-SUMMARY:Основы информационной безопасности (Лекция)
-UID:ba94d50d4b44346e345cb9883088e1c9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Левин М.Н.\nМесто: корп. 1\, ауд. 242
-DTEND:20261202T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261202T052000Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Лекция)
-UID:0945fddc72ccd8a62d988a8e33af83cf@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Левин М.Н.\nМесто: корп. 1\, ауд. 242
-DTEND:20261230T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261230T052000Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Лекция)
-UID:5c1778a808b238f66cf417366dd9bcb2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Голубева В.С.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204а
-DTEND:20261128T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204а
-DTSTART:20261128T110000Z
-STATUS:CONFIRMED
-SUMMARY:Основы информационной безопасности (Лабораторная работа)
-UID:f9132cc4e776bd690d6a076f55924183@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Хлебов А.Г.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 330
-DTEND:20261229T141500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 14\, ауд. 330
-DTSTART:20261229T124500Z
-STATUS:CONFIRMED
-SUMMARY:Дополнительные главы физики (Лабораторная работа)
-UID:b3adc9a9763e145f3f934918fbd899a2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
-DTEND:20261230T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261230T070000Z
-STATUS:CONFIRMED
-SUMMARY:Информационные технологии и Интернет (Лабораторная работа)
-UID:6c6e7d8a7ebe59ce0829c69733d59166@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Хлебов А.Г.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 330
-DTEND:20261229T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 14\, ауд. 330
-DTSTART:20261229T110000Z
-STATUS:CONFIRMED
-SUMMARY:Дополнительные главы физики (Лабораторная работа)
-UID:5d64964dadea298ca35dcbf0896c18c4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Марков Р.В.\nМесто: корп. 2\, ауд. 206
-DTEND:20261203T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 206
-DTSTART:20261203T084500Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Практическое занятие)
-UID:3e07993fef7b57a7591ec4c958b0cc14@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Хлебов А.Г.\nМесто: корп. 2\, ауд. 409
-DTEND:20261201T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261201T070000Z
-STATUS:CONFIRMED
-SUMMARY:Дополнительные главы физики (Лекция)
-UID:777a0ba856dc70bcc370bfdc8fc5a850@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Марков Р.В.\nМесто: корп. 2\, ауд. 206
-DTEND:20261209T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 206
-DTSTART:20261209T084500Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Практическое занятие)
-UID:79c9d5b7d8168e99e2f5e086c514e768@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Левин М.Н.\nМесто: корп. 1\, ауд. 242
-DTEND:20261124T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261124T084500Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Лекция)
-UID:cd50bd31f30e65dc6ec5648d4d1fa88a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлебов А.Г.\nМесто: корп. 2\, ауд. 303
-DTEND:20261125T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 303
-DTSTART:20261125T070000Z
-STATUS:CONFIRMED
-SUMMARY:Дополнительные главы физики (Практическое занятие)
-UID:9621a3e0a8146bdda6ab835a8acad0f6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлебов А.Г.\nМесто: корп. 2\, ауд. 303
-DTEND:20261209T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 303
-DTSTART:20261209T070000Z
-STATUS:CONFIRMED
-SUMMARY:Дополнительные главы физики (Практическое занятие)
-UID:ab93eec3e8b11998acc76bd317ed11a8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
-DTEND:20261230T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261230T084500Z
-STATUS:CONFIRMED
-SUMMARY:Информационные технологии и Интернет (Лабораторная работа)
-UID:4ab8fdbe58cecf7b68c2aa645a6ca5e6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
-DTEND:20261216T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261216T070000Z
-STATUS:CONFIRMED
-SUMMARY:Информационные технологии и Интернет (Лабораторная работа)
-UID:726053cd22bdc6a2869e1b4c1f669134@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 209
-DTEND:20261130T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 209
-DTSTART:20261130T052000Z
-STATUS:CONFIRMED
-SUMMARY:Теория электрических цепей (Практическое занятие)
-UID:994f6503c55e56885254dd28b6e12095@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Хлебов А.Г.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 330
-DTEND:20261201T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 14\, ауд. 330
-DTSTART:20261201T110000Z
-STATUS:CONFIRMED
-SUMMARY:Дополнительные главы физики (Лабораторная работа)
-UID:a1b8863aebac1b05ae4f18106863a415@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Марков Р.В.\nМесто: корп. 2\, ауд. 206
-DTEND:20261207T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 206
-DTSTART:20261207T110000Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Практическое занятие)
-UID:781d6b4b61234f442ddb8f4116b46001@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Наумович Т.В.\nМесто: корп. 2\, ауд. 409
-DTEND:20261124T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261124T070000Z
-STATUS:CONFIRMED
-SUMMARY:Языки программирования (Лекция)
-UID:b56677423dfa2af1fda4c7ceb38b3176@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
-DTEND:20261126T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261126T052000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника и схемотехника (Лекция)
-UID:c8b645e3dbc7fc4bde668605465deab7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
-DTEND:20261216T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261216T084500Z
-STATUS:CONFIRMED
-SUMMARY:Информационные технологии и Интернет (Лабораторная работа)
-UID:683cca1d4fa8beb477905e8a2c51b591@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Хлебов А.Г.\nМесто: корп. 2\, ауд. 409
-DTEND:20261229T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261229T070000Z
-STATUS:CONFIRMED
-SUMMARY:Дополнительные главы физики (Лекция)
-UID:7bb81e5567b3bf7d90f4fc3e8e3269f1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
-DTEND:20261210T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261210T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника и схемотехника (Лекция)
-UID:b4f448a3a309ef803ce36e23967b4aa0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Марков Р.В.\nМесто: корп. 2\, ауд. 206
-DTEND:20261221T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 206
-DTSTART:20261221T110000Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Практическое занятие)
-UID:85cef9b2b69db3d6925cf93fde848c1f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Трубин И.С.\nМесто: корп. 2\, ауд. 409
-DTEND:20261124T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261124T052000Z
-STATUS:CONFIRMED
-SUMMARY:Основы информационной безопасности (Лекция)
-UID:11cce0b66f6751d0628422a4f9536178@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Хлебов А.Г.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 330
 DTEND:20261201T141500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 14\, ауд. 330
 DTSTART:20261201T124500Z
 STATUS:CONFIRMED
@@ -305,230 +19,21 @@ SUMMARY:Дополнительные главы физики (Лаборатор
 UID:3afaf9566550ae9a9e7c9865aec9cc9a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Наумович Т.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
-DTEND:20261207T083000Z
-LAST-MODIFIED:20261224T011742Z
+DTEND:20261207T101500Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261207T070000Z
+DTSTART:20261207T084500Z
 STATUS:CONFIRMED
 SUMMARY:Языки программирования (Лабораторная работа)
-UID:75417bcb840fb4c5eda890105837d106@vyatsu.schedule
+UID:dea54a7f3170f26cf602eaaf32b28bce@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
-DTEND:20261224T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261224T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроника и схемотехника (Практическое занятие)
-UID:8195de5f76ea23fee18f45ef7bbf875a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Хлебов А.Г.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 330
-DTEND:20261215T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 14\, ауд. 330
-DTSTART:20261215T110000Z
-STATUS:CONFIRMED
-SUMMARY:Дополнительные главы физики (Лабораторная работа)
-UID:98bb29c9a8cddf322b7e052ecbca196c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
-DTEND:20261215T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261215T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория электрических цепей (Лекция)
-UID:5d1a1108fe29fe1cc538284a0bff9b44@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Репкин Д.А.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 205
-DTEND:20261211T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261211T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника и схемотехника (Лабораторная работа)
-UID:a16bb72165fbe6ce0eb1d08a6863fba9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 209
-DTEND:20261228T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 209
-DTSTART:20261228T052000Z
-STATUS:CONFIRMED
-SUMMARY:Теория электрических цепей (Практическое занятие)
-UID:b2ac75ddc6b8274c39dd966c1b5b97d5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Левин М.Н.\nМесто: корп. 1\, ауд. 242
-DTEND:20261208T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261208T084500Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Лекция)
-UID:83020190e23b7e0d9e6418f1ca5d033d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
-DTEND:20261229T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261229T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория электрических цепей (Лекция)
-UID:ee64cb033070503777f4a3d90a608d06@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хвостенко С.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
-DTEND:20261126T141500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 9\, ауд. 101
-DTSTART:20261126T124500Z
-STATUS:CONFIRMED
-SUMMARY:Фитнес-аэробика (Практическое занятие)
-UID:1b61a273aeef4787b7162178c40b0c91@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Репкин Д.А.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 205
-DTEND:20261127T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261127T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника и схемотехника (Лабораторная работа)
-UID:6c2f25a259c72d7bfb1554420a4766fc@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Наумович Т.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
-DTEND:20261221T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261221T070000Z
-STATUS:CONFIRMED
-SUMMARY:Языки программирования (Лабораторная работа)
-UID:3620ac00d19475ce493faba4445725b9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
-DTEND:20261210T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261210T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроника и схемотехника (Практическое занятие)
-UID:516043c5420854c03c3494b83c6b50a7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Наумович Т.В.\nМесто: корп. 2\, ауд. 409
-DTEND:20261222T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261222T070000Z
-STATUS:CONFIRMED
-SUMMARY:Языки программирования (Лекция)
-UID:4ebacd12424b9130c0362ff9261352ef@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Колупаев А.В.\nМесто: корп. 2\, ауд. 409
-DTEND:20261218T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261218T110000Z
-STATUS:CONFIRMED
-SUMMARY:Информационные технологии и Интернет (Лекция)
-UID:f695f8abe8c36a6f86ab1718331c9bdc@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Голубева В.С.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204а
-DTEND:20261212T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204а
-DTSTART:20261212T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы информационной безопасности (Лабораторная работа)
-UID:4aa0114e8f1f194517ac37258e37eb34@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Репкин Д.А.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 205
-DTEND:20261211T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261211T052000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника и схемотехника (Лабораторная работа)
-UID:9192ff6685264c738adb058903b44215@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 209
-DTEND:20261214T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 209
-DTSTART:20261214T052000Z
-STATUS:CONFIRMED
-SUMMARY:Теория электрических цепей (Практическое занятие)
-UID:73eba9fa2c866dca81e5145272230927@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Репкин Д.А.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 205
-DTEND:20261225T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261225T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника и схемотехника (Лабораторная работа)
-UID:b26e6e32fd15559abda77cf4ae43fa2b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Трубин И.С.\nМесто: корп. 2\, ауд. 409
-DTEND:20261208T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261208T052000Z
-STATUS:CONFIRMED
-SUMMARY:Основы информационной безопасности (Лекция)
-UID:521cb7e913a0a804ee812b36653c1935@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Хлебов А.Г.\nМесто: корп. 2\, ауд. 409
-DTEND:20261215T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261215T070000Z
-STATUS:CONFIRMED
-SUMMARY:Дополнительные главы физики (Лекция)
-UID:5b7aaa2efe3721b55dd2498c434c37ba@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Голубева В.С.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204а
 DTEND:20261212T123000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 204а
 DTSTART:20261212T110000Z
 STATUS:CONFIRMED
@@ -536,10 +41,10 @@ SUMMARY:Основы информационной безопасности (Ла
 UID:96a909303b564226a12bef8ce4a8a9a2@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
 DTEND:20261202T101500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 204б
 DTSTART:20261202T084500Z
 STATUS:CONFIRMED
@@ -547,175 +52,10 @@ SUMMARY:Информационные технологии и Интернет (�
 UID:ea7e770ea818304e98f425ee02a9929c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
-DTEND:20261126T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261126T070000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника и схемотехника (Лекция)
-UID:bd82234d863dfb79402276f729131813@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Марков Р.В.\nМесто: корп. 2\, ауд. 206
-DTEND:20261217T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 206
-DTSTART:20261217T084500Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Практическое занятие)
-UID:4ee000d59ad041843a3c172a1b15220a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
-DTEND:20261210T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261210T052000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника и схемотехника (Практическое занятие)
-UID:e728b6a8e2b3c64780e515d09b1d0724@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Репкин Д.А.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 205
-DTEND:20261127T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261127T052000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника и схемотехника (Лабораторная работа)
-UID:892a4cbdd9d176e5343bdfdd24e4d7a1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хвостенко С.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
-DTEND:20261224T141500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 9\, ауд. 101
-DTSTART:20261224T124500Z
-STATUS:CONFIRMED
-SUMMARY:Фитнес-аэробика (Практическое занятие)
-UID:2da48425ec58ad81007571e7bfcec79f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
-DTEND:20261202T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204б
-DTSTART:20261202T070000Z
-STATUS:CONFIRMED
-SUMMARY:Информационные технологии и Интернет (Лабораторная работа)
-UID:614a1951bd51ace7657cb62bb110c524@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Репкин Д.А.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 205
-DTEND:20261225T065000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 205
-DTSTART:20261225T052000Z
-STATUS:CONFIRMED
-SUMMARY:Электроника и схемотехника (Лабораторная работа)
-UID:a5ab765892ab66947937ac1c32792e40@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлебов А.Г.\nМесто: корп. 2\, ауд. 303
-DTEND:20261223T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 303
-DTSTART:20261223T070000Z
-STATUS:CONFIRMED
-SUMMARY:Дополнительные главы физики (Практическое занятие)
-UID:b4c3235ad30c126f678fd1b772fdf155@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
-DTEND:20261126T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261126T084500Z
-STATUS:CONFIRMED
-SUMMARY:Электроника и схемотехника (Практическое занятие)
-UID:41ec25bd146bf348b0485eb3e10e8554@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
-DTEND:20261204T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261204T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теория электрических цепей (Лекция)
-UID:6786aedc141a0def164aece5874ba1ef@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Голубева В.С.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204а
-DTEND:20261128T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 3\, ауд. 204а
-DTSTART:20261128T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы информационной безопасности (Лабораторная работа)
-UID:a4a04cbeb78b8222827f28baae96d05d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Колупаев А.В.\nМесто: корп. 2\, ауд. 409
-DTEND:20261204T123000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261204T110000Z
-STATUS:CONFIRMED
-SUMMARY:Информационные технологии и Интернет (Лекция)
-UID:705a4d8b9c933a33df80898788f8e500@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Марков Р.В.\nМесто: корп. 2\, ауд. 206
-DTEND:20261223T101500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 206
-DTSTART:20261223T084500Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Практическое занятие)
-UID:86b21f7fd5a7945081721772d92ba4cd@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 209
-DTEND:20261214T083000Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 2\, ауд. 209
-DTSTART:20261214T070000Z
-STATUS:CONFIRMED
-SUMMARY:Теория электрических цепей (Лекция)
-UID:c554e5b303b3378e92e01f4668f4e85c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хвостенко С.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
-DTEND:20261203T141500Z
-LAST-MODIFIED:20261224T011742Z
-LOCATION:корп. 9\, ауд. 101
-DTSTART:20261203T124500Z
-STATUS:CONFIRMED
-SUMMARY:Фитнес-аэробика (Практическое занятие)
-UID:abb9ce5259061079605bc44d33d42f0e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
 DTEND:20261224T083000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 2\, ауд. 409
 DTSTART:20261224T070000Z
 STATUS:CONFIRMED
@@ -723,10 +63,32 @@ SUMMARY:Электроника и схемотехника (Лекция)
 UID:abec5dbf27fb9954253572a757865c83@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
+DTEND:20261126T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261126T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника и схемотехника (Лекция)
+UID:bd82234d863dfb79402276f729131813@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Трубин И.С.\nМесто: корп. 2\, ауд. 409
+DTEND:20261222T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261222T052000Z
+STATUS:CONFIRMED
+SUMMARY:Основы информационной безопасности (Лекция)
+UID:ba94d50d4b44346e345cb9883088e1c9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Наумович Т.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
 DTEND:20261221T101500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 204б
 DTSTART:20261221T084500Z
 STATUS:CONFIRMED
@@ -734,10 +96,10 @@ SUMMARY:Языки программирования (Лабораторная р
 UID:e59f75f0b3d14a6a6b1baf5752ab6828@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Голубева В.С.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204а
 DTEND:20261226T101500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 204а
 DTSTART:20261226T084500Z
 STATUS:CONFIRMED
@@ -745,10 +107,43 @@ SUMMARY:Основы информационной безопасности (Ла
 UID:f5d46ecea9a0cbc2aaaf27be52cf81fe@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Левин М.Н.\nМесто: корп. 1\, ауд. 242
+DTEND:20261202T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 1\, ауд. 242
+DTSTART:20261202T052000Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Лекция)
+UID:0945fddc72ccd8a62d988a8e33af83cf@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Наумович Т.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
+DTEND:20261207T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261207T070000Z
+STATUS:CONFIRMED
+SUMMARY:Языки программирования (Лабораторная работа)
+UID:75417bcb840fb4c5eda890105837d106@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
+DTEND:20261224T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261224T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроника и схемотехника (Практическое занятие)
+UID:8195de5f76ea23fee18f45ef7bbf875a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Наумович Т.В.\nМесто: корп. 2\, ауд. 409
 DTEND:20261208T083000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 2\, ауд. 409
 DTSTART:20261208T070000Z
 STATUS:CONFIRMED
@@ -756,10 +151,98 @@ SUMMARY:Языки программирования (Лекция)
 UID:3224413ae80076588bbbceb06ce1015d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Марков Р.В.\nМесто: корп. 2\, ауд. 206
+DTEND:20261217T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 206
+DTSTART:20261217T084500Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Практическое занятие)
+UID:4ee000d59ad041843a3c172a1b15220a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Левин М.Н.\nМесто: корп. 1\, ауд. 242
+DTEND:20261230T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 1\, ауд. 242
+DTSTART:20261230T052000Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Лекция)
+UID:5c1778a808b238f66cf417366dd9bcb2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Голубева В.С.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204а
+DTEND:20261128T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204а
+DTSTART:20261128T110000Z
+STATUS:CONFIRMED
+SUMMARY:Основы информационной безопасности (Лабораторная работа)
+UID:f9132cc4e776bd690d6a076f55924183@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
+DTEND:20261210T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261210T052000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника и схемотехника (Практическое занятие)
+UID:e728b6a8e2b3c64780e515d09b1d0724@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Хлебов А.Г.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 330
+DTEND:20261215T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 14\, ауд. 330
+DTSTART:20261215T110000Z
+STATUS:CONFIRMED
+SUMMARY:Дополнительные главы физики (Лабораторная работа)
+UID:98bb29c9a8cddf322b7e052ecbca196c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Хлебов А.Г.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 330
+DTEND:20261229T141500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 14\, ауд. 330
+DTSTART:20261229T124500Z
+STATUS:CONFIRMED
+SUMMARY:Дополнительные главы физики (Лабораторная работа)
+UID:b3adc9a9763e145f3f934918fbd899a2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
+DTEND:20261230T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261230T070000Z
+STATUS:CONFIRMED
+SUMMARY:Информационные технологии и Интернет (Лабораторная работа)
+UID:6c6e7d8a7ebe59ce0829c69733d59166@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Хлебов А.Г.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 330
+DTEND:20261229T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 14\, ауд. 330
+DTSTART:20261229T110000Z
+STATUS:CONFIRMED
+SUMMARY:Дополнительные главы физики (Лабораторная работа)
+UID:5d64964dadea298ca35dcbf0896c18c4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Хлебов А.Г.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 330
 DTEND:20261215T141500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 14\, ауд. 330
 DTSTART:20261215T124500Z
 STATUS:CONFIRMED
@@ -767,10 +250,76 @@ SUMMARY:Дополнительные главы физики (Лаборатор
 UID:060d3746d287cf49c1791d7d0f3a10c6@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Репкин Д.А.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 205
+DTEND:20261127T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261127T052000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника и схемотехника (Лабораторная работа)
+UID:892a4cbdd9d176e5343bdfdd24e4d7a1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Хлебов А.Г.\nМесто: корп. 2\, ауд. 409
+DTEND:20261215T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261215T070000Z
+STATUS:CONFIRMED
+SUMMARY:Дополнительные главы физики (Лекция)
+UID:5b7aaa2efe3721b55dd2498c434c37ba@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Марков Р.В.\nМесто: корп. 2\, ауд. 206
+DTEND:20261203T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 206
+DTSTART:20261203T084500Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Практическое занятие)
+UID:3e07993fef7b57a7591ec4c958b0cc14@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Хлебов А.Г.\nМесто: корп. 2\, ауд. 409
+DTEND:20261201T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261201T070000Z
+STATUS:CONFIRMED
+SUMMARY:Дополнительные главы физики (Лекция)
+UID:777a0ba856dc70bcc370bfdc8fc5a850@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Репкин Д.А.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 205
+DTEND:20261211T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261211T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника и схемотехника (Лабораторная работа)
+UID:a16bb72165fbe6ce0eb1d08a6863fba9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
+DTEND:20261215T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261215T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория электрических цепей (Лекция)
+UID:5d1a1108fe29fe1cc538284a0bff9b44@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Левин М.Н.\nМесто: корп. 1\, ауд. 242
 DTEND:20261222T101500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 1\, ауд. 242
 DTSTART:20261222T084500Z
 STATUS:CONFIRMED
@@ -778,10 +327,43 @@ SUMMARY:Математика (Лекция)
 UID:d41450557e92677f2fc1959d7c74b7ac@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хвостенко С.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
+DTEND:20261224T141500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 9\, ауд. 101
+DTSTART:20261224T124500Z
+STATUS:CONFIRMED
+SUMMARY:Фитнес-аэробика (Практическое занятие)
+UID:2da48425ec58ad81007571e7bfcec79f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Марков Р.В.\nМесто: корп. 2\, ауд. 206
+DTEND:20261209T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 206
+DTSTART:20261209T084500Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Практическое занятие)
+UID:79c9d5b7d8168e99e2f5e086c514e768@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 209
+DTEND:20261228T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 209
+DTSTART:20261228T052000Z
+STATUS:CONFIRMED
+SUMMARY:Теория электрических цепей (Практическое занятие)
+UID:b2ac75ddc6b8274c39dd966c1b5b97d5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
 DTEND:20261218T101500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 2\, ауд. 409
 DTSTART:20261218T084500Z
 STATUS:CONFIRMED
@@ -789,10 +371,76 @@ SUMMARY:Теория электрических цепей (Лекция)
 UID:958743230b24a2646dcc8f7de43343c5@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлебов А.Г.\nМесто: корп. 2\, ауд. 303
+DTEND:20261125T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 303
+DTSTART:20261125T070000Z
+STATUS:CONFIRMED
+SUMMARY:Дополнительные главы физики (Практическое занятие)
+UID:9621a3e0a8146bdda6ab835a8acad0f6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Левин М.Н.\nМесто: корп. 1\, ауд. 242
+DTEND:20261208T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 1\, ауд. 242
+DTSTART:20261208T084500Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Лекция)
+UID:83020190e23b7e0d9e6418f1ca5d033d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлебов А.Г.\nМесто: корп. 2\, ауд. 303
+DTEND:20261209T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 303
+DTSTART:20261209T070000Z
+STATUS:CONFIRMED
+SUMMARY:Дополнительные главы физики (Практическое занятие)
+UID:ab93eec3e8b11998acc76bd317ed11a8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
+DTEND:20261230T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261230T084500Z
+STATUS:CONFIRMED
+SUMMARY:Информационные технологии и Интернет (Лабораторная работа)
+UID:4ab8fdbe58cecf7b68c2aa645a6ca5e6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
+DTEND:20261202T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261202T070000Z
+STATUS:CONFIRMED
+SUMMARY:Информационные технологии и Интернет (Лабораторная работа)
+UID:614a1951bd51ace7657cb62bb110c524@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
+DTEND:20261229T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261229T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория электрических цепей (Лекция)
+UID:ee64cb033070503777f4a3d90a608d06@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Марков Р.В.\nМесто: корп. 2\, ауд. 206
 DTEND:20261125T101500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 2\, ауд. 206
 DTSTART:20261125T084500Z
 STATUS:CONFIRMED
@@ -800,10 +448,76 @@ SUMMARY:Математика (Практическое занятие)
 UID:8e11e74b63d801619d6307d1bf84d5ef@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
+DTEND:20261216T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261216T070000Z
+STATUS:CONFIRMED
+SUMMARY:Информационные технологии и Интернет (Лабораторная работа)
+UID:726053cd22bdc6a2869e1b4c1f669134@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хвостенко С.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
+DTEND:20261126T141500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 9\, ауд. 101
+DTSTART:20261126T124500Z
+STATUS:CONFIRMED
+SUMMARY:Фитнес-аэробика (Практическое занятие)
+UID:1b61a273aeef4787b7162178c40b0c91@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 209
+DTEND:20261130T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 209
+DTSTART:20261130T052000Z
+STATUS:CONFIRMED
+SUMMARY:Теория электрических цепей (Практическое занятие)
+UID:994f6503c55e56885254dd28b6e12095@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Хлебов А.Г.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 330
+DTEND:20261201T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 14\, ауд. 330
+DTSTART:20261201T110000Z
+STATUS:CONFIRMED
+SUMMARY:Дополнительные главы физики (Лабораторная работа)
+UID:a1b8863aebac1b05ae4f18106863a415@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлебов А.Г.\nМесто: корп. 2\, ауд. 303
+DTEND:20261223T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 303
+DTSTART:20261223T070000Z
+STATUS:CONFIRMED
+SUMMARY:Дополнительные главы физики (Практическое занятие)
+UID:b4c3235ad30c126f678fd1b772fdf155@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Репкин Д.А.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 205
+DTEND:20261225T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261225T052000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника и схемотехника (Лабораторная работа)
+UID:a5ab765892ab66947937ac1c32792e40@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хвостенко С.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
 DTEND:20261217T141500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 9\, ауд. 101
 DTSTART:20261217T124500Z
 STATUS:CONFIRMED
@@ -811,10 +525,32 @@ SUMMARY:Фитнес-аэробика (Практическое занятие)
 UID:1207b8a8883e9680b5f2c43314e9ba5e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
+DTEND:20261126T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261126T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроника и схемотехника (Практическое занятие)
+UID:41ec25bd146bf348b0485eb3e10e8554@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Репкин Д.А.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 205
+DTEND:20261127T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261127T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника и схемотехника (Лабораторная работа)
+UID:6c2f25a259c72d7bfb1554420a4766fc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Левин М.Н.\nМесто: корп. 1\, ауд. 242
 DTEND:20261216T065000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 1\, ауд. 242
 DTSTART:20261216T052000Z
 STATUS:CONFIRMED
@@ -822,10 +558,32 @@ SUMMARY:Математика (Лекция)
 UID:3ff6249bb4c6631bef6534f2579f614f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Марков Р.В.\nМесто: корп. 2\, ауд. 206
+DTEND:20261207T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 206
+DTSTART:20261207T110000Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Практическое занятие)
+UID:781d6b4b61234f442ddb8f4116b46001@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Наумович Т.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
+DTEND:20261221T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261221T070000Z
+STATUS:CONFIRMED
+SUMMARY:Языки программирования (Лабораторная работа)
+UID:3620ac00d19475ce493faba4445725b9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
 DTEND:20261201T101500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 2\, ауд. 409
 DTSTART:20261201T084500Z
 STATUS:CONFIRMED
@@ -833,10 +591,142 @@ SUMMARY:Теория электрических цепей (Лекция)
 UID:4cf42334fb8d9842840e21fca4b3fd5f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
+DTEND:20261204T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261204T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теория электрических цепей (Лекция)
+UID:6786aedc141a0def164aece5874ba1ef@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Голубева В.С.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204а
+DTEND:20261128T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204а
+DTSTART:20261128T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы информационной безопасности (Лабораторная работа)
+UID:a4a04cbeb78b8222827f28baae96d05d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
+DTEND:20261210T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261210T084500Z
+STATUS:CONFIRMED
+SUMMARY:Электроника и схемотехника (Практическое занятие)
+UID:516043c5420854c03c3494b83c6b50a7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Колупаев А.В.\nМесто: корп. 2\, ауд. 409
+DTEND:20261218T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261218T110000Z
+STATUS:CONFIRMED
+SUMMARY:Информационные технологии и Интернет (Лекция)
+UID:f695f8abe8c36a6f86ab1718331c9bdc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Голубева В.С.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204а
+DTEND:20261212T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204а
+DTSTART:20261212T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы информационной безопасности (Лабораторная работа)
+UID:4aa0114e8f1f194517ac37258e37eb34@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Колупаев А.В.\nМесто: корп. 2\, ауд. 409
+DTEND:20261204T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261204T110000Z
+STATUS:CONFIRMED
+SUMMARY:Информационные технологии и Интернет (Лекция)
+UID:705a4d8b9c933a33df80898788f8e500@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
+DTEND:20261126T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261126T052000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника и схемотехника (Лекция)
+UID:c8b645e3dbc7fc4bde668605465deab7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Наумович Т.В.\nМесто: корп. 2\, ауд. 409
+DTEND:20261222T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261222T070000Z
+STATUS:CONFIRMED
+SUMMARY:Языки программирования (Лекция)
+UID:4ebacd12424b9130c0362ff9261352ef@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Марков Р.В.\nМесто: корп. 2\, ауд. 206
+DTEND:20261223T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 206
+DTSTART:20261223T084500Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Практическое занятие)
+UID:86b21f7fd5a7945081721772d92ba4cd@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Колупаев А.В.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204б
+DTEND:20261216T101500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 204б
+DTSTART:20261216T084500Z
+STATUS:CONFIRMED
+SUMMARY:Информационные технологии и Интернет (Лабораторная работа)
+UID:683cca1d4fa8beb477905e8a2c51b591@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Репкин Д.А.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 205
+DTEND:20261211T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261211T052000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника и схемотехника (Лабораторная работа)
+UID:9192ff6685264c738adb058903b44215@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 209
+DTEND:20261214T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 209
+DTSTART:20261214T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теория электрических цепей (Лекция)
+UID:c554e5b303b3378e92e01f4668f4e85c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 209
 DTEND:20261228T083000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 2\, ауд. 209
 DTSTART:20261228T070000Z
 STATUS:CONFIRMED
@@ -844,10 +734,32 @@ SUMMARY:Теория электрических цепей (Лекция)
 UID:cbfc4a5f481495f811cbfd61c9743937@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 209
+DTEND:20261214T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 209
+DTSTART:20261214T052000Z
+STATUS:CONFIRMED
+SUMMARY:Теория электрических цепей (Практическое занятие)
+UID:73eba9fa2c866dca81e5145272230927@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Хлебов А.Г.\nМесто: корп. 2\, ауд. 409
+DTEND:20261229T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261229T070000Z
+STATUS:CONFIRMED
+SUMMARY:Дополнительные главы физики (Лекция)
+UID:7bb81e5567b3bf7d90f4fc3e8e3269f1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 209
 DTEND:20261130T083000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 2\, ауд. 209
 DTSTART:20261130T070000Z
 STATUS:CONFIRMED
@@ -855,10 +767,21 @@ SUMMARY:Теория электрических цепей (Лекция)
 UID:89baef11cf3762f2c49daebd6a1332ea@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Репкин Д.А.\nМесто: корп. 2\, ауд. 409
+DTEND:20261210T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261210T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника и схемотехника (Лекция)
+UID:b4f448a3a309ef803ce36e23967b4aa0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хвостенко С.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
 DTEND:20261210T141500Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 9\, ауд. 101
 DTSTART:20261210T124500Z
 STATUS:CONFIRMED
@@ -866,14 +789,58 @@ SUMMARY:Фитнес-аэробика (Практическое занятие)
 UID:5a666cdb16d94e3c01c7cfecb77c327d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011742Z
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Марков Р.В.\nМесто: корп. 2\, ауд. 206
+DTEND:20261221T123000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 206
+DTSTART:20261221T110000Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Практическое занятие)
+UID:85cef9b2b69db3d6925cf93fde848c1f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Репкин Д.А.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 205
+DTEND:20261225T083000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 3\, ауд. 205
+DTSTART:20261225T070000Z
+STATUS:CONFIRMED
+SUMMARY:Электроника и схемотехника (Лабораторная работа)
+UID:b26e6e32fd15559abda77cf4ae43fa2b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Голубева В.С.\nПодгруппа: 2\nМесто: корп. 3\, ауд. 204а
 DTEND:20261226T123000Z
-LAST-MODIFIED:20261224T011742Z
+LAST-MODIFIED:20261225T011220Z
 LOCATION:корп. 3\, ауд. 204а
 DTSTART:20261226T110000Z
 STATUS:CONFIRMED
 SUMMARY:Основы информационной безопасности (Лабораторная работа)
 UID:fbd59c3ac5ba4215ded1f2779cd06e68@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Трубин И.С.\nМесто: корп. 2\, ауд. 409
+DTEND:20261208T065000Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261208T052000Z
+STATUS:CONFIRMED
+SUMMARY:Основы информационной безопасности (Лекция)
+UID:521cb7e913a0a804ee812b36653c1935@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011220Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хвостенко С.Ю.\nПодгруппа: 2\nМесто: корп. 9\, ауд. 101
+DTEND:20261203T141500Z
+LAST-MODIFIED:20261225T011220Z
+LOCATION:корп. 9\, ауд. 101
+DTSTART:20261203T124500Z
+STATUS:CONFIRMED
+SUMMARY:Фитнес-аэробика (Практическое занятие)
+UID:abb9ce5259061079605bc44d33d42f0e@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR

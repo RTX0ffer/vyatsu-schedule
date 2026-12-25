@@ -8,252 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кузнецова Д.А.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 105
-DTEND:20261204T123000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 105
-DTSTART:20261204T110000Z
-STATUS:CONFIRMED
-SUMMARY:Строительные материалы и технология строительных материалов (Лабораторная работа)
-UID:876e31961467e8f04ee8153bad3129c6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 516
-DTEND:20261201T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261201T084500Z
-STATUS:CONFIRMED
-SUMMARY:История России (Практическое занятие)
-UID:d53e65d418e1a9148355db45eb831cf3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кузнецова Д.А.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 105
-DTEND:20261218T141500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 105
-DTSTART:20261218T124500Z
-STATUS:CONFIRMED
-SUMMARY:Строительные материалы и технология строительных материалов (Лабораторная работа)
-UID:fe0d7f7b237226f7fd0c5fa9b9ae0680@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Полевщиков А.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 401
-DTEND:20261228T155000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 401
-DTSTART:20261228T142000Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура (Лабораторная работа)
-UID:31296b812d94f165fe70644aaa22f2e5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 423
-DTEND:20261229T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 423
-DTSTART:20261229T070000Z
-STATUS:CONFIRMED
-SUMMARY:Основы архитектуры (Практическое занятие)
-UID:5f85a8ff407a685336582662d0d89919@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 534
-DTEND:20261224T123000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261224T110000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:c543402fb48ed92895c60cece59f9b0e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 423
-DTEND:20261124T065000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 423
-DTSTART:20261124T052000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Практическое занятие)
-UID:fc10fc40ba01ba34d63dcf1e9db4a180@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 204
-DTEND:20261204T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261204T084500Z
-STATUS:CONFIRMED
-SUMMARY:Метрология в строительстве. Строительные машины (Лекция)
-UID:e0be19a1661b2c5b54a8b05addd92995@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 6\, ауд. 204
-DTEND:20261130T123000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261130T110000Z
-STATUS:CONFIRMED
-SUMMARY:Строительные материалы и технология строительных материалов (Лекция)
-UID:0e4b49b242e919cfafcf6faa74cc381b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кушова И.А.\nМесто: корп. 6\, ауд. 210
-DTEND:20261216T065000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 210
-DTSTART:20261216T052000Z
-STATUS:CONFIRMED
-SUMMARY:Правовая грамотность (Практическое занятие)
-UID:307d11d1a8994bf07ef25c3327450776@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шипина О.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 101
-DTEND:20261223T155000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 101
-DTSTART:20261223T142000Z
-STATUS:CONFIRMED
-SUMMARY:Геология (Лабораторная работа)
-UID:f7f855e4668cb918b085e3ac4987be6e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Полевщиков А.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 401
-DTEND:20261214T155000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 401
-DTSTART:20261214T142000Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура (Лабораторная работа)
-UID:d0441c9d9a1997cf2fe0d1d36df0b2b1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 1\, ауд. 530
-DTEND:20261124T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 530
-DTSTART:20261124T084500Z
-STATUS:CONFIRMED
-SUMMARY:Строительные материалы и технология строительных материалов (Практическое занятие)
-UID:fa334d4b928b58d600b4d8f0a410645c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 204
-DTEND:20261130T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261130T084500Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура (Лекция)
-UID:58f0c01c0a775a093421931a6789d970@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 108
-DTEND:20261127T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 108
-DTSTART:20261127T070000Z
-STATUS:CONFIRMED
-SUMMARY:Метрология в строительстве. Строительные машины (Практическое занятие)
-UID:e9c788698995d6fb58538a2bac6d7b86@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 423
-DTEND:20261215T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 423
-DTSTART:20261215T070000Z
-STATUS:CONFIRMED
-SUMMARY:Основы архитектуры (Практическое занятие)
-UID:a8c57d21b6279e5bb06d659e8ecd783d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 108
-DTEND:20261225T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 108
-DTSTART:20261225T070000Z
-STATUS:CONFIRMED
-SUMMARY:Метрология в строительстве. Строительные машины (Практическое занятие)
-UID:f780910f890d5301b262ec69175be08d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шипина О.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 101
-DTEND:20261209T172500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 101
-DTSTART:20261209T155500Z
-STATUS:CONFIRMED
-SUMMARY:Геология (Лабораторная работа)
-UID:085361e13ac09adfbadb6b495973e399@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
-DTEND:20261214T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 9\, ауд. 116
-DTSTART:20261214T070000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:105dbd86b6bd2de43674d442f00395d9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Кушова И.А.\nМесто: корп. 1\, ауд. 439
-DTEND:20261224T141500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261224T124500Z
-STATUS:CONFIRMED
-SUMMARY:Правовая грамотность (Лекция)
-UID:06914c78c66e9dbf20bae8d3100fb344@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 6\, ауд. 204
-DTEND:20261225T123000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261225T110000Z
-STATUS:CONFIRMED
-SUMMARY:Строительные материалы и технология строительных материалов (Лекция)
-UID:06cc14408be7ba8a7ae7877781d1836b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 108
-DTEND:20261216T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 108
-DTSTART:20261216T070000Z
-STATUS:CONFIRMED
-SUMMARY:Метрология в строительстве. Строительные машины (Практическое занятие)
-UID:d7b128b92d9a8ca2617a85f9c7c88e08@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
+DTSTAMP:20261225T011223Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 6\, ауд. 204
 DTEND:20261211T123000Z
-LAST-MODIFIED:20261224T011746Z
+LAST-MODIFIED:20261225T011223Z
 LOCATION:корп. 6\, ауд. 204
 DTSTART:20261211T110000Z
 STATUS:CONFIRMED
@@ -261,483 +19,10 @@ SUMMARY:Строительные материалы и технология ст
 UID:eea23457c5b91ea4d5a7476bd618d39b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Полевщиков А.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 401
-DTEND:20261130T155000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 401
-DTSTART:20261130T142000Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура (Лабораторная работа)
-UID:edb7528002355584df4055893a964710@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 334
-DTEND:20261126T155000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 334
-DTSTART:20261126T142000Z
-STATUS:CONFIRMED
-SUMMARY:Экономика (Практическое занятие)
-UID:4ff4b1eea1d78f4c052f92d79f12d0e7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
-DTEND:20261203T141500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261203T124500Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:5b6d15fc3b584af9df4b5a5f98f7607b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Полевщиков А.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 401
-DTEND:20261214T141500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 401
-DTSTART:20261214T124500Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура (Лабораторная работа)
-UID:50dd87994594ba51571d276d6c7658c3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 6\, ауд. 204
-DTEND:20261127T123000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261127T110000Z
-STATUS:CONFIRMED
-SUMMARY:Строительные материалы и технология строительных материалов (Лекция)
-UID:cb7fd7b4e20faaa90b17654c7a666ae6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 242
-DTEND:20261223T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261223T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы архитектуры (Лекция)
-UID:ec823407f0a1723cc5f1c5cc6b8451f9@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 516
-DTEND:20261229T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261229T084500Z
-STATUS:CONFIRMED
-SUMMARY:История России (Практическое занятие)
-UID:499472ef2254ba106c45bfede80dbd49@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шипина О.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 101
-DTEND:20261125T172500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 101
-DTSTART:20261125T155500Z
-STATUS:CONFIRMED
-SUMMARY:Геология (Лабораторная работа)
-UID:8b797515435f75edafb1e9bd9d49905b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
-DTEND:20261217T141500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261217T124500Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:13742f9fe4a4a602622363b1104e65fe@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
-DTEND:20261219T065000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261219T052000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:ed005234a103f4f046055e953eea2d0c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Левашов А.П.\nМесто: корп. 6\, ауд. 202
-DTEND:20261216T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 202
-DTSTART:20261216T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая механика (Практическое занятие)
-UID:567a9197be32336300abddd80f8e3827@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 6\, ауд. 204
-DTEND:20261228T123000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261228T110000Z
-STATUS:CONFIRMED
-SUMMARY:Строительные материалы и технология строительных материалов (Лекция)
-UID:549463470f53a2f32da09227828a1178@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Кушова И.А.\nМесто: корп. 1\, ауд. 439
-DTEND:20261210T141500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261210T124500Z
-STATUS:CONFIRMED
-SUMMARY:Правовая грамотность (Лекция)
-UID:79da7a426a617aa2fe03e9df88fe4983@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 204
-DTEND:20261218T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261218T084500Z
-STATUS:CONFIRMED
-SUMMARY:Метрология в строительстве. Строительные машины (Лекция)
-UID:7a0bce2c0d17930318a70a1f092275dc@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 439
-DTEND:20261217T155000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261217T142000Z
-STATUS:CONFIRMED
-SUMMARY:Экономика (Лекция)
-UID:c251cba5692ed23d7fffbfcf04c2f8a8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 1\, ауд. 530
-DTEND:20261208T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 530
-DTSTART:20261208T084500Z
-STATUS:CONFIRMED
-SUMMARY:Строительные материалы и технология строительных материалов (Практическое занятие)
-UID:b5b009729725aff1b64015396f080411@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 204
-DTEND:20261225T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261225T084500Z
-STATUS:CONFIRMED
-SUMMARY:Метрология в строительстве. Строительные машины (Лекция)
-UID:db5eb1d02e252275021f164829f70cfb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 1\, ауд. 530
-DTEND:20261222T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 530
-DTSTART:20261222T084500Z
-STATUS:CONFIRMED
-SUMMARY:Строительные материалы и технология строительных материалов (Практическое занятие)
-UID:76195cd118c45b47d7cb8bafef9eec9a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Кушова И.А.\nМесто: корп. 1\, ауд. 439
-DTEND:20261126T141500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261126T124500Z
-STATUS:CONFIRMED
-SUMMARY:Правовая грамотность (Лекция)
-UID:26354ec33c88c0039b463e335a827479@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Левашов А.П.\nМесто: корп. 6\, ауд. 204
-DTEND:20261218T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261218T070000Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая механика (Лекция)
-UID:607691a06b1fe73b479d77379457bd12@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 6\, ауд. 204
-DTEND:20261214T123000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261214T110000Z
-STATUS:CONFIRMED
-SUMMARY:Строительные материалы и технология строительных материалов (Лекция)
-UID:57643f5a7d43a31bcf466956cb568fd0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 423
-DTEND:20261201T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 423
-DTSTART:20261201T070000Z
-STATUS:CONFIRMED
-SUMMARY:Основы архитектуры (Практическое занятие)
-UID:bb73d3e1a8233574784350598bb5aa13@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Левашов А.П.\nМесто: корп. 6\, ауд. 202
-DTEND:20261230T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 202
-DTSTART:20261230T084500Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая механика (Практическое занятие)
-UID:5d832ceaa17d7b725a474d5c7dd12ace@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 204
-DTEND:20261127T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261127T084500Z
-STATUS:CONFIRMED
-SUMMARY:Метрология в строительстве. Строительные машины (Лекция)
-UID:7ea68a2ca46d475febe0eadda7f9e0ca@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 108
-DTEND:20261211T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 108
-DTSTART:20261211T070000Z
-STATUS:CONFIRMED
-SUMMARY:Метрология в строительстве. Строительные машины (Практическое занятие)
-UID:fac0c18624851ccfaddb577642510968@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 334
-DTEND:20261210T155000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 334
-DTSTART:20261210T142000Z
-STATUS:CONFIRMED
-SUMMARY:Экономика (Практическое занятие)
-UID:8718e83ebf9ffa05e6df0d0e712ccf2a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шипина О.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 101
-DTEND:20261223T172500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 101
-DTSTART:20261223T155500Z
-STATUS:CONFIRMED
-SUMMARY:Геология (Лабораторная работа)
-UID:84d7d18372018ae96676ab0ca5acdc04@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 108
-DTEND:20261202T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 108
-DTSTART:20261202T070000Z
-STATUS:CONFIRMED
-SUMMARY:Метрология в строительстве. Строительные машины (Практическое занятие)
-UID:7c56257cd5da6541e3edbd2c7c36dd44@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кузнецова Д.А.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 105
-DTEND:20261218T123000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 105
-DTSTART:20261218T110000Z
-STATUS:CONFIRMED
-SUMMARY:Строительные материалы и технология строительных материалов (Лабораторная работа)
-UID:8a6e47c1253f25a76de68e5b01436a84@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 204
-DTEND:20261228T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261228T084500Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура (Лекция)
-UID:817c24793e4f27d88c601c4c30e19b11@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 242
-DTEND:20261125T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261125T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы архитектуры (Лекция)
-UID:e156da6d993b2d4969746715be98fa19@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 516
-DTEND:20261215T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261215T084500Z
-STATUS:CONFIRMED
-SUMMARY:История России (Практическое занятие)
-UID:11be2e385618f9a6a45b84cb55dfae0e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Левашов А.П.\nМесто: корп. 6\, ауд. 204
-DTEND:20261204T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261204T070000Z
-STATUS:CONFIRMED
-SUMMARY:Теоретическая механика (Лекция)
-UID:63909fec957daacb07f7f8b66ac7d986@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 423
-DTEND:20261124T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 423
-DTSTART:20261124T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Практическое занятие)
-UID:5377d6c2b05d37f058c23e524ceec89f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шипина О.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 101
-DTEND:20261209T155000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 101
-DTSTART:20261209T142000Z
-STATUS:CONFIRMED
-SUMMARY:Геология (Лабораторная работа)
-UID:7a4bd29ead86b639f17191157aec6be1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
-DTEND:20261203T123000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261203T110000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:f975967ba230dfddc784a7100a41d4ab@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 534
-DTEND:20261126T123000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261126T110000Z
-STATUS:CONFIRMED
-SUMMARY:История России (Лекция)
-UID:cb6a4c6d68827fb39452829d477d60ba@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 204
-DTEND:20261214T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261214T084500Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура (Лекция)
-UID:05b5f59cf8237c86a794475a581228bb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Полевщиков А.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 401
-DTEND:20261130T141500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 401
-DTSTART:20261130T124500Z
-STATUS:CONFIRMED
-SUMMARY:Архитектура (Лабораторная работа)
-UID:6958daf4663abc4b7c29d95e1167957f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
-DTEND:20261207T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 9\, ауд. 116
-DTSTART:20261207T070000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:765354978018fc3adb6dbcb13ceaece7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
-DTEND:20261228T083000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 9\, ауд. 116
-DTSTART:20261228T070000Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:2dcdcbc4c483e5c97ee195a41701ed4b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 242
-DTEND:20261209T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 1\, ауд. 242
-DTSTART:20261209T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы архитектуры (Лекция)
-UID:2072baf83bceb020478078a39c43dde0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кушова И.А.\nМесто: корп. 6\, ауд. 210
-DTEND:20261230T065000Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 210
-DTSTART:20261230T052000Z
-STATUS:CONFIRMED
-SUMMARY:Правовая грамотность (Практическое занятие)
-UID:64c392592df3c19e344efd8fae4faa73@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
+DTSTAMP:20261225T011223Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шипина О.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 101
 DTEND:20261125T155000Z
-LAST-MODIFIED:20261224T011746Z
+LAST-MODIFIED:20261225T011223Z
 LOCATION:корп. 6\, ауд. 101
 DTSTART:20261125T142000Z
 STATUS:CONFIRMED
@@ -745,21 +30,32 @@ SUMMARY:Геология (Лабораторная работа)
 UID:764da4cc1b221a934039303d7192cccf@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 204
-DTEND:20261211T101500Z
-LAST-MODIFIED:20261224T011746Z
-LOCATION:корп. 6\, ауд. 204
-DTSTART:20261211T084500Z
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Полевщиков А.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 401
+DTEND:20261130T155000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 401
+DTSTART:20261130T142000Z
 STATUS:CONFIRMED
-SUMMARY:Метрология в строительстве. Строительные машины (Лекция)
-UID:c15bee22e35acc417d826a4509fec928@vyatsu.schedule
+SUMMARY:Архитектура (Лабораторная работа)
+UID:edb7528002355584df4055893a964710@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 334
+DTEND:20261210T155000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 334
+DTSTART:20261210T142000Z
+STATUS:CONFIRMED
+SUMMARY:Экономика (Практическое занятие)
+UID:8718e83ebf9ffa05e6df0d0e712ccf2a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кузнецова Д.А.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 105
 DTEND:20261204T141500Z
-LAST-MODIFIED:20261224T011746Z
+LAST-MODIFIED:20261225T011223Z
 LOCATION:корп. 6\, ауд. 105
 DTSTART:20261204T124500Z
 STATUS:CONFIRMED
@@ -767,10 +63,142 @@ SUMMARY:Строительные материалы и технология ст
 UID:c5e1b181c4ec8e3257368718c6e7b0db@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 108
+DTEND:20261211T083000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 108
+DTSTART:20261211T070000Z
+STATUS:CONFIRMED
+SUMMARY:Метрология в строительстве. Строительные машины (Практическое занятие)
+UID:fac0c18624851ccfaddb577642510968@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 204
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Метрология в строительстве. Строительные машины (Лекция)
+UID:c15bee22e35acc417d826a4509fec928@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 334
+DTEND:20261126T155000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 334
+DTSTART:20261126T142000Z
+STATUS:CONFIRMED
+SUMMARY:Экономика (Практическое занятие)
+UID:4ff4b1eea1d78f4c052f92d79f12d0e7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
+DTEND:20261203T141500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261203T124500Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:5b6d15fc3b584af9df4b5a5f98f7607b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кузнецова Д.А.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 105
+DTEND:20261204T123000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 105
+DTSTART:20261204T110000Z
+STATUS:CONFIRMED
+SUMMARY:Строительные материалы и технология строительных материалов (Лабораторная работа)
+UID:876e31961467e8f04ee8153bad3129c6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 516
+DTEND:20261201T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 516
+DTSTART:20261201T084500Z
+STATUS:CONFIRMED
+SUMMARY:История России (Практическое занятие)
+UID:d53e65d418e1a9148355db45eb831cf3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кузнецова Д.А.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 105
+DTEND:20261218T141500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 105
+DTSTART:20261218T124500Z
+STATUS:CONFIRMED
+SUMMARY:Строительные материалы и технология строительных материалов (Лабораторная работа)
+UID:fe0d7f7b237226f7fd0c5fa9b9ae0680@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Полевщиков А.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 401
+DTEND:20261214T141500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 401
+DTSTART:20261214T124500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура (Лабораторная работа)
+UID:50dd87994594ba51571d276d6c7658c3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 6\, ауд. 204
+DTEND:20261127T123000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261127T110000Z
+STATUS:CONFIRMED
+SUMMARY:Строительные материалы и технология строительных материалов (Лекция)
+UID:cb7fd7b4e20faaa90b17654c7a666ae6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 242
+DTEND:20261223T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 242
+DTSTART:20261223T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы архитектуры (Лекция)
+UID:ec823407f0a1723cc5f1c5cc6b8451f9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шипина О.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 101
+DTEND:20261223T172500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 101
+DTSTART:20261223T155500Z
+STATUS:CONFIRMED
+SUMMARY:Геология (Лабораторная работа)
+UID:84d7d18372018ae96676ab0ca5acdc04@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Полевщиков А.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 401
+DTEND:20261228T155000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 401
+DTSTART:20261228T142000Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура (Лабораторная работа)
+UID:31296b812d94f165fe70644aaa22f2e5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Левашов А.П.\nМесто: корп. 6\, ауд. 202
 DTEND:20261202T101500Z
-LAST-MODIFIED:20261224T011746Z
+LAST-MODIFIED:20261225T011223Z
 LOCATION:корп. 6\, ауд. 202
 DTSTART:20261202T084500Z
 STATUS:CONFIRMED
@@ -778,10 +206,340 @@ SUMMARY:Теоретическая механика (Практическое з
 UID:366f96616870ff5673ece157225774bb@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 423
+DTEND:20261229T083000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 423
+DTSTART:20261229T070000Z
+STATUS:CONFIRMED
+SUMMARY:Основы архитектуры (Практическое занятие)
+UID:5f85a8ff407a685336582662d0d89919@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 108
+DTEND:20261202T083000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 108
+DTSTART:20261202T070000Z
+STATUS:CONFIRMED
+SUMMARY:Метрология в строительстве. Строительные машины (Практическое занятие)
+UID:7c56257cd5da6541e3edbd2c7c36dd44@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Кузнецова Д.А.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 105
+DTEND:20261218T123000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 105
+DTSTART:20261218T110000Z
+STATUS:CONFIRMED
+SUMMARY:Строительные материалы и технология строительных материалов (Лабораторная работа)
+UID:8a6e47c1253f25a76de68e5b01436a84@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 204
+DTEND:20261228T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261228T084500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура (Лекция)
+UID:817c24793e4f27d88c601c4c30e19b11@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 534
+DTEND:20261224T123000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 534
+DTSTART:20261224T110000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:c543402fb48ed92895c60cece59f9b0e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 242
+DTEND:20261125T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 242
+DTSTART:20261125T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы архитектуры (Лекция)
+UID:e156da6d993b2d4969746715be98fa19@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 516
+DTEND:20261229T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 516
+DTSTART:20261229T084500Z
+STATUS:CONFIRMED
+SUMMARY:История России (Практическое занятие)
+UID:499472ef2254ba106c45bfede80dbd49@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шипина О.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 101
+DTEND:20261125T172500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 101
+DTSTART:20261125T155500Z
+STATUS:CONFIRMED
+SUMMARY:Геология (Лабораторная работа)
+UID:8b797515435f75edafb1e9bd9d49905b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
+DTEND:20261217T141500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261217T124500Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:13742f9fe4a4a602622363b1104e65fe@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
+DTEND:20261219T065000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261219T052000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:ed005234a103f4f046055e953eea2d0c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Левашов А.П.\nМесто: корп. 6\, ауд. 202
+DTEND:20261216T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 202
+DTSTART:20261216T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая механика (Практическое занятие)
+UID:567a9197be32336300abddd80f8e3827@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 516
+DTEND:20261215T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 516
+DTSTART:20261215T084500Z
+STATUS:CONFIRMED
+SUMMARY:История России (Практическое занятие)
+UID:11be2e385618f9a6a45b84cb55dfae0e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 204
+DTEND:20261204T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261204T084500Z
+STATUS:CONFIRMED
+SUMMARY:Метрология в строительстве. Строительные машины (Лекция)
+UID:e0be19a1661b2c5b54a8b05addd92995@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 6\, ауд. 204
+DTEND:20261130T123000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261130T110000Z
+STATUS:CONFIRMED
+SUMMARY:Строительные материалы и технология строительных материалов (Лекция)
+UID:0e4b49b242e919cfafcf6faa74cc381b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кушова И.А.\nМесто: корп. 6\, ауд. 210
+DTEND:20261216T065000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 210
+DTSTART:20261216T052000Z
+STATUS:CONFIRMED
+SUMMARY:Правовая грамотность (Практическое занятие)
+UID:307d11d1a8994bf07ef25c3327450776@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Левашов А.П.\nМесто: корп. 6\, ауд. 204
+DTEND:20261204T083000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261204T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая механика (Лекция)
+UID:63909fec957daacb07f7f8b66ac7d986@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шипина О.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 101
+DTEND:20261223T155000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 101
+DTSTART:20261223T142000Z
+STATUS:CONFIRMED
+SUMMARY:Геология (Лабораторная работа)
+UID:f7f855e4668cb918b085e3ac4987be6e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Полевщиков А.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 401
+DTEND:20261214T155000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 401
+DTSTART:20261214T142000Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура (Лабораторная работа)
+UID:d0441c9d9a1997cf2fe0d1d36df0b2b1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 204
+DTEND:20261130T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261130T084500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура (Лекция)
+UID:58f0c01c0a775a093421931a6789d970@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 6\, ауд. 204
+DTEND:20261228T123000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261228T110000Z
+STATUS:CONFIRMED
+SUMMARY:Строительные материалы и технология строительных материалов (Лекция)
+UID:549463470f53a2f32da09227828a1178@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кушова И.А.\nМесто: корп. 1\, ауд. 439
+DTEND:20261210T141500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261210T124500Z
+STATUS:CONFIRMED
+SUMMARY:Правовая грамотность (Лекция)
+UID:79da7a426a617aa2fe03e9df88fe4983@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шипина О.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 101
+DTEND:20261209T155000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 101
+DTSTART:20261209T142000Z
+STATUS:CONFIRMED
+SUMMARY:Геология (Лабораторная работа)
+UID:7a4bd29ead86b639f17191157aec6be1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 108
+DTEND:20261127T083000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 108
+DTSTART:20261127T070000Z
+STATUS:CONFIRMED
+SUMMARY:Метрология в строительстве. Строительные машины (Практическое занятие)
+UID:e9c788698995d6fb58538a2bac6d7b86@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
+DTEND:20261203T123000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261203T110000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:f975967ba230dfddc784a7100a41d4ab@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 204
+DTEND:20261218T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261218T084500Z
+STATUS:CONFIRMED
+SUMMARY:Метрология в строительстве. Строительные машины (Лекция)
+UID:7a0bce2c0d17930318a70a1f092275dc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 423
+DTEND:20261215T083000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 423
+DTSTART:20261215T070000Z
+STATUS:CONFIRMED
+SUMMARY:Основы архитектуры (Практическое занятие)
+UID:a8c57d21b6279e5bb06d659e8ecd783d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 534
+DTEND:20261126T123000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 534
+DTSTART:20261126T110000Z
+STATUS:CONFIRMED
+SUMMARY:История России (Лекция)
+UID:cb6a4c6d68827fb39452829d477d60ba@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 439
+DTEND:20261217T155000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261217T142000Z
+STATUS:CONFIRMED
+SUMMARY:Экономика (Лекция)
+UID:c251cba5692ed23d7fffbfcf04c2f8a8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Полевщиков А.С.\nМесто: корп. 6\, ауд. 204
+DTEND:20261214T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261214T084500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура (Лекция)
+UID:05b5f59cf8237c86a794475a581228bb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 108
+DTEND:20261225T083000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 108
+DTSTART:20261225T070000Z
+STATUS:CONFIRMED
+SUMMARY:Метрология в строительстве. Строительные машины (Практическое занятие)
+UID:f780910f890d5301b262ec69175be08d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Полевщиков А.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 401
 DTEND:20261228T141500Z
-LAST-MODIFIED:20261224T011746Z
+LAST-MODIFIED:20261225T011223Z
 LOCATION:корп. 6\, ауд. 401
 DTSTART:20261228T124500Z
 STATUS:CONFIRMED
@@ -789,10 +547,32 @@ SUMMARY:Архитектура (Лабораторная работа)
 UID:dddb59f18a6406da45f607930c48703f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Полевщиков А.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 401
+DTEND:20261130T141500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 401
+DTSTART:20261130T124500Z
+STATUS:CONFIRMED
+SUMMARY:Архитектура (Лабораторная работа)
+UID:6958daf4663abc4b7c29d95e1167957f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
+DTEND:20261207T083000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 9\, ауд. 116
+DTSTART:20261207T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:765354978018fc3adb6dbcb13ceaece7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 108
 DTEND:20261230T083000Z
-LAST-MODIFIED:20261224T011746Z
+LAST-MODIFIED:20261225T011223Z
 LOCATION:корп. 6\, ауд. 108
 DTSTART:20261230T070000Z
 STATUS:CONFIRMED
@@ -800,10 +580,10 @@ SUMMARY:Метрология в строительстве. Строительн
 UID:a2e46690e1e0c3e3b4e309a2858740b5@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
+DTSTAMP:20261225T011223Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
 DTEND:20261130T083000Z
-LAST-MODIFIED:20261224T011746Z
+LAST-MODIFIED:20261225T011223Z
 LOCATION:корп. 9\, ауд. 116
 DTSTART:20261130T070000Z
 STATUS:CONFIRMED
@@ -811,10 +591,21 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:60e29ebf0630c9ebe94a632c6b1ce594@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 1\, ауд. 530
+DTEND:20261208T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 530
+DTSTART:20261208T084500Z
+STATUS:CONFIRMED
+SUMMARY:Строительные материалы и технология строительных материалов (Практическое занятие)
+UID:b5b009729725aff1b64015396f080411@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кушова И.А.\nМесто: корп. 6\, ауд. 210
 DTEND:20261202T065000Z
-LAST-MODIFIED:20261224T011746Z
+LAST-MODIFIED:20261225T011223Z
 LOCATION:корп. 6\, ауд. 210
 DTSTART:20261202T052000Z
 STATUS:CONFIRMED
@@ -822,10 +613,120 @@ SUMMARY:Правовая грамотность (Практическое зан
 UID:d769042d3bb4c991f18f2492c27699da@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 204
+DTEND:20261225T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261225T084500Z
+STATUS:CONFIRMED
+SUMMARY:Метрология в строительстве. Строительные машины (Лекция)
+UID:db5eb1d02e252275021f164829f70cfb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Шипина О.С.\nПодгруппа: 1\nМесто: корп. 6\, ауд. 101
+DTEND:20261209T172500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 101
+DTSTART:20261209T155500Z
+STATUS:CONFIRMED
+SUMMARY:Геология (Лабораторная работа)
+UID:085361e13ac09adfbadb6b495973e399@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 1\, ауд. 530
+DTEND:20261222T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 530
+DTSTART:20261222T084500Z
+STATUS:CONFIRMED
+SUMMARY:Строительные материалы и технология строительных материалов (Практическое занятие)
+UID:76195cd118c45b47d7cb8bafef9eec9a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
+DTEND:20261228T083000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 9\, ауд. 116
+DTSTART:20261228T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:2dcdcbc4c483e5c97ee195a41701ed4b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 242
+DTEND:20261209T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 242
+DTSTART:20261209T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы архитектуры (Лекция)
+UID:2072baf83bceb020478078a39c43dde0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
+DTEND:20261214T083000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 9\, ауд. 116
+DTSTART:20261214T070000Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:105dbd86b6bd2de43674d442f00395d9@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кушова И.А.\nМесто: корп. 1\, ауд. 439
+DTEND:20261126T141500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261126T124500Z
+STATUS:CONFIRMED
+SUMMARY:Правовая грамотность (Лекция)
+UID:26354ec33c88c0039b463e335a827479@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Левашов А.П.\nМесто: корп. 6\, ауд. 204
+DTEND:20261218T083000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261218T070000Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая механика (Лекция)
+UID:607691a06b1fe73b479d77379457bd12@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кушова И.А.\nМесто: корп. 1\, ауд. 439
+DTEND:20261224T141500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261224T124500Z
+STATUS:CONFIRMED
+SUMMARY:Правовая грамотность (Лекция)
+UID:06914c78c66e9dbf20bae8d3100fb344@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 6\, ауд. 204
+DTEND:20261225T123000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261225T110000Z
+STATUS:CONFIRMED
+SUMMARY:Строительные материалы и технология строительных материалов (Лекция)
+UID:06cc14408be7ba8a7ae7877781d1836b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Фалалеев А.В.\nМесто: корп. 1\, ауд. 439
 DTEND:20261203T155000Z
-LAST-MODIFIED:20261224T011746Z
+LAST-MODIFIED:20261225T011223Z
 LOCATION:корп. 1\, ауд. 439
 DTSTART:20261203T142000Z
 STATUS:CONFIRMED
@@ -833,10 +734,65 @@ SUMMARY:Экономика (Лекция)
 UID:dc26956d51af314b1a9850994b38d80d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Кузнецова Д.А.\nМесто: корп. 6\, ауд. 204
+DTEND:20261214T123000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261214T110000Z
+STATUS:CONFIRMED
+SUMMARY:Строительные материалы и технология строительных материалов (Лекция)
+UID:57643f5a7d43a31bcf466956cb568fd0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Брызгалова К.В.\nМесто: корп. 1\, ауд. 423
+DTEND:20261201T083000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 1\, ауд. 423
+DTSTART:20261201T070000Z
+STATUS:CONFIRMED
+SUMMARY:Основы архитектуры (Практическое занятие)
+UID:bb73d3e1a8233574784350598bb5aa13@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Кушова И.А.\nМесто: корп. 6\, ауд. 210
+DTEND:20261230T065000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 210
+DTSTART:20261230T052000Z
+STATUS:CONFIRMED
+SUMMARY:Правовая грамотность (Практическое занятие)
+UID:64c392592df3c19e344efd8fae4faa73@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Левашов А.П.\nМесто: корп. 6\, ауд. 202
+DTEND:20261230T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 202
+DTSTART:20261230T084500Z
+STATUS:CONFIRMED
+SUMMARY:Теоретическая механика (Практическое занятие)
+UID:5d832ceaa17d7b725a474d5c7dd12ace@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 108
+DTEND:20261216T083000Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 108
+DTSTART:20261216T070000Z
+STATUS:CONFIRMED
+SUMMARY:Метрология в строительстве. Строительные машины (Практическое занятие)
+UID:d7b128b92d9a8ca2617a85f9c7c88e08@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Хлусьянов О.В.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 116
 DTEND:20261221T083000Z
-LAST-MODIFIED:20261224T011746Z
+LAST-MODIFIED:20261225T011223Z
 LOCATION:корп. 9\, ауд. 116
 DTSTART:20261221T070000Z
 STATUS:CONFIRMED
@@ -844,14 +800,25 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:5ac1b4019cc5b28fc98e6b31ae776461@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261224T011746Z
+DTSTAMP:20261225T011223Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Сенников А.И.\nМесто: корп. 1\, ауд. 439
 DTEND:20261217T123000Z
-LAST-MODIFIED:20261224T011746Z
+LAST-MODIFIED:20261225T011223Z
 LOCATION:корп. 1\, ауд. 439
 DTSTART:20261217T110000Z
 STATUS:CONFIRMED
 SUMMARY:История России (Лекция)
 UID:c0e649c06586f5f8ca8663ba6e02dd07@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261225T011223Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Васильевых С.Л.\nМесто: корп. 6\, ауд. 204
+DTEND:20261127T101500Z
+LAST-MODIFIED:20261225T011223Z
+LOCATION:корп. 6\, ауд. 204
+DTSTART:20261127T084500Z
+STATUS:CONFIRMED
+SUMMARY:Метрология в строительстве. Строительные машины (Лекция)
+UID:7ea68a2ca46d475febe0eadda7f9e0ca@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR
