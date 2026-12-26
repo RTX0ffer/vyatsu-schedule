@@ -8,10 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
 DTEND:20261230T065000Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 1\, ауд. 601
 DTSTART:20261230T052000Z
 STATUS:CONFIRMED
@@ -19,681 +19,10 @@ SUMMARY:Инженерная графика (Практическое занят
 UID:5ae059310bcdae9faf2a59d7931a970d@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
-DTEND:20261218T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 10\, ауд. 215
-DTSTART:20261218T084500Z
-STATUS:CONFIRMED
-SUMMARY:Информационные технологии в профессиональной деятельности (Лабораторная работа)
-UID:e4a4119b7876a08ba0073435338350e1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 529
-DTEND:20261217T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 529
-DTSTART:20261217T052000Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Практическое занятие)
-UID:99f1c276806e95caaecc5e52fb2a3cbc@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 1\, ауд. 312
-DTEND:20261219T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 312
-DTSTART:20261219T084500Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:631c0079a4b54df49fc28a0910600a9c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
-DTEND:20261223T083000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 601
-DTSTART:20261223T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная графика (Практическое занятие)
-UID:bcd99eeb03fcb3736b70f0f131cd5ea8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 6\, ауд. 201
-DTEND:20261210T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 6\, ауд. 201
-DTSTART:20261210T084500Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:0480eb2cb7566fe578e2ad2f9d3d49c8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зеленина Н.А.\nМесто: корп. 6\, ауд. 310
-DTEND:20261224T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 6\, ауд. 310
-DTSTART:20261224T052000Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Практическое занятие)
-UID:e89b29bd58c5af0776e0b0a837d0cf1d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Федянина О.Н.\nМесто: корп. 2\, ауд. 405
-DTEND:20261221T141500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 2\, ауд. 405
-DTSTART:20261221T124500Z
-STATUS:CONFIRMED
-SUMMARY:Эффективные коммуникации (Практическое занятие)
-UID:dd04a8f2ea6b4ae80e3303f08ee99cc3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
-DTEND:20261209T083000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 601
-DTSTART:20261209T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная графика (Практическое занятие)
-UID:b7b523e703d3adc8ea8218a63daf1990@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мищенко Н.С.\nМесто: корп. 2\, ауд. 409
-DTEND:20261127T123000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261127T110000Z
-STATUS:CONFIRMED
-SUMMARY:Основы российской государственности (Практическое занятие)
-UID:c8c681cb9327bd6e04906b806894513d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мищенко Н.С.\nМесто: корп. 1\, ауд. 516
-DTEND:20261214T123000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261214T110000Z
-STATUS:CONFIRMED
-SUMMARY:Основы российской государственности (Практическое занятие)
-UID:6100f3009317bb00e7f552b441fd2f27@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 128
-DTEND:20261228T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 128
-DTSTART:20261228T084500Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Лекция)
-UID:5fc3684331c901b976afaf6fc5cd04fa@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Гребенщиков М.Л.\nМесто: корп. 1\, ауд. 439
-DTEND:20261130T083000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261130T070000Z
-STATUS:CONFIRMED
-SUMMARY:Физика (Лекция)
-UID:2e70c582105b0648b1bc935b8814427d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Мищенко Н.С.\nМесто: корп. 1\, ауд. 439
-DTEND:20261211T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261211T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы российской государственности (Лекция)
-UID:ee3e78eedad5260908432f4b9d25fed8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
-DTEND:20261204T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 10\, ауд. 215
-DTSTART:20261204T084500Z
-STATUS:CONFIRMED
-SUMMARY:Информационные технологии в профессиональной деятельности (Лабораторная работа)
-UID:1827364e9ab0c10eeda8e976d5e0391d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
-DTEND:20261225T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 19\, ауд. 301
-DTSTART:20261225T052000Z
-STATUS:CONFIRMED
-SUMMARY:Физическая культура и спорт (Практическое занятие)
-UID:1a24523f13a5e3c1a355bb6056b05a5f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 6\, ауд. 201
-DTEND:20261126T083000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 6\, ауд. 201
-DTSTART:20261126T070000Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:0477347f72646329968ebf97a2cae1ba@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Гребенщиков М.Л.\nМесто: корп. 1\, ауд. 439
-DTEND:20261214T083000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261214T070000Z
-STATUS:CONFIRMED
-SUMMARY:Физика (Лекция)
-UID:d251380fe61e1303859d19d77cc5966e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Гребенщиков М.Л.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 304
-DTEND:20261222T141500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 14\, ауд. 304
-DTSTART:20261222T124500Z
-STATUS:CONFIRMED
-SUMMARY:Физика (Лабораторная работа)
-UID:c726fcceb8e94a7e921ed39da97e89a5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зеленина Н.А.\nМесто: корп. 6\, ауд. 310
-DTEND:20261126T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 6\, ауд. 310
-DTSTART:20261126T052000Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Практическое занятие)
-UID:02445f4290e53cd50652213945de8084@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребенщиков М.Л.\nМесто: корп. 2\, ауд. 303
-DTEND:20261211T141500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 2\, ауд. 303
-DTSTART:20261211T124500Z
-STATUS:CONFIRMED
-SUMMARY:Физика (Практическое занятие)
-UID:c7bd9292b739b7f43e4c2da4e0f76da7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
-DTEND:20261218T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 19\, ауд. 301
-DTSTART:20261218T052000Z
-STATUS:CONFIRMED
-SUMMARY:Физическая культура и спорт (Практическое занятие)
-UID:a43ed0bbc85e841585e01fa29c420b8d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Федянина О.Н.\nМесто: корп. 2\, ауд. 405
-DTEND:20261207T141500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 2\, ауд. 405
-DTSTART:20261207T124500Z
-STATUS:CONFIRMED
-SUMMARY:Эффективные коммуникации (Практическое занятие)
-UID:8170035c81d5357381d4b8432bd2b173@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Федянина О.Н.\nМесто: корп. 2\, ауд. 405
-DTEND:20261207T123000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 2\, ауд. 405
-DTSTART:20261207T110000Z
-STATUS:CONFIRMED
-SUMMARY:Эффективные коммуникации (Практическое занятие)
-UID:3fce49551e57f75c20e7f9e3fab730a5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Чернявский В.Б.\nМесто: корп. 10\, ауд. 214
-DTEND:20261229T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 10\, ауд. 214
-DTSTART:20261229T084500Z
-STATUS:CONFIRMED
-SUMMARY:Информационные технологии в профессиональной деятельности (Лекция)
-UID:1d5bc6df1c3d72ae932fe50d8743ea66@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Гребенщиков М.Л.\nМесто: корп. 1\, ауд. 439
-DTEND:20261221T083000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261221T070000Z
-STATUS:CONFIRMED
-SUMMARY:Физика (Лекция)
-UID:f90d17f77870c58526ee925a998deadc@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
-DTEND:20261204T123000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 10\, ауд. 215
-DTSTART:20261204T110000Z
-STATUS:CONFIRMED
-SUMMARY:Информационные технологии в профессиональной деятельности (Лабораторная работа)
-UID:1341d657e2c8faec864933ab17a5f356@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Мищенко Н.С.\nМесто: корп. 1\, ауд. 439
-DTEND:20261127T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261127T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы российской государственности (Лекция)
-UID:d6493e9de764c428d35e8b8601a9e1b1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 404
-DTEND:20261125T123000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 404
-DTSTART:20261125T110000Z
-STATUS:CONFIRMED
-SUMMARY:Личная эффективность (Практическое занятие)
-UID:05d7fd82c7aa6da27ce1ea29d6e3a65b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 1\, ауд. 222
-DTEND:20261217T123000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 222
-DTSTART:20261217T110000Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:86e896fbcba980facbb884c5add51e8f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 331
-DTEND:20261216T083000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 331
-DTSTART:20261216T070000Z
-STATUS:CONFIRMED
-SUMMARY:Введение в профессию (Практическое занятие)
-UID:71168118f12ba448803a2530b3b9177a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 1\, ауд. 222
-DTEND:20261217T141500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 222
-DTSTART:20261217T124500Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:e843de77aac0764f3581163c2f1ec823@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 439
-DTEND:20261207T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261207T084500Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Лекция)
-UID:0332397b041eb67970e75f0525af4d9a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 534
-DTEND:20261228T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261228T052000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная графика (Лекция)
-UID:05219f1198cfeb183cbd397403d00c9b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Мищенко Н.С.\nМесто: корп. 1\, ауд. 439
-DTEND:20261225T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261225T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы российской государственности (Лекция)
-UID:141ff219f5f70bfca561e85521d0dca6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 534
-DTEND:20261130T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261130T052000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная графика (Лекция)
-UID:6afd6a48142c54f2eab4e94a6a5ee9e7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мищенко Н.С.\nМесто: корп. 2\, ауд. 409
-DTEND:20261225T123000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 2\, ауд. 409
-DTSTART:20261225T110000Z
-STATUS:CONFIRMED
-SUMMARY:Основы российской государственности (Практическое занятие)
-UID:c5c2553d233c1267f51795964d147f94@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 334
-DTEND:20261125T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 334
-DTSTART:20261125T052000Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Практическое занятие)
-UID:101e2f36d0ed529c690f39dbb9ea5f5d@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 331
-DTEND:20261202T083000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 331
-DTSTART:20261202T070000Z
-STATUS:CONFIRMED
-SUMMARY:Введение в профессию (Практическое занятие)
-UID:f041fd2f5b1769050dd8f10338e1908e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Гребенщиков М.Л.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 304
-DTEND:20261208T141500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 14\, ауд. 304
-DTSTART:20261208T124500Z
-STATUS:CONFIRMED
-SUMMARY:Физика (Лабораторная работа)
-UID:018c9b9a7c9e10044bc13f83614ac1ff@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 331
-DTEND:20261202T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 331
-DTSTART:20261202T084500Z
-STATUS:CONFIRMED
-SUMMARY:Введение в профессию (Практическое занятие)
-UID:494a42406b880a729cd0c7d5b34314ed@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
-DTEND:20261202T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 601
-DTSTART:20261202T052000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная графика (Практическое занятие)
-UID:8c86d9cf3a80efa50316f49fdeb8466b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зеленина Н.А.\nМесто: корп. 6\, ауд. 310
-DTEND:20261210T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 6\, ауд. 310
-DTSTART:20261210T052000Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Практическое занятие)
-UID:49ee53094e64c78b0b8d409f810dbb38@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
-DTEND:20261204T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 19\, ауд. 301
-DTSTART:20261204T052000Z
-STATUS:CONFIRMED
-SUMMARY:Физическая культура и спорт (Практическое занятие)
-UID:c548f5971dcbe3282bacd05bf546d8e2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 1\, ауд. 312
-DTEND:20261219T123000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 312
-DTSTART:20261219T110000Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:d36208b2820f8b39d54ae512ac766dd8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
-DTEND:20261216T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 601
-DTSTART:20261216T052000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная графика (Практическое занятие)
-UID:666a15b8f4b9e16882725812b95ea7d1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Гребенщиков М.Л.\nМесто: корп. 1\, ауд. 439
-DTEND:20261207T083000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261207T070000Z
-STATUS:CONFIRMED
-SUMMARY:Физика (Лекция)
-UID:58d6d4b311678f257ed8033ba249daea@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 1\, ауд. 222
-DTEND:20261203T123000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 222
-DTSTART:20261203T110000Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:cb637197db870ff98931676aefaf17f2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 331
-DTEND:20261216T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 331
-DTSTART:20261216T084500Z
-STATUS:CONFIRMED
-SUMMARY:Введение в профессию (Практическое занятие)
-UID:cf25a57d47c7d53f78562008fe78a97a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
-DTEND:20261127T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 19\, ауд. 301
-DTSTART:20261127T052000Z
-STATUS:CONFIRMED
-SUMMARY:Физическая культура и спорт (Практическое занятие)
-UID:32841d6cf2931febc8f66782bc6aac91@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ведерников Я.Д.\nМесто: корп. 1\, ауд. 602
-DTEND:20261217T083000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 602
-DTSTART:20261217T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная графика (Лабораторная работа)
-UID:d5a84f9bfade1373fccf7a42014079a4@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Преподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 313
-DTEND:20261202T123000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 313
-DTSTART:20261202T110000Z
-STATUS:CONFIRMED
-SUMMARY:Час с куратором
-UID:4a230a606ea67ba32a7adf4d4b0d14a6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 6\, ауд. 201
-DTEND:20261126T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 6\, ауд. 201
-DTSTART:20261126T084500Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:e8832afc78ab280ebe5cf8937c09e486@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребенщиков М.Л.\nМесто: корп. 2\, ауд. 303
-DTEND:20261127T141500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 2\, ауд. 303
-DTSTART:20261127T124500Z
-STATUS:CONFIRMED
-SUMMARY:Физика (Практическое занятие)
-UID:378a2dbbedac49a2600fcc63ea7408ec@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мищенко Н.С.\nМесто: корп. 1\, ауд. 312
-DTEND:20261217T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 312
-DTSTART:20261217T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы российской государственности (Практическое занятие)
-UID:e0306fa5991fbb72f16724c92a3fe75c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мищенко Н.С.\nМесто: корп. 1\, ауд. 312
-DTEND:20261203T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 312
-DTSTART:20261203T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы российской государственности (Практическое занятие)
-UID:087cb773aef778a66ab8464600db9c85@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ведерников Я.Д.\nМесто: корп. 1\, ауд. 602
-DTEND:20261203T083000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 602
-DTSTART:20261203T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная графика (Лабораторная работа)
-UID:294db1319098f700f8442ecfe1e08c9b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 529
-DTEND:20261203T065000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 529
-DTSTART:20261203T052000Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Практическое занятие)
-UID:f8d24eb109aae20ea5ff740adbfcf8d2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Чернявский В.Б.\nМесто: корп. 10\, ауд. 214
-DTEND:20261215T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 10\, ауд. 214
-DTSTART:20261215T084500Z
-STATUS:CONFIRMED
-SUMMARY:Информационные технологии в профессиональной деятельности (Лекция)
-UID:daea58b026bfe377fd62fb56b8f296b6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Преподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 313
-DTEND:20261216T123000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 313
-DTSTART:20261216T110000Z
-STATUS:CONFIRMED
-SUMMARY:Час с куратором
-UID:731633cc79aba369dfa26bfb3bd4f80c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
-DTEND:20261125T083000Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 601
-DTSTART:20261125T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная графика (Практическое занятие)
-UID:45832ccf47b603eab81a950d4ce53133@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 439
-DTEND:20261221T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261221T084500Z
-STATUS:CONFIRMED
-SUMMARY:Математика (Лекция)
-UID:358bcc7ecaf6ce0459ea97873cd932db@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 6\, ауд. 201
 DTEND:20261224T083000Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 6\, ауд. 201
 DTSTART:20261224T070000Z
 STATUS:CONFIRMED
@@ -701,10 +30,32 @@ SUMMARY:Иностранный язык (Практическое занятие
 UID:7e71c7aeeb2023dc9f17724acb2af6f2@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Преподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 313
+DTEND:20261216T123000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 313
+DTSTART:20261216T110000Z
+STATUS:CONFIRMED
+SUMMARY:Час с куратором
+UID:731633cc79aba369dfa26bfb3bd4f80c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
+DTEND:20261218T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 10\, ауд. 215
+DTSTART:20261218T084500Z
+STATUS:CONFIRMED
+SUMMARY:Информационные технологии в профессиональной деятельности (Лабораторная работа)
+UID:e4a4119b7876a08ba0073435338350e1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Федянина О.Н.\nМесто: корп. 2\, ауд. 405
 DTEND:20261221T123000Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 2\, ауд. 405
 DTSTART:20261221T110000Z
 STATUS:CONFIRMED
@@ -712,10 +63,76 @@ SUMMARY:Эффективные коммуникации (Практическо�
 UID:c62a44ea66e0ea446445b9035202ff1c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 529
+DTEND:20261217T065000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 529
+DTSTART:20261217T052000Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Практическое занятие)
+UID:99f1c276806e95caaecc5e52fb2a3cbc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Федянина О.Н.\nМесто: корп. 2\, ауд. 405
+DTEND:20261207T141500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 2\, ауд. 405
+DTSTART:20261207T124500Z
+STATUS:CONFIRMED
+SUMMARY:Эффективные коммуникации (Практическое занятие)
+UID:8170035c81d5357381d4b8432bd2b173@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 1\, ауд. 312
+DTEND:20261219T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 312
+DTSTART:20261219T084500Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык (Практическое занятие)
+UID:631c0079a4b54df49fc28a0910600a9c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 1\, ауд. 312
+DTEND:20261219T123000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 312
+DTSTART:20261219T110000Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык (Практическое занятие)
+UID:d36208b2820f8b39d54ae512ac766dd8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Федянина О.Н.\nМесто: корп. 2\, ауд. 405
+DTEND:20261207T123000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 2\, ауд. 405
+DTSTART:20261207T110000Z
+STATUS:CONFIRMED
+SUMMARY:Эффективные коммуникации (Практическое занятие)
+UID:3fce49551e57f75c20e7f9e3fab730a5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
+DTEND:20261216T065000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 601
+DTSTART:20261216T052000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерная графика (Практическое занятие)
+UID:666a15b8f4b9e16882725812b95ea7d1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Чернявский В.Б.\nМесто: корп. 10\, ауд. 214
 DTEND:20261201T101500Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 10\, ауд. 214
 DTSTART:20261201T084500Z
 STATUS:CONFIRMED
@@ -723,10 +140,43 @@ SUMMARY:Информационные технологии в профессио�
 UID:7c68e854c769f8d1d2046edcfc34094c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Гребенщиков М.Л.\nМесто: корп. 1\, ауд. 439
+DTEND:20261207T083000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261207T070000Z
+STATUS:CONFIRMED
+SUMMARY:Физика (Лекция)
+UID:58d6d4b311678f257ed8033ba249daea@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 1\, ауд. 222
+DTEND:20261203T123000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 222
+DTSTART:20261203T110000Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык (Практическое занятие)
+UID:cb637197db870ff98931676aefaf17f2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
+DTEND:20261223T083000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 601
+DTSTART:20261223T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерная графика (Практическое занятие)
+UID:bcd99eeb03fcb3736b70f0f131cd5ea8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мищенко Н.С.\nМесто: корп. 1\, ауд. 516
 DTEND:20261214T141500Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 1\, ауд. 516
 DTSTART:20261214T124500Z
 STATUS:CONFIRMED
@@ -734,10 +184,21 @@ SUMMARY:Основы российской государственности (П
 UID:c6877762c5808cf81c2bb0140185085f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 6\, ауд. 201
+DTEND:20261210T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 6\, ауд. 201
+DTSTART:20261210T084500Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык (Практическое занятие)
+UID:0480eb2cb7566fe578e2ad2f9d3d49c8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 534
 DTEND:20261214T065000Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 1\, ауд. 534
 DTSTART:20261214T052000Z
 STATUS:CONFIRMED
@@ -745,10 +206,43 @@ SUMMARY:Инженерная графика (Лекция)
 UID:e2a0f535d2afd008342342df2b8f2299@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зеленина Н.А.\nМесто: корп. 6\, ауд. 310
+DTEND:20261210T065000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 6\, ауд. 310
+DTSTART:20261210T052000Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Практическое занятие)
+UID:49ee53094e64c78b0b8d409f810dbb38@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чернявский В.Б.\nМесто: корп. 10\, ауд. 214
+DTEND:20261229T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 10\, ауд. 214
+DTSTART:20261229T084500Z
+STATUS:CONFIRMED
+SUMMARY:Информационные технологии в профессиональной деятельности (Лекция)
+UID:1d5bc6df1c3d72ae932fe50d8743ea66@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зеленина Н.А.\nМесто: корп. 6\, ауд. 310
+DTEND:20261224T065000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 6\, ауд. 310
+DTSTART:20261224T052000Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Практическое занятие)
+UID:e89b29bd58c5af0776e0b0a837d0cf1d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 6\, ауд. 201
 DTEND:20261224T101500Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 6\, ауд. 201
 DTSTART:20261224T084500Z
 STATUS:CONFIRMED
@@ -756,10 +250,54 @@ SUMMARY:Иностранный язык (Практическое занятие
 UID:3ce928f7d99da7cca9378c786e7a937e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 331
+DTEND:20261216T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 331
+DTSTART:20261216T084500Z
+STATUS:CONFIRMED
+SUMMARY:Введение в профессию (Практическое занятие)
+UID:cf25a57d47c7d53f78562008fe78a97a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Гребенщиков М.Л.\nМесто: корп. 1\, ауд. 439
+DTEND:20261221T083000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261221T070000Z
+STATUS:CONFIRMED
+SUMMARY:Физика (Лекция)
+UID:f90d17f77870c58526ee925a998deadc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
+DTEND:20261204T123000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 10\, ауд. 215
+DTSTART:20261204T110000Z
+STATUS:CONFIRMED
+SUMMARY:Информационные технологии в профессиональной деятельности (Лабораторная работа)
+UID:1341d657e2c8faec864933ab17a5f356@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Мищенко Н.С.\nМесто: корп. 1\, ауд. 439
+DTEND:20261127T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261127T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы российской государственности (Лекция)
+UID:d6493e9de764c428d35e8b8601a9e1b1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Гребенщиков М.Л.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 304
 DTEND:20261208T123000Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 14\, ауд. 304
 DTSTART:20261208T110000Z
 STATUS:CONFIRMED
@@ -767,10 +305,98 @@ SUMMARY:Физика (Лабораторная работа)
 UID:3c4b22fa45f853dde47002944f6ae543@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
+DTEND:20261127T065000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 19\, ауд. 301
+DTSTART:20261127T052000Z
+STATUS:CONFIRMED
+SUMMARY:Физическая культура и спорт (Практическое занятие)
+UID:32841d6cf2931febc8f66782bc6aac91@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Федянина О.Н.\nМесто: корп. 2\, ауд. 405
+DTEND:20261221T141500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 2\, ауд. 405
+DTSTART:20261221T124500Z
+STATUS:CONFIRMED
+SUMMARY:Эффективные коммуникации (Практическое занятие)
+UID:dd04a8f2ea6b4ae80e3303f08ee99cc3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
+DTEND:20261209T083000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 601
+DTSTART:20261209T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерная графика (Практическое занятие)
+UID:b7b523e703d3adc8ea8218a63daf1990@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 1\, ауд. 222
+DTEND:20261217T123000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 222
+DTSTART:20261217T110000Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык (Практическое занятие)
+UID:86e896fbcba980facbb884c5add51e8f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мищенко Н.С.\nМесто: корп. 2\, ауд. 409
+DTEND:20261127T123000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261127T110000Z
+STATUS:CONFIRMED
+SUMMARY:Основы российской государственности (Практическое занятие)
+UID:c8c681cb9327bd6e04906b806894513d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ведерников Я.Д.\nМесто: корп. 1\, ауд. 602
+DTEND:20261217T083000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 602
+DTSTART:20261217T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерная графика (Лабораторная работа)
+UID:d5a84f9bfade1373fccf7a42014079a4@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Преподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 313
+DTEND:20261202T123000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 313
+DTSTART:20261202T110000Z
+STATUS:CONFIRMED
+SUMMARY:Час с куратором
+UID:4a230a606ea67ba32a7adf4d4b0d14a6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 331
+DTEND:20261216T083000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 331
+DTSTART:20261216T070000Z
+STATUS:CONFIRMED
+SUMMARY:Введение в профессию (Практическое занятие)
+UID:71168118f12ba448803a2530b3b9177a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 6\, ауд. 201
 DTEND:20261210T083000Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 6\, ауд. 201
 DTSTART:20261210T070000Z
 STATUS:CONFIRMED
@@ -778,10 +404,10 @@ SUMMARY:Иностранный язык (Практическое занятие
 UID:0b6d2601741f70c70e74e335045877b9@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мищенко Н.С.\nМесто: корп. 2\, ауд. 409
 DTEND:20261211T123000Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 2\, ауд. 409
 DTSTART:20261211T110000Z
 STATUS:CONFIRMED
@@ -789,10 +415,76 @@ SUMMARY:Основы российской государственности (П
 UID:4c92225db6d2fac2a5484de8c331fe8a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мищенко Н.С.\nМесто: корп. 1\, ауд. 516
+DTEND:20261214T123000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 516
+DTSTART:20261214T110000Z
+STATUS:CONFIRMED
+SUMMARY:Основы российской государственности (Практическое занятие)
+UID:6100f3009317bb00e7f552b441fd2f27@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 6\, ауд. 201
+DTEND:20261126T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 6\, ауд. 201
+DTSTART:20261126T084500Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык (Практическое занятие)
+UID:e8832afc78ab280ebe5cf8937c09e486@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребенщиков М.Л.\nМесто: корп. 2\, ауд. 303
+DTEND:20261127T141500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 2\, ауд. 303
+DTSTART:20261127T124500Z
+STATUS:CONFIRMED
+SUMMARY:Физика (Практическое занятие)
+UID:378a2dbbedac49a2600fcc63ea7408ec@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Гребенщиков М.Л.\nМесто: корп. 1\, ауд. 439
+DTEND:20261130T083000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261130T070000Z
+STATUS:CONFIRMED
+SUMMARY:Физика (Лекция)
+UID:2e70c582105b0648b1bc935b8814427d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 1\, ауд. 222
+DTEND:20261217T141500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 222
+DTSTART:20261217T124500Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык (Практическое занятие)
+UID:e843de77aac0764f3581163c2f1ec823@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 128
+DTEND:20261228T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 128
+DTSTART:20261228T084500Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Лекция)
+UID:5fc3684331c901b976afaf6fc5cd04fa@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Гребенщиков М.Л.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 304
 DTEND:20261222T123000Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 14\, ауд. 304
 DTSTART:20261222T110000Z
 STATUS:CONFIRMED
@@ -800,21 +492,120 @@ SUMMARY:Физика (Лабораторная работа)
 UID:4d7d31615fe4796940111a187393dc2f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 334
-DTEND:20261125T101500Z
-LAST-MODIFIED:20261225T011224Z
-LOCATION:корп. 1\, ауд. 334
-DTSTART:20261125T084500Z
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 439
+DTEND:20261207T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261207T084500Z
 STATUS:CONFIRMED
-SUMMARY:Личная эффективность (Практическое занятие)
-UID:9bcdab3096eff027aa8654155354e210@vyatsu.schedule
+SUMMARY:Математика (Лекция)
+UID:0332397b041eb67970e75f0525af4d9a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мищенко Н.С.\nМесто: корп. 1\, ауд. 312
+DTEND:20261217T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 312
+DTSTART:20261217T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы российской государственности (Практическое занятие)
+UID:e0306fa5991fbb72f16724c92a3fe75c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 439
+DTEND:20261221T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261221T084500Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Лекция)
+UID:358bcc7ecaf6ce0459ea97873cd932db@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 534
+DTEND:20261228T065000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 534
+DTSTART:20261228T052000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерная графика (Лекция)
+UID:05219f1198cfeb183cbd397403d00c9b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Мищенко Н.С.\nМесто: корп. 1\, ауд. 439
+DTEND:20261225T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261225T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы российской государственности (Лекция)
+UID:141ff219f5f70bfca561e85521d0dca6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мищенко Н.С.\nМесто: корп. 1\, ауд. 312
+DTEND:20261203T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 312
+DTSTART:20261203T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы российской государственности (Практическое занятие)
+UID:087cb773aef778a66ab8464600db9c85@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 534
+DTEND:20261130T065000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 534
+DTSTART:20261130T052000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерная графика (Лекция)
+UID:6afd6a48142c54f2eab4e94a6a5ee9e7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Мищенко Н.С.\nМесто: корп. 1\, ауд. 439
+DTEND:20261211T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы российской государственности (Лекция)
+UID:ee3e78eedad5260908432f4b9d25fed8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мищенко Н.С.\nМесто: корп. 2\, ауд. 409
+DTEND:20261225T123000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 2\, ауд. 409
+DTSTART:20261225T110000Z
+STATUS:CONFIRMED
+SUMMARY:Основы российской государственности (Практическое занятие)
+UID:c5c2553d233c1267f51795964d147f94@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Ведерников Я.Д.\nМесто: корп. 1\, ауд. 602
+DTEND:20261203T083000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 602
+DTSTART:20261203T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерная графика (Лабораторная работа)
+UID:294db1319098f700f8442ecfe1e08c9b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 334
 DTEND:20261209T065000Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 1\, ауд. 334
 DTSTART:20261209T052000Z
 STATUS:CONFIRMED
@@ -822,10 +613,32 @@ SUMMARY:Математика (Практическое занятие)
 UID:007515a74343620dc86782aa7ea94235@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 529
+DTEND:20261203T065000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 529
+DTSTART:20261203T052000Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Практическое занятие)
+UID:f8d24eb109aae20ea5ff740adbfcf8d2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
+DTEND:20261204T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 10\, ауд. 215
+DTSTART:20261204T084500Z
+STATUS:CONFIRMED
+SUMMARY:Информационные технологии в профессиональной деятельности (Лабораторная работа)
+UID:1827364e9ab0c10eeda8e976d5e0391d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 128
 DTEND:20261130T101500Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 1\, ауд. 128
 DTSTART:20261130T084500Z
 STATUS:CONFIRMED
@@ -833,10 +646,43 @@ SUMMARY:Математика (Лекция)
 UID:0c3a56e91f80cdc60edd6278784fc433@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
+DTEND:20261225T065000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 19\, ауд. 301
+DTSTART:20261225T052000Z
+STATUS:CONFIRMED
+SUMMARY:Физическая культура и спорт (Практическое занятие)
+UID:1a24523f13a5e3c1a355bb6056b05a5f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Деньгина М.Р.\nМесто: корп. 6\, ауд. 201
+DTEND:20261126T083000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 6\, ауд. 201
+DTSTART:20261126T070000Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык (Практическое занятие)
+UID:0477347f72646329968ebf97a2cae1ba@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Гребенщиков М.Л.\nМесто: корп. 1\, ауд. 439
+DTEND:20261214T083000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261214T070000Z
+STATUS:CONFIRMED
+SUMMARY:Физика (Лекция)
+UID:d251380fe61e1303859d19d77cc5966e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
 DTEND:20261211T065000Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 19\, ауд. 301
 DTSTART:20261211T052000Z
 STATUS:CONFIRMED
@@ -844,10 +690,10 @@ SUMMARY:Физическая культура и спорт (Практичес�
 UID:13927f463887f22796f256b515171071@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 128
 DTEND:20261214T101500Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 1\, ауд. 128
 DTSTART:20261214T084500Z
 STATUS:CONFIRMED
@@ -855,10 +701,10 @@ SUMMARY:Математика (Лекция)
 UID:c20693ceb6a4e846b8b491117bc66e37@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Маринин Е.А.\nПодгруппа: 2\nМесто: корп. 10\, ауд. 215
 DTEND:20261218T123000Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 10\, ауд. 215
 DTSTART:20261218T110000Z
 STATUS:CONFIRMED
@@ -866,10 +712,10 @@ SUMMARY:Информационные технологии в профессио�
 UID:be4e407f17508ae503309cd938b2eeb8@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зеленина Н.А.\nМесто: корп. 1\, ауд. 334
 DTEND:20261223T065000Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 1\, ауд. 334
 DTSTART:20261223T052000Z
 STATUS:CONFIRMED
@@ -877,14 +723,124 @@ SUMMARY:Математика (Практическое занятие)
 UID:8e4d6e98c501d261d38b4de988812ad7@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261225T011224Z
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Гребенщиков М.Л.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 304
+DTEND:20261222T141500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 14\, ауд. 304
+DTSTART:20261222T124500Z
+STATUS:CONFIRMED
+SUMMARY:Физика (Лабораторная работа)
+UID:c726fcceb8e94a7e921ed39da97e89a5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 331
+DTEND:20261202T083000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 331
+DTSTART:20261202T070000Z
+STATUS:CONFIRMED
+SUMMARY:Введение в профессию (Практическое занятие)
+UID:f041fd2f5b1769050dd8f10338e1908e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Зеленина Н.А.\nМесто: корп. 6\, ауд. 310
+DTEND:20261126T065000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 6\, ауд. 310
+DTSTART:20261126T052000Z
+STATUS:CONFIRMED
+SUMMARY:Математика (Практическое занятие)
+UID:02445f4290e53cd50652213945de8084@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Гребенщиков М.Л.\nПодгруппа: 2\nМесто: корп. 14\, ауд. 304
+DTEND:20261208T141500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 14\, ауд. 304
+DTSTART:20261208T124500Z
+STATUS:CONFIRMED
+SUMMARY:Физика (Лабораторная работа)
+UID:018c9b9a7c9e10044bc13f83614ac1ff@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Гребенщиков М.Л.\nМесто: корп. 2\, ауд. 303
+DTEND:20261211T141500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 2\, ауд. 303
+DTSTART:20261211T124500Z
+STATUS:CONFIRMED
+SUMMARY:Физика (Практическое занятие)
+UID:c7bd9292b739b7f43e4c2da4e0f76da7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Чернявский В.Б.\nМесто: корп. 10\, ауд. 214
+DTEND:20261215T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 10\, ауд. 214
+DTSTART:20261215T084500Z
+STATUS:CONFIRMED
+SUMMARY:Информационные технологии в профессиональной деятельности (Лекция)
+UID:daea58b026bfe377fd62fb56b8f296b6@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 331
+DTEND:20261202T101500Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 331
+DTSTART:20261202T084500Z
+STATUS:CONFIRMED
+SUMMARY:Введение в профессию (Практическое занятие)
+UID:494a42406b880a729cd0c7d5b34314ed@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
+DTEND:20261202T065000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 1\, ауд. 601
+DTSTART:20261202T052000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерная графика (Практическое занятие)
+UID:8c86d9cf3a80efa50316f49fdeb8466b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
+DTEND:20261218T065000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 19\, ауд. 301
+DTSTART:20261218T052000Z
+STATUS:CONFIRMED
+SUMMARY:Физическая культура и спорт (Практическое занятие)
+UID:a43ed0bbc85e841585e01fa29c420b8d@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
 DESCRIPTION:Преподаватель: Слюдова А.А.\nМесто: корп. 1\, ауд. 313
 DTEND:20261230T123000Z
-LAST-MODIFIED:20261225T011224Z
+LAST-MODIFIED:20261226T010049Z
 LOCATION:корп. 1\, ауд. 313
 DTSTART:20261230T110000Z
 STATUS:CONFIRMED
 SUMMARY:Час с куратором
 UID:ded4b67841e7bbb246a2983095fcbf70@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261226T010049Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
+DTEND:20261204T065000Z
+LAST-MODIFIED:20261226T010049Z
+LOCATION:корп. 19\, ауд. 301
+DTSTART:20261204T052000Z
+STATUS:CONFIRMED
+SUMMARY:Физическая культура и спорт (Практическое занятие)
+UID:c548f5971dcbe3282bacd05bf546d8e2@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR
