@@ -7,26 +7,4 @@ X-WR-CALNAME:ВятГУ ГГб-4501 (2 подгр.)
 X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-DTSTAMP:20261227T003026Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Горностаева Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 515
-DTEND:20261127T141500Z
-LAST-MODIFIED:20261227T003026Z
-LOCATION:корп. 1\, ауд. 515
-DTSTART:20261127T124500Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
-UID:690152ddff904651fdb212fae03ab418@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261227T003026Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Горностаева Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 515
-DTEND:20261127T123000Z
-LAST-MODIFIED:20261227T003026Z
-LOCATION:корп. 1\, ауд. 515
-DTSTART:20261127T110000Z
-STATUS:CONFIRMED
-SUMMARY:Безопасность жизнедеятельности (Лабораторная работа)
-UID:94429cdfd23deaf96df2b83f71cf2c80@vyatsu.schedule
-END:VEVENT
 END:VCALENDAR
