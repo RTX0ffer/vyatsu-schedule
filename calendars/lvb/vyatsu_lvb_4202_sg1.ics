@@ -7,26 +7,4 @@ X-WR-CALNAME:ВятГУ ЛВб-4202 (1 подгр.)
 X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-DTSTAMP:20261228T005116Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Войтов Д.Е.\nМесто: корп. 1\, ауд. 311
-DTEND:20261128T101500Z
-LAST-MODIFIED:20261228T005116Z
-LOCATION:корп. 1\, ауд. 311
-DTSTART:20261128T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы теории изучаемых иностранных языков (Практическое занятие)
-UID:6aff323fede856c839b1d231d2945667@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261228T005116Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Войтов Д.Е.\nМесто: корп. 1\, ауд. 311
-DTEND:20261128T123000Z
-LAST-MODIFIED:20261228T005116Z
-LOCATION:корп. 1\, ауд. 311
-DTSTART:20261128T110000Z
-STATUS:CONFIRMED
-SUMMARY:Письменный перевод второго иностранного языка (китайский язык) (Практическое занятие)
-UID:32b0796378bb8d235c2d38e1f8be9aa4@vyatsu.schedule
-END:VEVENT
 END:VCALENDAR

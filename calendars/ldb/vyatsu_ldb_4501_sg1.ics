@@ -7,15 +7,4 @@ X-WR-CALNAME:ВятГУ ЛДб-4501 (1 подгр.)
 X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
-BEGIN:VEVENT
-DTSTAMP:20261228T005115Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Березин Г.И.\nМесто: корп. 15\, ауд. 267
-DTEND:20261128T123000Z
-LAST-MODIFIED:20261228T005115Z
-LOCATION:корп. 15\, ауд. 267
-DTSTART:20261128T110000Z
-STATUS:CONFIRMED
-SUMMARY:Основы лесного законодательства и управление лесами (Лабораторная работа)
-UID:4f90ff01d7c38ee5b97335c25ca59fbc@vyatsu.schedule
-END:VEVENT
 END:VCALENDAR
