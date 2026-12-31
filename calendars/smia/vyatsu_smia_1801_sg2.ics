@@ -8,43 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261230T014949Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Щербакова Т.В.\nМесто: корп. 1\, ауд. 514
-DTEND:20261215T172500Z
-LAST-MODIFIED:20261230T014949Z
-LOCATION:корп. 1\, ауд. 514
-DTSTART:20261215T155500Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:0c428e7344d9c35f886521da0d9a3596@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261230T014949Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Щербакова Т.В.\nМесто: корп. 1\, ауд. 514
-DTEND:20261201T172500Z
-LAST-MODIFIED:20261230T014949Z
-LOCATION:корп. 1\, ауд. 514
-DTSTART:20261201T155500Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:0d0a6bf4e64a0221500291e5e80eef95@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261230T014949Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Щербакова Т.В.\nМесто: корп. 1\, ауд. 514
-DTEND:20261201T155000Z
-LAST-MODIFIED:20261230T014949Z
-LOCATION:корп. 1\, ауд. 514
-DTSTART:20261201T142000Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:366f7360f08928bf34badce99c711236@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261230T014949Z
+DTSTAMP:20261231T013503Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Щербакова Т.В.\nМесто: корп. 1\, ауд. 514
 DTEND:20261215T155000Z
-LAST-MODIFIED:20261230T014949Z
+LAST-MODIFIED:20261231T013503Z
 LOCATION:корп. 1\, ауд. 514
 DTSTART:20261215T142000Z
 STATUS:CONFIRMED
@@ -52,25 +19,36 @@ SUMMARY:Иностранный язык (Практическое занятие
 UID:cdff8f6a930968adace8a7b38c385bfc@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T014949Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Коршунова О.В.\nМесто: корп. 1\, ауд. 534
-DTEND:20261130T155000Z
-LAST-MODIFIED:20261230T014949Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261130T142000Z
+DTSTAMP:20261231T013503Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Щербакова Т.В.\nМесто: корп. 1\, ауд. 514
+DTEND:20261215T172500Z
+LAST-MODIFIED:20261231T013503Z
+LOCATION:корп. 1\, ауд. 514
+DTSTART:20261215T155500Z
 STATUS:CONFIRMED
-SUMMARY:Педагогика высшей школы (Практическое занятие)
-UID:609b1d8f27ce00fedf71e66116f271b3@vyatsu.schedule
+SUMMARY:Иностранный язык (Практическое занятие)
+UID:0c428e7344d9c35f886521da0d9a3596@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261230T014949Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Коршунова О.В.\nМесто: корп. 1\, ауд. 534
-DTEND:20261130T172500Z
-LAST-MODIFIED:20261230T014949Z
-LOCATION:корп. 1\, ауд. 534
-DTSTART:20261130T155500Z
+DTSTAMP:20261231T013503Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Щербакова Т.В.\nМесто: корп. 1\, ауд. 514
+DTEND:20261201T155000Z
+LAST-MODIFIED:20261231T013503Z
+LOCATION:корп. 1\, ауд. 514
+DTSTART:20261201T142000Z
 STATUS:CONFIRMED
-SUMMARY:Педагогика высшей школы (Практическое занятие)
-UID:7f1ada27341490114609ec76655f89bb@vyatsu.schedule
+SUMMARY:Иностранный язык (Практическое занятие)
+UID:366f7360f08928bf34badce99c711236@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261231T013503Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Щербакова Т.В.\nМесто: корп. 1\, ауд. 514
+DTEND:20261201T172500Z
+LAST-MODIFIED:20261231T013503Z
+LOCATION:корп. 1\, ауд. 514
+DTSTART:20261201T155500Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык (Практическое занятие)
+UID:0d0a6bf4e64a0221500291e5e80eef95@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR
