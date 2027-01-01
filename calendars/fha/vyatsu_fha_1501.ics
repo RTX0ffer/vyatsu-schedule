@@ -8,43 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20261231T013503Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Щербакова Т.В.\nМесто: корп. 1\, ауд. 514
-DTEND:20261201T155000Z
-LAST-MODIFIED:20261231T013503Z
-LOCATION:корп. 1\, ауд. 514
-DTSTART:20261201T142000Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:f350886abfc292a6e5694d73f240808e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261231T013503Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Щербакова Т.В.\nМесто: корп. 1\, ауд. 514
-DTEND:20261215T172500Z
-LAST-MODIFIED:20261231T013503Z
-LOCATION:корп. 1\, ауд. 514
-DTSTART:20261215T155500Z
-STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:9818443955dd9fd4a63fe684da344f6a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261231T013503Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 513
-DTEND:20261228T172500Z
-LAST-MODIFIED:20261231T013503Z
-LOCATION:корп. 1\, ауд. 513
-DTSTART:20261228T155500Z
-STATUS:CONFIRMED
-SUMMARY:Материалы и технологии твердооксидных электрохимических устройств (Практическое занятие)
-UID:052590bc7de4e610b86b4efc446489c5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261231T013503Z
+DTSTAMP:20270101T015051Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 513
 DTEND:20261228T155000Z
-LAST-MODIFIED:20261231T013503Z
+LAST-MODIFIED:20270101T015051Z
 LOCATION:корп. 1\, ауд. 513
 DTSTART:20261228T142000Z
 STATUS:CONFIRMED
@@ -52,25 +19,36 @@ SUMMARY:Материалы и технологии твердооксидных 
 UID:ea77e9bf123fe7349e5c07544578bf1c@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T013503Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Щербакова Т.В.\nМесто: корп. 1\, ауд. 514
-DTEND:20261201T172500Z
-LAST-MODIFIED:20261231T013503Z
-LOCATION:корп. 1\, ауд. 514
-DTSTART:20261201T155500Z
+DTSTAMP:20270101T015051Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воротников В.А.\nМесто: корп. 1\, ауд. 513
+DTEND:20261228T172500Z
+LAST-MODIFIED:20270101T015051Z
+LOCATION:корп. 1\, ауд. 513
+DTSTART:20261228T155500Z
 STATUS:CONFIRMED
-SUMMARY:Иностранный язык (Практическое занятие)
-UID:62933d5bf1a4477ce213ec23633f9af4@vyatsu.schedule
+SUMMARY:Материалы и технологии твердооксидных электрохимических устройств (Практическое занятие)
+UID:052590bc7de4e610b86b4efc446489c5@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261231T013503Z
+DTSTAMP:20270101T015051Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Щербакова Т.В.\nМесто: корп. 1\, ауд. 514
 DTEND:20261215T155000Z
-LAST-MODIFIED:20261231T013503Z
+LAST-MODIFIED:20270101T015051Z
 LOCATION:корп. 1\, ауд. 514
 DTSTART:20261215T142000Z
 STATUS:CONFIRMED
 SUMMARY:Иностранный язык (Практическое занятие)
 UID:d4042c015d0d9882970896d9da4ea77b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270101T015051Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Щербакова Т.В.\nМесто: корп. 1\, ауд. 514
+DTEND:20261215T172500Z
+LAST-MODIFIED:20270101T015051Z
+LOCATION:корп. 1\, ауд. 514
+DTSTART:20261215T155500Z
+STATUS:CONFIRMED
+SUMMARY:Иностранный язык (Практическое занятие)
+UID:9818443955dd9fd4a63fe684da344f6a@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR
