@@ -8,10 +8,10 @@ X-WR-TIMEZONE:Europe/Kirov
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 1\nМесто: корп. 15\, ауд. 327
 DTEND:20261207T065000Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 15\, ауд. 327
 DTSTART:20261207T052000Z
 STATUS:CONFIRMED
@@ -19,197 +19,10 @@ SUMMARY:Неорганическая химия (Лабораторная раб
 UID:209dba3cded88eff934239378842655b@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 426
-DTEND:20261202T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 426
-DTSTART:20261202T084500Z
-STATUS:CONFIRMED
-SUMMARY:Органическая химия (Лабораторная работа)
-UID:fa4ef7271d5f519ee2fdf29f2535eb90@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 311
-DTEND:20261204T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 15\, ауд. 311
-DTSTART:20261204T084500Z
-STATUS:CONFIRMED
-SUMMARY:Органическая химия (Лекция)
-UID:1f4b6d683729f97ea0dbfd5764724fa2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 419
-DTEND:20261214T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 15\, ауд. 419
-DTSTART:20261214T084500Z
-STATUS:CONFIRMED
-SUMMARY:Неорганическая химия (Лабораторная работа)
-UID:ac97733e048924ed48ca072742ab6dc5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Елькин О.В.\nМесто: корп. 1\, ауд. 531
-DTEND:20261211T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261211T084500Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Лабораторная работа)
-UID:8330d15a3d141e3d54f6b41bffcdb599@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 426
-DTEND:20261202T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 426
-DTSTART:20261202T070000Z
-STATUS:CONFIRMED
-SUMMARY:Органическая химия (Лабораторная работа)
-UID:d2fab47c367ffb506949b386afbe1b3a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Клабукова Е.Л.\nМесто: корп. 17\, ауд. 351
-DTEND:20261209T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 17\, ауд. 351
-DTSTART:20261209T084500Z
-STATUS:CONFIRMED
-SUMMARY:Креативное проектирование одежды (Практическое занятие)
-UID:d11f13cc4f9f2586631c20fb90c26499@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сазанова М.Л.\nМесто: корп. 15\, ауд. 311
-DTEND:20261218T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 15\, ауд. 311
-DTSTART:20261218T070000Z
-STATUS:CONFIRMED
-SUMMARY:Органическая химия (Практическое занятие)
-UID:847247db6729f6ad708f08a17a960840@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 210
-DTEND:20261209T141500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 15\, ауд. 210
-DTSTART:20261209T124500Z
-STATUS:CONFIRMED
-SUMMARY:Органическая химия (Лекция)
-UID:e177990af0214c9e1c162c63ba021537@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 426
-DTEND:20261230T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 426
-DTSTART:20261230T070000Z
-STATUS:CONFIRMED
-SUMMARY:Органическая химия (Лабораторная работа)
-UID:22569275de35f788f85f9958dd8a4e53@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Горева Е.А.\nМесто: корп. 1\, ауд. 530
-DTEND:20261209T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 530
-DTSTART:20261209T084500Z
-STATUS:CONFIRMED
-SUMMARY:Лидерство и эффективное управление командой проекта (Практическое занятие)
-UID:fa35bd58385321ba7840ec5483eb7892@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Клабукова Е.Л.\nМесто: корп. 17\, ауд. 351
-DTEND:20261209T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 17\, ауд. 351
-DTSTART:20261209T070000Z
-STATUS:CONFIRMED
-SUMMARY:Креативное проектирование одежды (Практическое занятие)
-UID:13960c4f8384a71c219985b5a48a3301@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воронин А.С.\nМесто: корп. 1\, ауд. 236
-DTEND:20261223T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261223T084500Z
-STATUS:CONFIRMED
-SUMMARY:Мобильное медиа (Практическое занятие)
-UID:75037408e672a5fd5041ee0d0c902556@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Смирнов М.А.\nМесто: корп. 1\, ауд. 516
-DTEND:20261226T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261226T084500Z
-STATUS:CONFIRMED
-SUMMARY:Основы российского законодательства (Практическое занятие)
-UID:cac5ec0921da95888e3e4c7261907743@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
-DTEND:20261210T065000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 601
-DTSTART:20261210T052000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная геометрия (Лабораторная работа)
-UID:2e2b8e6660465cca3dd20c975ee50bcb@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мамаева Е.А.\nМесто: корп. 1\, ауд. 126
-DTEND:20261223T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 126
-DTSTART:20261223T084500Z
-STATUS:CONFIRMED
-SUMMARY:Технологии Интернет (Практическое занятие)
-UID:c73bef5ab4b7d39643f024035df9a131@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Товстик Е.В.\nМесто: корп. 15\, ауд. 210
-DTEND:20261209T123000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 15\, ауд. 210
-DTSTART:20261209T110000Z
-STATUS:CONFIRMED
-SUMMARY:Неорганическая химия (Лекция)
-UID:99cfc69b3f9608d2f5c6a3556b283c05@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мамаева Е.А.\nМесто: корп. 1\, ауд. 126
-DTEND:20261223T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 126
-DTSTART:20261223T070000Z
-STATUS:CONFIRMED
-SUMMARY:Технологии Интернет (Практическое занятие)
-UID:566213dfc12ca453e3c1e70aeb95ee59@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Родионов К.В.\nМесто: корп. 1\, ауд. 109
 DTEND:20261209T065000Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 1\, ауд. 109
 DTSTART:20261209T052000Z
 STATUS:CONFIRMED
@@ -217,10 +30,10 @@ SUMMARY:Компьютерная графика (Практическое зан
 UID:9a2956339358129c640f00e63aef74fe@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фокина А.И.\nМесто: корп. 15\, ауд. 311
 DTEND:20261203T101500Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 15\, ауд. 311
 DTSTART:20261203T084500Z
 STATUS:CONFIRMED
@@ -228,260 +41,20 @@ SUMMARY:Неорганическая химия (Практическое зан
 UID:597a1b452effb45919940aa30bfedd2f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Смирнов М.А.\nМесто: корп. 1\, ауд. 516
-DTEND:20261226T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261226T070000Z
-STATUS:CONFIRMED
-SUMMARY:Основы российского законодательства (Практическое занятие)
-UID:83d3ce8bf5e97fc4cf7af5204c39201a@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
-DTEND:20261207T141500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 19\, ауд. 301
-DTSTART:20261207T124500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:2a87818dc3f42df293b24f0311450b66@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 426
-DTEND:20261214T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 426
-DTSTART:20261214T070000Z
-STATUS:CONFIRMED
-SUMMARY:Органическая химия (Лабораторная работа)
-UID:546aa2fd17523f7ff5527fa4f3a2a425@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
-DTEND:20261215T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 601
-DTSTART:20261215T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная геометрия (Лабораторная работа)
-UID:b3307d11d4ffd26e501df7818b3fcb94@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 209
-DTEND:20261207T141500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 9\, ауд. 209
-DTSTART:20261207T124500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:7664e46fb7dd9ead3b13f65212ccbb8e@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соболева Е.В.
-DTEND:20261217T123000Z
-LAST-MODIFIED:20270101T015045Z
-DTSTART:20261217T110000Z
-STATUS:CONFIRMED
-SUMMARY:Современные информационные технологии (Практическое занятие)
-UID:a8515dcb225dc6e143784619a6600433@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
-DTEND:20261224T065000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 601
-DTSTART:20261224T052000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная геометрия (Лабораторная работа)
-UID:3fc25ccc4728b2eebe58aa9e3e615fb3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Горева Е.А.\nМесто: корп. 1\, ауд. 514
-DTEND:20261223T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 514
-DTSTART:20261223T070000Z
-STATUS:CONFIRMED
-SUMMARY:Лидерство и эффективное управление командой проекта (Практическое занятие)
-UID:7a1494e3c96b7502d6281f7175bbcc09@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Товстик Е.В.\nМесто: корп. 15\, ауд. 311
-DTEND:20261218T123000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 15\, ауд. 311
-DTSTART:20261218T110000Z
-STATUS:CONFIRMED
-SUMMARY:Неорганическая химия (Лекция)
-UID:8da9f65fa2e8cd9508e3ad4246dfbbb8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
-DTEND:20261228T141500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 19\, ауд. 301
-DTSTART:20261228T124500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:13efaf1001b2c456bc8ec44a61f5cb4b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 209
-DTEND:20261221T141500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 9\, ауд. 209
-DTSTART:20261221T124500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:14c4be0fa04b428612935362d1849ab3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Горева Е.А.\nМесто: корп. 1\, ауд. 530
-DTEND:20261209T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 530
-DTSTART:20261209T070000Z
-STATUS:CONFIRMED
-SUMMARY:Лидерство и эффективное управление командой проекта (Практическое занятие)
-UID:1e689023f2c7c1729d1bd8947097b259@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 426
-DTEND:20261214T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 426
-DTSTART:20261214T084500Z
-STATUS:CONFIRMED
-SUMMARY:Органическая химия (Лабораторная работа)
-UID:ce9879218ac233c079be0e7424d00c51@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Елькин О.В.\nМесто: корп. 1\, ауд. 531
-DTEND:20261225T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261225T084500Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Лабораторная работа)
-UID:5c99a0063d94e1d3cb3985e7818c80a3@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 1\nМесто: корп. 15\, ауд. 309
-DTEND:20261207T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 15\, ауд. 309
-DTSTART:20261207T084500Z
-STATUS:CONFIRMED
-SUMMARY:Неорганическая химия (Лабораторная работа)
-UID:d7a0abd7aaf03da0dd106d8659db10f2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 426
-DTEND:20261216T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 426
-DTSTART:20261216T084500Z
-STATUS:CONFIRMED
-SUMMARY:Органическая химия (Лабораторная работа)
-UID:d0e62ca4c6bb9e06338c9d5dca33f242@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соболева Е.В.
-DTEND:20261203T141500Z
-LAST-MODIFIED:20270101T015045Z
-DTSTART:20261203T124500Z
-STATUS:CONFIRMED
-SUMMARY:Современные информационные технологии (Практическое занятие)
-UID:0ee40d702852c1fa13a1509bdcf4d77b@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Клабукова Е.Л.\nМесто: корп. 17\, ауд. 351
-DTEND:20261223T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 17\, ауд. 351
-DTSTART:20261223T070000Z
-STATUS:CONFIRMED
-SUMMARY:Креативное проектирование одежды (Практическое занятие)
-UID:8d69598a49c5f9fe7cee6fbcb5c13dcc@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
-DTEND:20261221T141500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 19\, ауд. 301
-DTSTART:20261221T124500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:63a49f9d28d8606c463936c956c66580@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Елькин О.В.\nМесто: корп. 1\, ауд. 531
-DTEND:20261225T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261225T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Лабораторная работа)
-UID:c1a7abfeb3ac412232021685e73829de@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 210
-DTEND:20261223T141500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 15\, ауд. 210
-DTSTART:20261223T124500Z
-STATUS:CONFIRMED
-SUMMARY:Органическая химия (Лекция)
-UID:4a1268da2613a5085b453007635c58e6@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соболева Е.В.
 DTEND:20261217T141500Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 DTSTART:20261217T124500Z
 STATUS:CONFIRMED
 SUMMARY:Современные информационные технологии (Практическое занятие)
 UID:095641b1b950fef71dbc52438b49578f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 209
-DTEND:20261228T141500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 9\, ауд. 209
-DTSTART:20261228T124500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:e643d9ce8e5ee6de8b500b785f601440@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Смирнов М.А.\nМесто: корп. 1\, ауд. 516
 DTEND:20261226T065000Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 1\, ауд. 516
 DTSTART:20261226T052000Z
 STATUS:CONFIRMED
@@ -489,10 +62,32 @@ SUMMARY:Основы российского законодательства (П
 UID:0c423f940dcf12260cd1ef99c6e11a1a@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 209
+DTEND:20261228T141500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 9\, ауд. 209
+DTSTART:20261228T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:e643d9ce8e5ee6de8b500b785f601440@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Смирнов М.А.\nМесто: корп. 1\, ауд. 516
+DTEND:20261226T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 516
+DTSTART:20261226T070000Z
+STATUS:CONFIRMED
+SUMMARY:Основы российского законодательства (Практическое занятие)
+UID:83d3ce8bf5e97fc4cf7af5204c39201a@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 426
 DTEND:20261230T101500Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 1\, ауд. 426
 DTSTART:20261230T084500Z
 STATUS:CONFIRMED
@@ -500,218 +95,32 @@ SUMMARY:Органическая химия (Лабораторная работ
 UID:d95c54ab9125cc36a4994db5bc9876f2@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фокина А.И.\nМесто: корп. 15\, ауд. 311
-DTEND:20261217T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 15\, ауд. 311
-DTSTART:20261217T084500Z
-STATUS:CONFIRMED
-SUMMARY:Неорганическая химия (Практическое занятие)
-UID:636a11231708872ede9a29efe8a9441c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воронин А.С.\nМесто: корп. 1\, ауд. 236
-DTEND:20261209T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261209T084500Z
-STATUS:CONFIRMED
-SUMMARY:Мобильное медиа (Практическое занятие)
-UID:199c6a7b52520276b7e0147572e47110@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 426
-DTEND:20261228T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 426
-DTSTART:20261228T070000Z
-STATUS:CONFIRMED
-SUMMARY:Органическая химия (Лабораторная работа)
-UID:05b70219229f9e9b5667af588236598c@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 426
-DTEND:20261216T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 426
-DTSTART:20261216T070000Z
-STATUS:CONFIRMED
-SUMMARY:Органическая химия (Лабораторная работа)
-UID:6ade0bbf8f3d8c017d8b1a869d5bde85@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 419
-DTEND:20261207T123000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 15\, ауд. 419
-DTSTART:20261207T110000Z
-STATUS:CONFIRMED
-SUMMARY:Неорганическая химия (Лабораторная работа)
-UID:fb274456f9cd0bca8ebb1e0c0ea134e2@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соболева Е.В.
-DTEND:20261217T155000Z
-LAST-MODIFIED:20270101T015045Z
-DTSTART:20261217T142000Z
-STATUS:CONFIRMED
-SUMMARY:Современные информационные технологии (Практическое занятие)
-UID:ca99ef40fe3618a88a38e8383dfe1bd1@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Товстик Е.В.\nМесто: корп. 15\, ауд. 311
-DTEND:20261204T123000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 15\, ауд. 311
-DTSTART:20261204T110000Z
-STATUS:CONFIRMED
-SUMMARY:Неорганическая химия (Лекция)
-UID:77f6522b50eacda5f79e95607429c3dc@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Харунжева Е.В.\nМесто: корп. 1\, ауд. 439
-DTEND:20261210T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 439
-DTSTART:20261210T084500Z
-STATUS:CONFIRMED
-SUMMARY:Современные информационные технологии (Лекция)
-UID:c5b7d9cb89025bc4b9dc654be23fc511@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Родионов К.В.\nМесто: корп. 1\, ауд. 109
-DTEND:20261209T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 109
-DTSTART:20261209T070000Z
-STATUS:CONFIRMED
-SUMMARY:Компьютерная графика (Практическое занятие)
-UID:f9154209986a69c8a5b91705f3cfd624@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 426
-DTEND:20261228T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 426
-DTSTART:20261228T084500Z
-STATUS:CONFIRMED
-SUMMARY:Органическая химия (Лабораторная работа)
-UID:9756822eb181c94024e3c632d4af5d33@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 419
-DTEND:20261207T101500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 15\, ауд. 419
-DTSTART:20261207T084500Z
-STATUS:CONFIRMED
-SUMMARY:Неорганическая химия (Лабораторная работа)
-UID:e3c61de4a3255b438c00748b86ca28b7@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Елькин О.В.\nМесто: корп. 1\, ауд. 235
-DTEND:20261211T123000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 235
-DTSTART:20261211T110000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Лабораторная работа)
-UID:254b72e506ffe0b492c7db107a7858a5@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
-DTEND:20261229T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 601
-DTSTART:20261229T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная геометрия (Лабораторная работа)
-UID:c34803516fb4078b51d6162ecaa4f0be@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Елькин О.В.\nМесто: корп. 1\, ауд. 531
-DTEND:20261211T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 531
-DTSTART:20261211T070000Z
-STATUS:CONFIRMED
-SUMMARY:Проектная деятельность (Лабораторная работа)
-UID:2f621d64bcd51b917a40fd92427f33c8@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воронин А.С.\nМесто: корп. 1\, ауд. 236
-DTEND:20261209T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261209T070000Z
-STATUS:CONFIRMED
-SUMMARY:Мобильное медиа (Практическое занятие)
-UID:e0af07dafae291f757671fa770781634@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воронин А.С.\nМесто: корп. 1\, ауд. 236
-DTEND:20261223T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 236
-DTSTART:20261223T070000Z
-STATUS:CONFIRMED
-SUMMARY:Мобильное медиа (Практическое занятие)
-UID:f33727b8d38090b976d3bf71c578e7e0@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 209
-DTEND:20261214T141500Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 9\, ауд. 209
-DTSTART:20261214T124500Z
-STATUS:CONFIRMED
-SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
-UID:75d9e8844da592e5127c389774e6c82f@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
-DESCRIPTION:Тип: Лекция\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 516
-DTEND:20261224T083000Z
-LAST-MODIFIED:20270101T015045Z
-LOCATION:корп. 1\, ауд. 516
-DTSTART:20261224T070000Z
-STATUS:CONFIRMED
-SUMMARY:Инженерная геометрия (Лекция)
-UID:863d461c1ae44bc01727dc554e82e574@vyatsu.schedule
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 311
-DTEND:20261218T101500Z
-LAST-MODIFIED:20270101T015045Z
+DTEND:20261204T101500Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 15\, ауд. 311
-DTSTART:20261218T084500Z
+DTSTART:20261204T084500Z
 STATUS:CONFIRMED
 SUMMARY:Органическая химия (Лекция)
-UID:c7c5931c8c8995a44cec6f2e363c1e1e@vyatsu.schedule
+UID:1f4b6d683729f97ea0dbfd5764724fa2@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
+DTEND:20261207T141500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 19\, ауд. 301
+DTSTART:20261207T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:2a87818dc3f42df293b24f0311450b66@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 516
 DTEND:20261210T083000Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 1\, ауд. 516
 DTSTART:20261210T070000Z
 STATUS:CONFIRMED
@@ -719,20 +128,108 @@ SUMMARY:Инженерная геометрия (Лекция)
 UID:bffeb85095cdf4edeb643cf9ce156a84@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воронин А.С.\nМесто: корп. 1\, ауд. 236
+DTEND:20261209T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261209T084500Z
+STATUS:CONFIRMED
+SUMMARY:Мобильное медиа (Практическое занятие)
+UID:199c6a7b52520276b7e0147572e47110@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 419
+DTEND:20261214T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 15\, ауд. 419
+DTSTART:20261214T084500Z
+STATUS:CONFIRMED
+SUMMARY:Неорганическая химия (Лабораторная работа)
+UID:ac97733e048924ed48ca072742ab6dc5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Фокина А.И.\nМесто: корп. 15\, ауд. 311
+DTEND:20261217T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 15\, ауд. 311
+DTSTART:20261217T084500Z
+STATUS:CONFIRMED
+SUMMARY:Неорганическая химия (Практическое занятие)
+UID:636a11231708872ede9a29efe8a9441c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Елькин О.В.\nМесто: корп. 1\, ауд. 531
+DTEND:20261211T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261211T084500Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Лабораторная работа)
+UID:8330d15a3d141e3d54f6b41bffcdb599@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 426
+DTEND:20261216T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 426
+DTSTART:20261216T070000Z
+STATUS:CONFIRMED
+SUMMARY:Органическая химия (Лабораторная работа)
+UID:6ade0bbf8f3d8c017d8b1a869d5bde85@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соболева Е.В.
 DTEND:20261203T123000Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 DTSTART:20261203T110000Z
 STATUS:CONFIRMED
 SUMMARY:Современные информационные технологии (Практическое занятие)
 UID:1e9fb62b471d7d35c651dc416bf4cb85@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 426
+DTEND:20261228T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 426
+DTSTART:20261228T070000Z
+STATUS:CONFIRMED
+SUMMARY:Органическая химия (Лабораторная работа)
+UID:05b70219229f9e9b5667af588236598c@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 419
+DTEND:20261207T123000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 15\, ауд. 419
+DTSTART:20261207T110000Z
+STATUS:CONFIRMED
+SUMMARY:Неорганическая химия (Лабораторная работа)
+UID:fb274456f9cd0bca8ebb1e0c0ea134e2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 426
+DTEND:20261214T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 426
+DTSTART:20261214T070000Z
+STATUS:CONFIRMED
+SUMMARY:Органическая химия (Лабораторная работа)
+UID:546aa2fd17523f7ff5527fa4f3a2a425@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Горева Е.А.\nМесто: корп. 1\, ауд. 514
 DTEND:20261223T101500Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 1\, ауд. 514
 DTSTART:20261223T084500Z
 STATUS:CONFIRMED
@@ -740,10 +237,21 @@ SUMMARY:Лидерство и эффективное управление ком
 UID:52c74c2e5e32c1a809b43c92a4088c04@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Клабукова Е.Л.\nМесто: корп. 17\, ауд. 351
+DTEND:20261209T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 17\, ауд. 351
+DTSTART:20261209T084500Z
+STATUS:CONFIRMED
+SUMMARY:Креативное проектирование одежды (Практическое занятие)
+UID:d11f13cc4f9f2586631c20fb90c26499@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Клабукова Е.Л.\nМесто: корп. 17\, ауд. 351
 DTEND:20261223T101500Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 17\, ауд. 351
 DTSTART:20261223T084500Z
 STATUS:CONFIRMED
@@ -751,10 +259,65 @@ SUMMARY:Креативное проектирование одежды (Прак
 UID:eff72d7e7b5174c3bb681e58d0ab3e9f@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сазанова М.Л.\nМесто: корп. 15\, ауд. 311
+DTEND:20261218T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 15\, ауд. 311
+DTSTART:20261218T070000Z
+STATUS:CONFIRMED
+SUMMARY:Органическая химия (Практическое занятие)
+UID:847247db6729f6ad708f08a17a960840@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 210
+DTEND:20261209T141500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 15\, ауд. 210
+DTSTART:20261209T124500Z
+STATUS:CONFIRMED
+SUMMARY:Органическая химия (Лекция)
+UID:e177990af0214c9e1c162c63ba021537@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 426
+DTEND:20261230T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 426
+DTSTART:20261230T070000Z
+STATUS:CONFIRMED
+SUMMARY:Органическая химия (Лабораторная работа)
+UID:22569275de35f788f85f9958dd8a4e53@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Горева Е.А.\nМесто: корп. 1\, ауд. 530
+DTEND:20261209T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 530
+DTSTART:20261209T084500Z
+STATUS:CONFIRMED
+SUMMARY:Лидерство и эффективное управление командой проекта (Практическое занятие)
+UID:fa35bd58385321ba7840ec5483eb7892@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
+DTEND:20261215T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 601
+DTSTART:20261215T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерная геометрия (Лабораторная работа)
+UID:b3307d11d4ffd26e501df7818b3fcb94@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Сазанова М.Л.\nМесто: корп. 15\, ауд. 311
 DTEND:20261204T083000Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 15\, ауд. 311
 DTSTART:20261204T070000Z
 STATUS:CONFIRMED
@@ -762,10 +325,53 @@ SUMMARY:Органическая химия (Практическое занят
 UID:3d82844b02ae492de52015c155ace039@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 516
+DTEND:20261224T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 516
+DTSTART:20261224T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерная геометрия (Лекция)
+UID:863d461c1ae44bc01727dc554e82e574@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 209
+DTEND:20261207T141500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 9\, ауд. 209
+DTSTART:20261207T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:7664e46fb7dd9ead3b13f65212ccbb8e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Клабукова Е.Л.\nМесто: корп. 17\, ауд. 351
+DTEND:20261209T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 17\, ауд. 351
+DTSTART:20261209T070000Z
+STATUS:CONFIRMED
+SUMMARY:Креативное проектирование одежды (Практическое занятие)
+UID:13960c4f8384a71c219985b5a48a3301@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соболева Е.В.
+DTEND:20261217T123000Z
+LAST-MODIFIED:20270102T015352Z
+DTSTART:20261217T110000Z
+STATUS:CONFIRMED
+SUMMARY:Современные информационные технологии (Практическое занятие)
+UID:a8515dcb225dc6e143784619a6600433@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мамаева Е.А.\nМесто: корп. 1\, ауд. 126
 DTEND:20261209T101500Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 1\, ауд. 126
 DTSTART:20261209T084500Z
 STATUS:CONFIRMED
@@ -773,10 +379,31 @@ SUMMARY:Технологии Интернет (Практическое заня
 UID:1409d8f51c24d9e23db36b018338f607@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соболева Е.В.
+DTEND:20261217T155000Z
+LAST-MODIFIED:20270102T015352Z
+DTSTART:20261217T142000Z
+STATUS:CONFIRMED
+SUMMARY:Современные информационные технологии (Практическое занятие)
+UID:ca99ef40fe3618a88a38e8383dfe1bd1@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воронин А.С.\nМесто: корп. 1\, ауд. 236
+DTEND:20261223T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261223T084500Z
+STATUS:CONFIRMED
+SUMMARY:Мобильное медиа (Практическое занятие)
+UID:75037408e672a5fd5041ee0d0c902556@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 1\nМесто: корп. 15\, ауд. 327
 DTEND:20261207T083000Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 15\, ауд. 327
 DTSTART:20261207T070000Z
 STATUS:CONFIRMED
@@ -784,10 +411,21 @@ SUMMARY:Неорганическая химия (Лабораторная раб
 UID:7f6587566fb225ebe6dfb5b6cf5ad74e@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Товстик Е.В.\nМесто: корп. 15\, ауд. 311
+DTEND:20261204T123000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 15\, ауд. 311
+DTSTART:20261204T110000Z
+STATUS:CONFIRMED
+SUMMARY:Неорганическая химия (Лекция)
+UID:77f6522b50eacda5f79e95607429c3dc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 1\nМесто: корп. 15\, ауд. 309
 DTEND:20261207T123000Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 15\, ауд. 309
 DTSTART:20261207T110000Z
 STATUS:CONFIRMED
@@ -795,10 +433,54 @@ SUMMARY:Неорганическая химия (Лабораторная раб
 UID:0fb84066e71204c52dfa1ac059f9f0ef@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Горева Е.А.\nМесто: корп. 1\, ауд. 514
+DTEND:20261223T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 514
+DTSTART:20261223T070000Z
+STATUS:CONFIRMED
+SUMMARY:Лидерство и эффективное управление командой проекта (Практическое занятие)
+UID:7a1494e3c96b7502d6281f7175bbcc09@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
+DTEND:20261224T065000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 601
+DTSTART:20261224T052000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерная геометрия (Лабораторная работа)
+UID:3fc25ccc4728b2eebe58aa9e3e615fb3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Смирнов М.А.\nМесто: корп. 1\, ауд. 516
+DTEND:20261226T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 516
+DTSTART:20261226T084500Z
+STATUS:CONFIRMED
+SUMMARY:Основы российского законодательства (Практическое занятие)
+UID:cac5ec0921da95888e3e4c7261907743@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
+DTEND:20261210T065000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 601
+DTSTART:20261210T052000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерная геометрия (Лабораторная работа)
+UID:2e2b8e6660465cca3dd20c975ee50bcb@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 419
 DTEND:20261214T123000Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 15\, ауд. 419
 DTSTART:20261214T110000Z
 STATUS:CONFIRMED
@@ -806,10 +488,32 @@ SUMMARY:Неорганическая химия (Лабораторная раб
 UID:fc728c4b0d35bbf01cfdbc71f25cc9dc@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Товстик Е.В.\nМесто: корп. 15\, ауд. 311
+DTEND:20261218T123000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 15\, ауд. 311
+DTSTART:20261218T110000Z
+STATUS:CONFIRMED
+SUMMARY:Неорганическая химия (Лекция)
+UID:8da9f65fa2e8cd9508e3ad4246dfbbb8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Харунжева Е.В.\nМесто: корп. 1\, ауд. 439
+DTEND:20261210T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 439
+DTSTART:20261210T084500Z
+STATUS:CONFIRMED
+SUMMARY:Современные информационные технологии (Лекция)
+UID:c5b7d9cb89025bc4b9dc654be23fc511@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
 DTEND:20261214T141500Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 19\, ауд. 301
 DTSTART:20261214T124500Z
 STATUS:CONFIRMED
@@ -817,10 +521,109 @@ SUMMARY:Элективные дисциплины (модули) по физич
 UID:36bb4d1f448f59203c637ff60e28ff46@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Родионов К.В.\nМесто: корп. 1\, ауд. 109
+DTEND:20261209T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 109
+DTSTART:20261209T070000Z
+STATUS:CONFIRMED
+SUMMARY:Компьютерная графика (Практическое занятие)
+UID:f9154209986a69c8a5b91705f3cfd624@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 426
+DTEND:20261228T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 426
+DTSTART:20261228T084500Z
+STATUS:CONFIRMED
+SUMMARY:Органическая химия (Лабораторная работа)
+UID:9756822eb181c94024e3c632d4af5d33@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
+DTEND:20261228T141500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 19\, ауд. 301
+DTSTART:20261228T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:13efaf1001b2c456bc8ec44a61f5cb4b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 209
+DTEND:20261221T141500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 9\, ауд. 209
+DTSTART:20261221T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:14c4be0fa04b428612935362d1849ab3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 2\nМесто: корп. 15\, ауд. 419
+DTEND:20261207T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 15\, ауд. 419
+DTSTART:20261207T084500Z
+STATUS:CONFIRMED
+SUMMARY:Неорганическая химия (Лабораторная работа)
+UID:e3c61de4a3255b438c00748b86ca28b7@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мамаева Е.А.\nМесто: корп. 1\, ауд. 126
+DTEND:20261223T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 126
+DTSTART:20261223T084500Z
+STATUS:CONFIRMED
+SUMMARY:Технологии Интернет (Практическое занятие)
+UID:c73bef5ab4b7d39643f024035df9a131@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Елькин О.В.\nМесто: корп. 1\, ауд. 235
+DTEND:20261211T123000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 235
+DTSTART:20261211T110000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Лабораторная работа)
+UID:254b72e506ffe0b492c7db107a7858a5@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Буравлева Е.Г.\nМесто: корп. 1\, ауд. 601
+DTEND:20261229T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 601
+DTSTART:20261229T070000Z
+STATUS:CONFIRMED
+SUMMARY:Инженерная геометрия (Лабораторная работа)
+UID:c34803516fb4078b51d6162ecaa4f0be@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Горева Е.А.\nМесто: корп. 1\, ауд. 530
+DTEND:20261209T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 530
+DTSTART:20261209T070000Z
+STATUS:CONFIRMED
+SUMMARY:Лидерство и эффективное управление командой проекта (Практическое занятие)
+UID:1e689023f2c7c1729d1bd8947097b259@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Лекция\nПреподаватель: Товстик Е.В.\nМесто: корп. 15\, ауд. 210
 DTEND:20261223T123000Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 15\, ауд. 210
 DTSTART:20261223T110000Z
 STATUS:CONFIRMED
@@ -828,10 +631,152 @@ SUMMARY:Неорганическая химия (Лекция)
 UID:9bb45a1216265707b8ba6a374af0c286@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Елькин О.В.\nМесто: корп. 1\, ауд. 531
+DTEND:20261211T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261211T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Лабораторная работа)
+UID:2f621d64bcd51b917a40fd92427f33c8@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воронин А.С.\nМесто: корп. 1\, ауд. 236
+DTEND:20261209T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261209T070000Z
+STATUS:CONFIRMED
+SUMMARY:Мобильное медиа (Практическое занятие)
+UID:e0af07dafae291f757671fa770781634@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Товстик Е.В.\nМесто: корп. 15\, ауд. 210
+DTEND:20261209T123000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 15\, ауд. 210
+DTSTART:20261209T110000Z
+STATUS:CONFIRMED
+SUMMARY:Неорганическая химия (Лекция)
+UID:99cfc69b3f9608d2f5c6a3556b283c05@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 1\nМесто: корп. 1\, ауд. 426
+DTEND:20261214T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 426
+DTSTART:20261214T084500Z
+STATUS:CONFIRMED
+SUMMARY:Органическая химия (Лабораторная работа)
+UID:ce9879218ac233c079be0e7424d00c51@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Воронин А.С.\nМесто: корп. 1\, ауд. 236
+DTEND:20261223T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 236
+DTSTART:20261223T070000Z
+STATUS:CONFIRMED
+SUMMARY:Мобильное медиа (Практическое занятие)
+UID:f33727b8d38090b976d3bf71c578e7e0@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мамаева Е.А.\nМесто: корп. 1\, ауд. 126
+DTEND:20261223T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 126
+DTSTART:20261223T070000Z
+STATUS:CONFIRMED
+SUMMARY:Технологии Интернет (Практическое занятие)
+UID:566213dfc12ca453e3c1e70aeb95ee59@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Елькин О.В.\nМесто: корп. 1\, ауд. 531
+DTEND:20261225T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261225T084500Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Лабораторная работа)
+UID:5c99a0063d94e1d3cb3985e7818c80a3@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Фокина А.И.\nПодгруппа: 1\nМесто: корп. 15\, ауд. 309
+DTEND:20261207T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 15\, ауд. 309
+DTSTART:20261207T084500Z
+STATUS:CONFIRMED
+SUMMARY:Неорганическая химия (Лабораторная работа)
+UID:d7a0abd7aaf03da0dd106d8659db10f2@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Земцова Е.А.\nПодгруппа: 2\nМесто: корп. 1\, ауд. 426
+DTEND:20261216T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 426
+DTSTART:20261216T084500Z
+STATUS:CONFIRMED
+SUMMARY:Органическая химия (Лабораторная работа)
+UID:d0e62ca4c6bb9e06338c9d5dca33f242@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соболева Е.В.
+DTEND:20261203T141500Z
+LAST-MODIFIED:20270102T015352Z
+DTSTART:20261203T124500Z
+STATUS:CONFIRMED
+SUMMARY:Современные информационные технологии (Практическое занятие)
+UID:0ee40d702852c1fa13a1509bdcf4d77b@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Клабукова Е.Л.\nМесто: корп. 17\, ауд. 351
+DTEND:20261223T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 17\, ауд. 351
+DTSTART:20261223T070000Z
+STATUS:CONFIRMED
+SUMMARY:Креативное проектирование одежды (Практическое занятие)
+UID:8d69598a49c5f9fe7cee6fbcb5c13dcc@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Подковырин В.Д.\nПодгруппа: 2\nМесто: корп. 19\, ауд. 301
+DTEND:20261221T141500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 19\, ауд. 301
+DTSTART:20261221T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:63a49f9d28d8606c463936c956c66580@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Елькин О.В.\nМесто: корп. 1\, ауд. 531
+DTEND:20261225T083000Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 1\, ауд. 531
+DTSTART:20261225T070000Z
+STATUS:CONFIRMED
+SUMMARY:Проектная деятельность (Лабораторная работа)
+UID:c1a7abfeb3ac412232021685e73829de@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Мамаева Е.А.\nМесто: корп. 1\, ауд. 126
 DTEND:20261209T083000Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 1\, ауд. 126
 DTSTART:20261209T070000Z
 STATUS:CONFIRMED
@@ -839,14 +784,47 @@ SUMMARY:Технологии Интернет (Практическое заня
 UID:4c6a4516f1749f05d6dab8ff9ca20fe7@vyatsu.schedule
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20270101T015045Z
+DTSTAMP:20270102T015352Z
 DESCRIPTION:Тип: Лабораторная работа\nПреподаватель: Елькин О.В.\nМесто: корп. 1\, ауд. 235
 DTEND:20261225T123000Z
-LAST-MODIFIED:20270101T015045Z
+LAST-MODIFIED:20270102T015352Z
 LOCATION:корп. 1\, ауд. 235
 DTSTART:20261225T110000Z
 STATUS:CONFIRMED
 SUMMARY:Проектная деятельность (Лабораторная работа)
 UID:1b431b3315e3034d12d801b5e2df9782@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Практическое занятие\nПреподаватель: Соймонов И.А.\nПодгруппа: 1\nМесто: корп. 9\, ауд. 209
+DTEND:20261214T141500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 9\, ауд. 209
+DTSTART:20261214T124500Z
+STATUS:CONFIRMED
+SUMMARY:Элективные дисциплины (модули) по физической культуре и спорту (Практическое занятие)
+UID:75d9e8844da592e5127c389774e6c82f@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 311
+DTEND:20261218T101500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 15\, ауд. 311
+DTSTART:20261218T084500Z
+STATUS:CONFIRMED
+SUMMARY:Органическая химия (Лекция)
+UID:c7c5931c8c8995a44cec6f2e363c1e1e@vyatsu.schedule
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20270102T015352Z
+DESCRIPTION:Тип: Лекция\nПреподаватель: Соловьёва Е.С.\nМесто: корп. 15\, ауд. 210
+DTEND:20261223T141500Z
+LAST-MODIFIED:20270102T015352Z
+LOCATION:корп. 15\, ауд. 210
+DTSTART:20261223T124500Z
+STATUS:CONFIRMED
+SUMMARY:Органическая химия (Лекция)
+UID:4a1268da2613a5085b453007635c58e6@vyatsu.schedule
 END:VEVENT
 END:VCALENDAR
